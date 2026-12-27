@@ -643,7 +643,11 @@
     "Connecting an HDMI device to a DVI monitor"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Two ferrites. Photographed twice; counted as one."
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Two ferrites. Photographed twice; counted as one.",
+   "photos": [
+    "7608.jpg",
+    "7656.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -654,7 +658,11 @@
     "Older computers, monitors and projectors with VGA"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible. Photographed twice; counted as one."
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible. Photographed twice; counted as one.",
+   "photos": [
+    "7609.jpg",
+    "7657.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -665,7 +673,11 @@
     "Computers and monitors with DVI"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, white plugs. Length: about 6 ft, estimated from the photo. Has a ferrite. Cable is printed HONGLIN LM. Photographed twice; counted as one."
+   "notes": "Color: Black, white plugs. Length: about 6 ft, estimated from the photo. Has a ferrite. Cable is printed HONGLIN LM. Photographed twice; counted as one.",
+   "photos": [
+    "7610.jpg",
+    "7655.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -674,7 +686,11 @@
    "brand": "Belkin",
    "connector": "VGA-style plug (three rows of pins); other end has a yellow Mini Gender Changer with a two-row plug",
    "fitsBasis": "inferred",
-   "notes": "Color: Beige. Length: about 6 ft, estimated from the photo. Yellow zip tie. Gender changer is printed U.S.A. Patent 5199906. Photographed twice; counted as one."
+   "notes": "Color: Beige. Length: about 6 ft, estimated from the photo. Yellow zip tie. Gender changer is printed U.S.A. Patent 5199906. Photographed twice; counted as one.",
+   "photos": [
+    "7611.jpg",
+    "7658.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -686,7 +702,11 @@
     "Apple TV A1469 (optical audio port)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Two photos taken seconds apart; counted as one."
+   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Two photos taken seconds apart; counted as one.",
+   "photos": [
+    "7623.jpg",
+    "7624.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -698,7 +718,11 @@
     "Apple TV A1469 (optical audio port)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Two photos taken seconds apart; counted as one."
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Two photos taken seconds apart; counted as one.",
+   "photos": [
+    "7625.jpg",
+    "7626.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -711,7 +735,10 @@
     "Apple TV A1469 (optical audio port)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Low-loss text is printed along the jacket."
+   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Low-loss text is printed along the jacket.",
+   "photos": [
+    "7628.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -722,7 +749,10 @@
     "Older computers, monitors and projectors with VGA"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo."
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7629.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -733,7 +763,10 @@
     "Older computers, monitors and projectors with VGA"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible."
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible.",
+   "photos": [
+    "7630.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -744,7 +777,10 @@
     "Older printers with a parallel port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Beige. Length: about 6 to 10 ft, estimated from the photo. Red zip ties."
+   "notes": "Color: Beige. Length: about 6 to 10 ft, estimated from the photo. Red zip ties.",
+   "photos": [
+    "7631.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -755,7 +791,12 @@
     "Landline phones, fax machines and modems"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, clear plugs. Length: one about 15 to 25 ft (thickest bundle), the other two about 7 to 12 ft, estimated from the photo."
+   "notes": "Color: Black, clear plugs. Length: one about 15 to 25 ft (thickest bundle), the other two about 7 to 12 ft, estimated from the photo.",
+   "photos": [
+    "7632.jpg",
+    "7634.jpg",
+    "7635.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -766,7 +807,10 @@
     "Landline phones, fax machines and modems"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, green plugs. Length: about 6 to 7 ft, estimated from the photo."
+   "notes": "Color: Gray, green plugs. Length: about 6 to 7 ft, estimated from the photo.",
+   "photos": [
+    "7633.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -777,7 +821,10 @@
     "Landline phones, fax machines and modems"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, clear plugs. Length: about 6 to 7 ft, estimated from the photo."
+   "notes": "Color: Gray, clear plugs. Length: about 6 to 7 ft, estimated from the photo.",
+   "photos": [
+    "7637.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -785,7 +832,10 @@
    "qty": 1,
    "connector": "Modular phone jack",
    "fitsBasis": "inferred",
-   "notes": "Color: Ivory. For joining or extending phone cords."
+   "notes": "Color: Ivory. For joining or extending phone cords.",
+   "photos": [
+    "7636.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -793,7 +843,10 @@
    "qty": 1,
    "connector": "Modular phone plug and jack",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 3 in cord, estimated from the photo."
+   "notes": "Color: Black. Length: about 3 in cord, estimated from the photo.",
+   "photos": [
+    "7638.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -804,7 +857,10 @@
     "Devices with a figure-8 power socket, in Europe"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Needs a plug adapter to work in a US outlet."
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Needs a plug adapter to work in a US outlet.",
+   "photos": [
+    "7639.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -816,7 +872,10 @@
     "Other devices with a figure-8 power socket"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7640.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -828,7 +887,10 @@
     "Other devices with a figure-8 power socket"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo.",
+   "photos": [
+    "7641.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -836,7 +898,10 @@
    "qty": 1,
    "connector": "US 3-prong",
    "fitsBasis": "inferred",
-   "notes": "Color: Gray. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie."
+   "notes": "Color: Gray. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie.",
+   "photos": [
+    "7642.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -844,7 +909,10 @@
    "qty": 1,
    "connector": "US 2-prong",
    "fitsBasis": "inferred",
-   "notes": "Color: Green. Length: about 9 to 12 ft, estimated from the photo. Condition: dirty. Tag is only partly legible; it includes warnings about indoor storage and not using it when wet."
+   "notes": "Color: Green. Length: about 9 to 12 ft, estimated from the photo. Condition: dirty. Tag is only partly legible; it includes warnings about indoor storage and not using it when wet.",
+   "photos": [
+    "7643.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -852,7 +920,11 @@
    "qty": 2,
    "connector": "US 2-prong",
    "fitsBasis": "inferred",
-   "notes": "Color: White. Length: about 6 to 9 ft each, estimated from the photo. Condition: used, some dirt."
+   "notes": "Color: White. Length: about 6 to 9 ft each, estimated from the photo. Condition: used, some dirt.",
+   "photos": [
+    "7644.jpg",
+    "7645.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -861,7 +933,10 @@
    "input": "125 VOLTS, 1250 WATTS",
    "connector": "US 2-prong",
    "fitsBasis": "inferred",
-   "notes": "Color: Ivory, yellowed. Length: about 9 ft, estimated from the photo. Condition: old; check the insulation before use. Tag is only partly legible."
+   "notes": "Color: Ivory, yellowed. Length: about 9 ft, estimated from the photo. Condition: old; check the insulation before use. Tag is only partly legible.",
+   "photos": [
+    "7646.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -869,7 +944,10 @@
    "qty": 1,
    "connector": "US 2-prong",
    "fitsBasis": "inferred",
-   "notes": "Color: Brown. Length: about 6 to 9 ft, estimated from the photo. Red zip tie."
+   "notes": "Color: Brown. Length: about 6 to 9 ft, estimated from the photo. Red zip tie.",
+   "photos": [
+    "7647.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -877,7 +955,10 @@
    "qty": 1,
    "connector": "US 2-prong",
    "fitsBasis": "inferred",
-   "notes": "Color: Green. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie."
+   "notes": "Color: Green. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie.",
+   "photos": [
+    "7648.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -888,7 +969,10 @@
     "May go with the TV Link Modulator in box E2, which has an IR Emitter jack"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, dark red heads. Length: about 4 to 6 ft, estimated from the photo. Relays remote control signals to equipment inside a cabinet."
+   "notes": "Color: Black, dark red heads. Length: about 4 to 6 ft, estimated from the photo. Relays remote control signals to equipment inside a cabinet.",
+   "photos": [
+    "7650.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -899,7 +983,10 @@
    "input": "100-240V 50-60Hz 0.3A",
    "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, silver remote. Condition: scuffed. EMC 2633."
+   "notes": "Color: Black, silver remote. Condition: scuffed. EMC 2633.",
+   "photos": [
+    "7651.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -908,7 +995,10 @@
    "brand": "Apple",
    "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, silver remote. Condition: scuffed, remote stained."
+   "notes": "Color: Black, silver remote. Condition: scuffed, remote stained.",
+   "photos": [
+    "7652.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -917,7 +1007,10 @@
    "brand": "Apple",
    "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, silver remote. Condition: scuffed. Model text is faint; it may read A1469."
+   "notes": "Color: Black, silver remote. Condition: scuffed. Model text is faint; it may read A1469.",
+   "photos": [
+    "7654.jpg"
+   ]
   },
   {
    "box": "E1",
@@ -925,7 +1018,10 @@
    "qty": 2,
    "brand": "Sony",
    "fitsBasis": "inferred",
-   "notes": "Color: Blue. Portable FM radio. Model on the bottom starts with SRF; the rest is not legible."
+   "notes": "Color: Blue. Portable FM radio. Model on the bottom starts with SRF; the rest is not legible.",
+   "photos": [
+    "7653.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -937,7 +1033,10 @@
    "output": "12V 2A",
    "connector": "Barrel plug, center positive",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 4 to 5 ft cord, estimated from the photo. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Device not named on the label."
+   "notes": "Color: Black. Length: about 4 to 5 ft cord, estimated from the photo. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Device not named on the label.",
+   "photos": [
+    "7709.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -948,7 +1047,10 @@
    "output": "5V 1A",
    "connector": "Barrel plug",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 3 to 5 ft cord, estimated from the photo. Power: 5W (calculated from volts and amps). Plug size not measured. Device not named on the label."
+   "notes": "Color: Black. Length: about 3 to 5 ft cord, estimated from the photo. Power: 5W (calculated from volts and amps). Plug size not measured. Device not named on the label.",
+   "photos": [
+    "7711.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -959,7 +1061,10 @@
    "output": "12VDC 850mA",
    "connector": "Barrel plug, center positive",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 5 to 6 ft cord, estimated from the photo. Power: 10.2W (calculated from volts and amps). Older heavy transformer type. Plug size not measured. Device not named on the label."
+   "notes": "Color: Black. Length: about 5 to 6 ft cord, estimated from the photo. Power: 10.2W (calculated from volts and amps). Older heavy transformer type. Plug size not measured. Device not named on the label.",
+   "photos": [
+    "7713.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -973,7 +1078,10 @@
     "Older small devices with a mini-USB charging port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 4 to 6 ft cord, estimated from the photo. Power: 2.5W (calculated from volts and amps)."
+   "notes": "Color: Black. Length: about 4 to 6 ft cord, estimated from the photo. Power: 2.5W (calculated from volts and amps).",
+   "photos": [
+    "7714.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -983,7 +1091,10 @@
    "input": "100-240V 50/60Hz 150mA",
    "output": "6.0V 100mA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 to 10 ft cord, estimated from the photo. Power: 0.6W (calculated from volts and amps). Center positive. The plug end is not visible in the photo. Brand logo not identified."
+   "notes": "Color: Black. Length: about 6 to 10 ft cord, estimated from the photo. Power: 0.6W (calculated from volts and amps). Center positive. The plug end is not visible in the photo. Brand logo not identified.",
+   "photos": [
+    "7715.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -998,7 +1109,10 @@
     "A Netgear device that needs 12V 1.5A (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft cord, estimated from the photo. Power: 18W (calculated from volts and amps). P/N 332-10301-02. Plug size not measured."
+   "notes": "Color: Black. Length: about 6 ft cord, estimated from the photo. Power: 18W (calculated from volts and amps). P/N 332-10301-02. Plug size not measured.",
+   "photos": [
+    "7716.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1012,7 +1126,13 @@
     "Small devices that charge from a USB cable"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "photos": [
+    "7696.jpg",
+    "7699.jpg",
+    "7704.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1026,7 +1146,12 @@
     "Small devices that charge from a USB cable"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "photos": [
+    "7696.jpg",
+    "7699.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1040,7 +1165,12 @@
     "iPhones and iPods, with a USB-A cable"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: 5W (calculated from volts and amps)."
+   "notes": "Color: White. Power: 5W (calculated from volts and amps).",
+   "photos": [
+    "7696.jpg",
+    "7699.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1055,7 +1185,13 @@
     "Retevis two-way radio with a USB charger (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "photos": [
+    "7696.jpg",
+    "7700.jpg",
+    "7704.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1070,7 +1206,15 @@
     "Kindle e-readers and other small USB devices"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black and white. Power: 5W (printed)."
+   "notes": "Color: Black and white. Power: 5W (printed).",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7699.jpg",
+    "7700.jpg",
+    "7701.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1088,7 +1232,13 @@
     "Fire TV Stick"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black and white. Power: 9W (printed). P/N PA-1090-7AZ1. Fits come from seller listings."
+   "notes": "Color: Black and white. Power: 9W (printed). P/N PA-1090-7AZ1. Fits come from seller listings.",
+   "photos": [
+    "7696.jpg",
+    "7699.jpg",
+    "7700.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1103,7 +1253,14 @@
     "YI cameras (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: 5W (calculated from volts and amps)."
+   "notes": "Color: White. Power: 5W (calculated from volts and amps).",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7700.jpg",
+    "7701.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1117,7 +1274,14 @@
     "Small devices that charge from a USB cable"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Ivory. Power: 2.5W (calculated from volts and amps). Low power, so slow for phones."
+   "notes": "Color: Ivory. Power: 2.5W (calculated from volts and amps). Low power, so slow for phones.",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7700.jpg",
+    "7704.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1130,7 +1294,14 @@
     "Wyze cameras (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: 5W (calculated from volts and amps). Model looks like KA23-0501000US."
+   "notes": "Color: White. Power: 5W (calculated from volts and amps). Model looks like KA23-0501000US.",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7700.jpg",
+    "7701.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1144,7 +1315,14 @@
     "Small devices that charge from a USB cable"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Power: 10W (calculated from volts and amps). Model looks like NBS10B050200VU; the prongs hide part of it."
+   "notes": "Color: Black. Power: 10W (calculated from volts and amps). Model looks like NBS10B050200VU; the prongs hide part of it.",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7702.jpg",
+    "7703.jpg",
+    "7698.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1159,7 +1337,12 @@
     "Arlo cameras (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02."
+   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02.",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7701.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1173,7 +1356,13 @@
     "LG phones (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: about 4W (calculated from volts and amps). Condition: dirty and stained. Label says \"For use this model only\". Sellers list this model as an LG adapter."
+   "notes": "Color: White. Power: about 4W (calculated from volts and amps). Condition: dirty and stained. Label says \"For use this model only\". Sellers list this model as an LG adapter.",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7701.jpg",
+    "7702.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1188,7 +1377,12 @@
     "Joyetech vape devices (exact model not confirmed)"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7701.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1204,7 +1398,12 @@
     "Arlo Pro 2"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: about 9 to 10W (calculated from volts and amps). P/N 332-11004-01. Fits come from a seller listing."
+   "notes": "Color: White. Power: about 9 to 10W (calculated from volts and amps). P/N 332-11004-01. Fits come from a seller listing.",
+   "photos": [
+    "7696.jpg",
+    "7697.jpg",
+    "7701.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1216,7 +1415,10 @@
     "Threaded vape pen batteries"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. No volts or amps seen in the photo."
+   "notes": "Color: Black. No volts or amps seen in the photo.",
+   "photos": [
+    "7705.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1224,7 +1426,10 @@
    "qty": 1,
    "connector": "USB-A to barrel plug",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 3 to 4 ft, estimated from the photo. Powers a device with a barrel jack from a USB port; check the voltage first. Plug size not measured."
+   "notes": "Color: Black. Length: about 3 to 4 ft, estimated from the photo. Powers a device with a barrel jack from a USB port; check the voltage first. Plug size not measured.",
+   "photos": [
+    "7706.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1237,7 +1442,10 @@
     "Devices with a matching squared figure-8 power socket"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Red zip tie. 18AWGx2C."
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Red zip tie. 18AWGx2C.",
+   "photos": [
+    "7707.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1249,7 +1457,10 @@
     "Other devices with a figure-8 power socket"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Condition: dusty."
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Condition: dusty.",
+   "photos": [
+    "7708.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1260,7 +1471,11 @@
     "TVs, monitors, game consoles and streaming boxes with HDMI"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: one about 10 ft, one about 3 to 6 ft, estimated from the photo."
+   "notes": "Color: Black. Length: one about 10 ft, one about 3 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7659.jpg",
+    "7662.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1271,7 +1486,10 @@
     "TVs, monitors, game consoles and streaming boxes with HDMI"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 8 to 10 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 8 to 10 ft, estimated from the photo.",
+   "photos": [
+    "7660.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1282,7 +1500,10 @@
     "Cameras, camcorders and tablets with a mini HDMI port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo.",
+   "photos": [
+    "7661.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1294,7 +1515,10 @@
     "Cameras, camcorders and tablets with a mini HDMI port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black and gray braid. Length: about 6 ft, estimated from the photo."
+   "notes": "Color: Black and gray braid. Length: about 6 ft, estimated from the photo.",
+   "photos": [
+    "7663.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1302,7 +1526,10 @@
    "qty": 1,
    "connector": "HDMI male to female",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo.",
+   "photos": [
+    "7664.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1313,7 +1540,10 @@
     "Connecting an HDMI device to an older TV with red/white/yellow jacks"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 2 to 3 ft of attached cable, estimated from the photo. HDMI goes in, red/white/yellow comes out."
+   "notes": "Color: Black. Length: about 2 to 3 ft of attached cable, estimated from the photo. HDMI goes in, red/white/yellow comes out.",
+   "photos": [
+    "7667.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1324,7 +1554,10 @@
     "Wired security cameras with BNC video"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 50 ft or more, estimated from the photo. Tied in a large coil."
+   "notes": "Color: Black. Length: about 50 ft or more, estimated from the photo. Tied in a large coil.",
+   "photos": [
+    "7668.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1335,7 +1568,10 @@
     "A digital camera with a matching AV port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, white and yellow plugs. Length: about 4 to 5 ft, estimated from the photo. Could not settle whether the small plug is mini or micro."
+   "notes": "Color: Black, white and yellow plugs. Length: about 4 to 5 ft, estimated from the photo. Could not settle whether the small plug is mini or micro.",
+   "photos": [
+    "7666.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1343,7 +1579,10 @@
    "qty": 1,
    "connector": "Small headphone-style plug, right angle, to yellow and black RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, yellow and black plugs. Length: about 4 to 5 ft, estimated from the photo. Often used to connect a camera or camcorder to a TV."
+   "notes": "Color: Black, yellow and black plugs. Length: about 4 to 5 ft, estimated from the photo. Often used to connect a camera or camcorder to a TV.",
+   "photos": [
+    "7669.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1354,7 +1593,10 @@
     "A digital camera with a matching port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 3 to 5 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 3 to 5 ft, estimated from the photo.",
+   "photos": [
+    "7677.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1362,7 +1604,11 @@
    "qty": 2,
    "connector": "RCA to RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, gold plugs. Length: about 5 to 6 ft each, estimated from the photo. Suits subwoofer or digital audio connections."
+   "notes": "Color: Black, gold plugs. Length: about 5 to 6 ft each, estimated from the photo. Suits subwoofer or digital audio connections.",
+   "photos": [
+    "7670.jpg",
+    "7673.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1370,7 +1616,10 @@
    "qty": 1,
    "connector": "RCA to RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue rings. Length: about 6 ft, estimated from the photo. Suits subwoofer or digital audio connections."
+   "notes": "Color: Black, blue rings. Length: about 6 ft, estimated from the photo. Suits subwoofer or digital audio connections.",
+   "photos": [
+    "7675.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1379,7 +1628,10 @@
    "brand": "Sony",
    "connector": "RCA to RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, orange plugs. Length: about 3 to 4 ft, estimated from the photo. Orange usually means digital audio."
+   "notes": "Color: Black, orange plugs. Length: about 3 to 4 ft, estimated from the photo. Orange usually means digital audio.",
+   "photos": [
+    "7676.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1387,7 +1639,11 @@
    "qty": 2,
    "connector": "Yellow RCA to RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, yellow plugs. Length: about 5 to 6 ft each, estimated from the photo. Photos were taken seconds apart, but the plugs look different, so counted as two."
+   "notes": "Color: Black, yellow plugs. Length: about 5 to 6 ft each, estimated from the photo. Photos were taken seconds apart, but the plugs look different, so counted as two.",
+   "photos": [
+    "7691.jpg",
+    "7692.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1398,7 +1654,10 @@
     "Connecting a phone or player with a headphone jack to a stereo"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, red and white plugs. Length: about 10 to 12 ft, estimated from the photo."
+   "notes": "Color: Black, red and white plugs. Length: about 10 to 12 ft, estimated from the photo.",
+   "photos": [
+    "7671.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1409,7 +1668,10 @@
     "Connecting a phone or player with a headphone jack to a stereo"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, red and black plugs. Length: about 6 ft, estimated from the photo."
+   "notes": "Color: Black, red and black plugs. Length: about 6 ft, estimated from the photo.",
+   "photos": [
+    "7672.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1421,7 +1683,10 @@
     "Connecting a phone or player with a headphone jack to a stereo"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo.",
+   "photos": [
+    "7685.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1429,7 +1694,10 @@
    "qty": 1,
    "connector": "3.5 mm to 3.5 mm",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 4 to 6 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 4 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7674.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1437,7 +1705,10 @@
    "qty": 1,
    "connector": "3.5 mm to 3.5 mm",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, light green plugs. Length: about 5 to 6 ft, estimated from the photo."
+   "notes": "Color: Black, light green plugs. Length: about 5 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7678.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1445,7 +1716,10 @@
    "qty": 1,
    "connector": "3.5 mm to 3.5 mm",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, pale green plugs. Length: about 5 to 6 ft, estimated from the photo."
+   "notes": "Color: Black, pale green plugs. Length: about 5 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7693.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1453,7 +1727,10 @@
    "qty": 1,
    "connector": "RCA to bare wire",
    "fitsBasis": "inferred",
-   "notes": "Color: Black with white stripe. Length: about 10 ft or more, estimated from the photo."
+   "notes": "Color: Black with white stripe. Length: about 10 ft or more, estimated from the photo.",
+   "photos": [
+    "7679.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1464,7 +1741,14 @@
     "Stereos, receivers, DVD players and VCRs"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, red and white plugs. Length: about 3 to 6 ft each, estimated from the photo."
+   "notes": "Color: Black, red and white plugs. Length: about 3 to 6 ft each, estimated from the photo.",
+   "photos": [
+    "7683.jpg",
+    "7687.jpg",
+    "7688.jpg",
+    "7694.jpg",
+    "7695.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1475,7 +1759,10 @@
     "Stereos, receivers, DVD players and VCRs"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, red and black plugs. Length: about 4 to 6 ft, estimated from the photo. Red zip tie."
+   "notes": "Color: Black, red and black plugs. Length: about 4 to 6 ft, estimated from the photo. Red zip tie.",
+   "photos": [
+    "7684.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1483,7 +1770,10 @@
    "qty": 1,
    "connector": "White/yellow RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, white and yellow plugs. Length: about 6 ft, estimated from the photo. Red zip tie."
+   "notes": "Color: Black, white and yellow plugs. Length: about 6 ft, estimated from the photo. Red zip tie.",
+   "photos": [
+    "7686.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1491,7 +1781,10 @@
    "qty": 1,
    "connector": "Yellow/white RCA",
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, yellow and white plugs. Length: about 6 ft, estimated from the photo."
+   "notes": "Color: Gray, yellow and white plugs. Length: about 6 ft, estimated from the photo.",
+   "photos": [
+    "7690.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1502,7 +1795,10 @@
     "DVD players, VCRs and older TVs"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black, red, white and yellow plugs. Length: about 3 to 6 ft, estimated from the photo."
+   "notes": "Color: Black, red, white and yellow plugs. Length: about 3 to 6 ft, estimated from the photo.",
+   "photos": [
+    "7689.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1514,7 +1810,10 @@
     "TVs and players with component video jacks"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo."
+   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo.",
+   "photos": [
+    "7681.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1525,7 +1824,10 @@
     "TVs and players with component video jacks"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo."
+   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo.",
+   "photos": [
+    "7682.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1534,7 +1836,10 @@
    "model": "TV LINK MODULATOR",
    "connector": "RF in/out, CVBS, L, R, IR Emitter, USB 5V",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Puts a red/white/yellow video source onto an antenna or coax TV channel. Has a channel display."
+   "notes": "Color: Black. Puts a red/white/yellow video source onto an antenna or coax TV channel. Has a channel display.",
+   "photos": [
+    "7680.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1542,7 +1847,10 @@
    "qty": 1,
    "connector": "USB-A extension",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 3 ft, estimated from the photo."
+   "notes": "Color: Black. Length: about 3 ft, estimated from the photo.",
+   "photos": [
+    "7712.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1551,7 +1859,10 @@
    "brand": "Philips",
    "connector": "USB-A extension",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length not visible because it is wound inside."
+   "notes": "Color: Black. Length not visible because it is wound inside.",
+   "photos": [
+    "7712.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1562,7 +1873,10 @@
     "Panasonic (printed \"For use with Panasonic\")"
    ],
    "fitsBasis": "printed",
-   "notes": "Color: Black."
+   "notes": "Color: Black.",
+   "photos": [
+    "7712.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1570,7 +1884,10 @@
    "qty": 1,
    "connector": "USB-A to micro-USB-style",
    "fitsBasis": "inferred",
-   "notes": "Color: Black."
+   "notes": "Color: Black.",
+   "photos": [
+    "7712.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1578,7 +1895,10 @@
    "qty": 1,
    "connector": "USB-A to small camera-style plug",
    "fitsBasis": "inferred",
-   "notes": "Color: Black."
+   "notes": "Color: Black.",
+   "photos": [
+    "7712.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1589,7 +1909,10 @@
     "Printers and scanners with a square USB port"
    ],
    "fitsBasis": "inferred",
-   "notes": "Color: Black."
+   "notes": "Color: Black.",
+   "photos": [
+    "7712.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1601,7 +1924,10 @@
    "fits": [
     "Older laptops that take DDR2 SODIMM memory"
    ],
-   "fitsBasis": "inferred"
+   "fitsBasis": "inferred",
+   "photos": [
+    "7717.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1613,7 +1939,10 @@
    "fits": [
     "Older laptops that take DDR2 SODIMM memory"
    ],
-   "fitsBasis": "inferred"
+   "fitsBasis": "inferred",
+   "photos": [
+    "7717.jpg"
+   ]
   },
   {
    "box": "E2",
@@ -1625,7 +1954,10 @@
    "fits": [
     "Older laptops that take DDR2 SODIMM memory"
    ],
-   "fitsBasis": "inferred"
+   "fitsBasis": "inferred",
+   "photos": [
+    "7717.jpg"
+   ]
   }
  ]
 }
