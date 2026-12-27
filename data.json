@@ -1,0 +1,1631 @@
+{
+ "boxes": [
+  {
+   "id": "A1",
+   "title": "Outdoor electronics"
+  },
+  {
+   "id": "A2",
+   "title": "Christmas"
+  },
+  {
+   "id": "A3",
+   "title": "Fire stuff"
+  },
+  {
+   "id": "A4",
+   "title": "Christmas"
+  },
+  {
+   "id": "A5",
+   "title": "Power & pneumatic tools"
+  },
+  {
+   "id": "A6",
+   "title": "Pneumatic & corded tools"
+  },
+  {
+   "id": "A7",
+   "title": "Off-road recovery gear"
+  },
+  {
+   "id": "A8",
+   "title": "Electrical"
+  },
+  {
+   "id": "B1",
+   "title": "Open house & party supplies"
+  },
+  {
+   "id": "B2",
+   "title": "Crafts & art supplies"
+  },
+  {
+   "id": "B3",
+   "title": "Puppy toys"
+  },
+  {
+   "id": "B4",
+   "title": "Extension cords"
+  },
+  {
+   "id": "B5",
+   "title": "Water pumps"
+  },
+  {
+   "id": "B6",
+   "title": "Variety"
+  },
+  {
+   "id": "B7",
+   "title": ""
+  },
+  {
+   "id": "B8",
+   "title": "Battery chargers & jumper cables"
+  },
+  {
+   "id": "B9",
+   "title": "Paint & caulk"
+  },
+  {
+   "id": "B10",
+   "title": "Paint & caulk"
+  },
+  {
+   "id": "B11",
+   "title": "Plumbing"
+  },
+  {
+   "id": "B12",
+   "title": "Miscellaneous"
+  },
+  {
+   "id": "C1",
+   "title": "TV mounts & stands"
+  },
+  {
+   "id": "C2",
+   "title": "Tackle boxes"
+  },
+  {
+   "id": "C3",
+   "title": "Power & pneumatic tools"
+  },
+  {
+   "id": "C4",
+   "title": "Painting supplies"
+  },
+  {
+   "id": "C5",
+   "title": "Mason jars"
+  },
+  {
+   "id": "C6",
+   "title": "Garden stakes"
+  },
+  {
+   "id": "C7",
+   "title": "Rope, wire & chain"
+  },
+  {
+   "id": "C8",
+   "title": "Garden fertilizer & soil"
+  },
+  {
+   "id": "D1",
+   "title": "Lighting"
+  },
+  {
+   "id": "D2",
+   "title": "Light bulbs"
+  },
+  {
+   "id": "D3",
+   "title": "Puppy gear"
+  },
+  {
+   "id": "D4",
+   "title": "Gift wrap"
+  },
+  {
+   "id": "D5",
+   "title": "Freeze prep"
+  },
+  {
+   "id": "D6",
+   "title": "Christmas lights & outdoor extension cords"
+  },
+  {
+   "id": "D7",
+   "title": "Halloween, New Year’s & Fourth of July"
+  },
+  {
+   "id": "D8",
+   "title": "Easter & St. Patrick’s Day"
+  },
+  {
+   "id": "E1",
+   "title": ""
+  },
+  {
+   "id": "E2",
+   "title": ""
+  }
+ ],
+ "items": [
+  {
+   "box": "B1",
+   "name": "Balloons",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Batting",
+   "qty": 1
+  },
+  {
+   "box": "B8",
+   "name": "Battery chargers",
+   "qty": 1
+  },
+  {
+   "box": "D5",
+   "name": "Binder clips",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Canvases",
+   "qty": 1
+  },
+  {
+   "box": "B9",
+   "name": "Caulk",
+   "qty": 1
+  },
+  {
+   "box": "B10",
+   "name": "Caulk",
+   "qty": 1
+  },
+  {
+   "box": "C4",
+   "name": "Caulk",
+   "qty": 1
+  },
+  {
+   "box": "C7",
+   "name": "Chain",
+   "qty": 1
+  },
+  {
+   "box": "A2",
+   "name": "Christmas décor",
+   "qty": 1
+  },
+  {
+   "box": "A4",
+   "name": "Christmas décor",
+   "qty": 1
+  },
+  {
+   "box": "D6",
+   "name": "Christmas lights",
+   "qty": 1
+  },
+  {
+   "box": "D1",
+   "name": "Clamp lights",
+   "qty": 1
+  },
+  {
+   "box": "B6",
+   "name": "Clocks, analog wall",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Copper leaf",
+   "qty": 1
+  },
+  {
+   "box": "A6",
+   "name": "Corded tools",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Craft supplies",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "Cups, plates & napkins",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "Cutlery, disposable",
+   "qty": 1
+  },
+  {
+   "box": "A1",
+   "name": "Door locks, automatic",
+   "qty": 1
+  },
+  {
+   "box": "C4",
+   "name": "Drop cloths",
+   "qty": 1
+  },
+  {
+   "box": "D8",
+   "name": "Easter",
+   "qty": 1
+  },
+  {
+   "box": "A8",
+   "name": "Electrical",
+   "qty": 1
+  },
+  {
+   "box": "B6",
+   "name": "Exit sign",
+   "qty": 1
+  },
+  {
+   "box": "B4",
+   "name": "Extension cords",
+   "qty": 1
+  },
+  {
+   "box": "D6",
+   "name": "Extension cords",
+   "qty": 1
+  },
+  {
+   "box": "C8",
+   "name": "Fertilizer",
+   "qty": 1
+  },
+  {
+   "box": "B6",
+   "name": "Fire alarm pulls",
+   "qty": 1
+  },
+  {
+   "box": "A3",
+   "name": "Fire stuff",
+   "qty": 1
+  },
+  {
+   "box": "D7",
+   "name": "Fourth of July",
+   "qty": 1
+  },
+  {
+   "box": "D5",
+   "name": "Freeze covers, plants",
+   "qty": 1
+  },
+  {
+   "box": "C8",
+   "name": "Garden soil",
+   "qty": 1
+  },
+  {
+   "box": "C6",
+   "name": "Garden stakes",
+   "qty": 1
+  },
+  {
+   "box": "D4",
+   "name": "Gift wrap",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Glitter, black",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "Glitter hairspray",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Gold leaf",
+   "qty": 1
+  },
+  {
+   "box": "A5",
+   "name": "Grinders",
+   "qty": 1
+  },
+  {
+   "box": "A6",
+   "name": "Grinders",
+   "qty": 1
+  },
+  {
+   "box": "D7",
+   "name": "Halloween",
+   "qty": 1
+  },
+  {
+   "box": "D3",
+   "name": "Harnesses",
+   "qty": 1
+  },
+  {
+   "box": "D5",
+   "name": "Heaters, outdoor",
+   "qty": 1
+  },
+  {
+   "box": "A7",
+   "name": "Jack, 12-ton",
+   "qty": 1
+  },
+  {
+   "box": "A7",
+   "name": "Jack stand",
+   "qty": 1
+  },
+  {
+   "box": "A5",
+   "name": "Jigsaw",
+   "qty": 1
+  },
+  {
+   "box": "B8",
+   "name": "Jumper cables",
+   "qty": 1
+  },
+  {
+   "box": "B6",
+   "name": "Keep Out signs",
+   "qty": 1
+  },
+  {
+   "box": "B12",
+   "name": "Knickknacks",
+   "qty": 1
+  },
+  {
+   "box": "D1",
+   "name": "LED strip lights",
+   "qty": 1
+  },
+  {
+   "box": "D3",
+   "name": "Leashes",
+   "qty": 1
+  },
+  {
+   "box": "B6",
+   "name": "License plates, old",
+   "qty": 1
+  },
+  {
+   "box": "D2",
+   "name": "Light bulbs",
+   "qty": 1
+  },
+  {
+   "box": "C5",
+   "name": "Mason jars",
+   "qty": 1
+  },
+  {
+   "box": "A3",
+   "name": "Metal polishing kit",
+   "qty": 1
+  },
+  {
+   "box": "D7",
+   "name": "New Year’s",
+   "qty": 1
+  },
+  {
+   "box": "A7",
+   "name": "Off-road recovery gear",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "Open house supplies",
+   "qty": 1
+  },
+  {
+   "box": "D1",
+   "name": "Outdoor accent lighting",
+   "qty": 1
+  },
+  {
+   "box": "D1",
+   "name": "Outlet timers",
+   "qty": 1
+  },
+  {
+   "box": "C4",
+   "name": "Paint brushes",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Painting supplies, art",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "Party supplies",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Pencils, fine art",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Pipe cleaners",
+   "qty": 1
+  },
+  {
+   "box": "C6",
+   "name": "Plastic stakes",
+   "qty": 1
+  },
+  {
+   "box": "B11",
+   "name": "Plumbing",
+   "qty": 1
+  },
+  {
+   "box": "A5",
+   "name": "Pneumatic tools",
+   "qty": 1
+  },
+  {
+   "box": "A6",
+   "name": "Pneumatic tools",
+   "qty": 1
+  },
+  {
+   "box": "C3",
+   "name": "Pneumatic tools",
+   "qty": 1
+  },
+  {
+   "box": "A5",
+   "name": "Power tools",
+   "qty": 1
+  },
+  {
+   "box": "C3",
+   "name": "Power tools",
+   "qty": 1
+  },
+  {
+   "box": "B3",
+   "name": "Puppy toys",
+   "qty": 1
+  },
+  {
+   "box": "D3",
+   "name": "Puppy toys",
+   "qty": 1
+  },
+  {
+   "box": "A1",
+   "name": "Receivers, outdoor",
+   "qty": 1
+  },
+  {
+   "box": "A1",
+   "name": "Ring outdoor camera",
+   "qty": 1
+  },
+  {
+   "box": "C7",
+   "name": "Rope",
+   "qty": 1
+  },
+  {
+   "box": "C4",
+   "name": "Sandpaper",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Silver leaf",
+   "qty": 1
+  },
+  {
+   "box": "A1",
+   "name": "Speakers, outdoor",
+   "qty": 1
+  },
+  {
+   "box": "B9",
+   "name": "Spray paint",
+   "qty": 1
+  },
+  {
+   "box": "B10",
+   "name": "Spray paint",
+   "qty": 1
+  },
+  {
+   "box": "D8",
+   "name": "St. Patrick’s Day",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "String",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Styrofoam plant forms",
+   "qty": 1
+  },
+  {
+   "box": "B1",
+   "name": "Table runner, sequin",
+   "qty": 1
+  },
+  {
+   "box": "C2",
+   "name": "Tackle boxes",
+   "qty": 1
+  },
+  {
+   "box": "C1",
+   "name": "TV mounts & stands",
+   "qty": 1
+  },
+  {
+   "box": "A3",
+   "name": "Ultrasound machine",
+   "qty": 1
+  },
+  {
+   "box": "B6",
+   "name": "Vaporizer",
+   "qty": 1
+  },
+  {
+   "box": "B9",
+   "name": "Wall paint",
+   "qty": 1
+  },
+  {
+   "box": "B10",
+   "name": "Wall paint",
+   "qty": 1
+  },
+  {
+   "box": "B5",
+   "name": "Water pumps",
+   "qty": 1
+  },
+  {
+   "box": "B2",
+   "name": "Watercolors",
+   "qty": 1
+  },
+  {
+   "box": "C7",
+   "name": "Wire",
+   "qty": 1
+  },
+  {
+   "box": "C6",
+   "name": "Wooden stakes",
+   "qty": 1
+  },
+  {
+   "box": "D1",
+   "name": "Work lights, outdoor",
+   "qty": 1
+  },
+  {
+   "box": "E1",
+   "name": "HDMI to DVI cable, black",
+   "qty": 1,
+   "connector": "HDMI to DVI",
+   "fits": [
+    "Connecting an HDMI device to a DVI monitor"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Two ferrites. Photographed twice; counted as one."
+  },
+  {
+   "box": "E1",
+   "name": "VGA monitor cable, blue plugs",
+   "qty": 1,
+   "connector": "VGA to VGA",
+   "fits": [
+    "Older computers, monitors and projectors with VGA"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible. Photographed twice; counted as one."
+  },
+  {
+   "box": "E1",
+   "name": "DVI monitor cable",
+   "qty": 1,
+   "connector": "DVI to DVI",
+   "fits": [
+    "Computers and monitors with DVI"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, white plugs. Length: about 6 ft, estimated from the photo. Has a ferrite. Cable is printed HONGLIN LM. Photographed twice; counted as one."
+  },
+  {
+   "box": "E1",
+   "name": "Belkin Pro Series cable with mini gender changer, beige",
+   "qty": 1,
+   "brand": "Belkin",
+   "connector": "VGA-style plug (three rows of pins); other end has a yellow Mini Gender Changer with a two-row plug",
+   "fitsBasis": "inferred",
+   "notes": "Color: Beige. Length: about 6 ft, estimated from the photo. Yellow zip tie. Gender changer is printed U.S.A. Patent 5199906. Photographed twice; counted as one."
+  },
+  {
+   "box": "E1",
+   "name": "Optical audio cable, thin black",
+   "qty": 1,
+   "connector": "Optical (TOSLINK)",
+   "fits": [
+    "TVs, soundbars and receivers with optical audio",
+    "Apple TV A1469 (optical audio port)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Two photos taken seconds apart; counted as one."
+  },
+  {
+   "box": "E1",
+   "name": "Optical audio cable, thin, gold-colored tips",
+   "qty": 1,
+   "connector": "Optical (TOSLINK)",
+   "fits": [
+    "TVs, soundbars and receivers with optical audio",
+    "Apple TV A1469 (optical audio port)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Two photos taken seconds apart; counted as one."
+  },
+  {
+   "box": "E1",
+   "name": "Optical audio cable, thick",
+   "qty": 1,
+   "brand": "AmazonBasics",
+   "connector": "Optical (TOSLINK)",
+   "fits": [
+    "TVs, soundbars and receivers with optical audio",
+    "Apple TV A1469 (optical audio port)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Low-loss text is printed along the jacket."
+  },
+  {
+   "box": "E1",
+   "name": "VGA monitor cable, blue plugs, two ferrites",
+   "qty": 1,
+   "connector": "VGA to VGA",
+   "fits": [
+    "Older computers, monitors and projectors with VGA"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "VGA monitor cable, blue plugs",
+   "qty": 1,
+   "connector": "VGA to VGA",
+   "fits": [
+    "Older computers, monitors and projectors with VGA"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible."
+  },
+  {
+   "box": "E1",
+   "name": "Parallel printer cable, beige",
+   "qty": 1,
+   "connector": "25-pin parallel to 36-pin Centronics",
+   "fits": [
+    "Older printers with a parallel port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Beige. Length: about 6 to 10 ft, estimated from the photo. Red zip ties."
+  },
+  {
+   "box": "E1",
+   "name": "Flat phone cord, black",
+   "qty": 3,
+   "connector": "Modular phone plug",
+   "fits": [
+    "Landline phones, fax machines and modems"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, clear plugs. Length: one about 15 to 25 ft (thickest bundle), the other two about 7 to 12 ft, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "Phone cord, gray, green plugs",
+   "qty": 1,
+   "connector": "Modular phone plug",
+   "fits": [
+    "Landline phones, fax machines and modems"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Gray, green plugs. Length: about 6 to 7 ft, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "Phone cord, gray, clear plugs",
+   "qty": 1,
+   "connector": "Modular phone plug",
+   "fits": [
+    "Landline phones, fax machines and modems"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Gray, clear plugs. Length: about 6 to 7 ft, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "Phone jack coupler, ivory",
+   "qty": 1,
+   "connector": "Modular phone jack",
+   "fitsBasis": "inferred",
+   "notes": "Color: Ivory. For joining or extending phone cords."
+  },
+  {
+   "box": "E1",
+   "name": "Phone jack box with short cord, black",
+   "qty": 1,
+   "connector": "Modular phone plug and jack",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 3 in cord, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "Figure-8 power cord with European plug",
+   "qty": 1,
+   "connector": "Figure-8 (C7) to European 2-round-pin",
+   "fits": [
+    "Devices with a figure-8 power socket, in Europe"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Needs a plug adapter to work in a US outlet."
+  },
+  {
+   "box": "E1",
+   "name": "Figure-8 power cord, flat, right-angle end",
+   "qty": 1,
+   "connector": "Figure-8 (C7), right angle, to US 2-prong",
+   "fits": [
+    "Apple TV A1469 (figure-8 power socket)",
+    "Other devices with a figure-8 power socket"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "Figure-8 power cord, black",
+   "qty": 1,
+   "connector": "Figure-8 (C7) to US 2-prong",
+   "fits": [
+    "Apple TV A1469 (figure-8 power socket)",
+    "Other devices with a figure-8 power socket"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E1",
+   "name": "Extension cord, gray, 3-prong, several outlets",
+   "qty": 1,
+   "connector": "US 3-prong",
+   "fitsBasis": "inferred",
+   "notes": "Color: Gray. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie."
+  },
+  {
+   "box": "E1",
+   "name": "Extension cord, green, 2-prong, dirty",
+   "qty": 1,
+   "connector": "US 2-prong",
+   "fitsBasis": "inferred",
+   "notes": "Color: Green. Length: about 9 to 12 ft, estimated from the photo. Condition: dirty. Tag is only partly legible; it includes warnings about indoor storage and not using it when wet."
+  },
+  {
+   "box": "E1",
+   "name": "Extension cord, white, 2-prong",
+   "qty": 2,
+   "connector": "US 2-prong",
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Length: about 6 to 9 ft each, estimated from the photo. Condition: used, some dirt."
+  },
+  {
+   "box": "E1",
+   "name": "Extension cord, old ivory, 2-prong",
+   "qty": 1,
+   "input": "125 VOLTS, 1250 WATTS",
+   "connector": "US 2-prong",
+   "fitsBasis": "inferred",
+   "notes": "Color: Ivory, yellowed. Length: about 9 ft, estimated from the photo. Condition: old; check the insulation before use. Tag is only partly legible."
+  },
+  {
+   "box": "E1",
+   "name": "Extension cord, brown, 2-prong",
+   "qty": 1,
+   "connector": "US 2-prong",
+   "fitsBasis": "inferred",
+   "notes": "Color: Brown. Length: about 6 to 9 ft, estimated from the photo. Red zip tie."
+  },
+  {
+   "box": "E1",
+   "name": "Extension cord, green, 2-prong, with outlet covers",
+   "qty": 1,
+   "connector": "US 2-prong",
+   "fitsBasis": "inferred",
+   "notes": "Color: Green. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie."
+  },
+  {
+   "box": "E1",
+   "name": "IR emitter cable, two heads",
+   "qty": 1,
+   "connector": "3.5 mm-style plug",
+   "fits": [
+    "May go with the TV Link Modulator in box E2, which has an IR Emitter jack"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, dark red heads. Length: about 4 to 6 ft, estimated from the photo. Relays remote control signals to equipment inside a cabinet."
+  },
+  {
+   "box": "E1",
+   "name": "Apple TV with aluminum remote and power cord",
+   "qty": 1,
+   "brand": "Apple",
+   "model": "A1469",
+   "input": "100-240V 50-60Hz 0.3A",
+   "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, silver remote. Condition: scuffed. EMC 2633."
+  },
+  {
+   "box": "E1",
+   "name": "Apple TV with aluminum remote and power cord (remote is stained)",
+   "qty": 1,
+   "brand": "Apple",
+   "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, silver remote. Condition: scuffed, remote stained."
+  },
+  {
+   "box": "E1",
+   "name": "Apple TV with aluminum remote and power cord",
+   "qty": 1,
+   "brand": "Apple",
+   "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, silver remote. Condition: scuffed. Model text is faint; it may read A1469."
+  },
+  {
+   "box": "E1",
+   "name": "Sony FM Walkman radio, blue",
+   "qty": 2,
+   "brand": "Sony",
+   "fitsBasis": "inferred",
+   "notes": "Color: Blue. Portable FM radio. Model on the bottom starts with SRF; the rest is not legible."
+  },
+  {
+   "box": "E2",
+   "name": "12V 2A power supply",
+   "qty": 1,
+   "brand": "CS",
+   "model": "CS-1202000",
+   "input": "100-240V 1.5A max",
+   "output": "12V 2A",
+   "connector": "Barrel plug, center positive",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 4 to 5 ft cord, estimated from the photo. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Device not named on the label."
+  },
+  {
+   "box": "E2",
+   "name": "5V 1A power supply, barrel plug",
+   "qty": 1,
+   "model": "JTHY-0501000",
+   "input": "100-240VAC 50/60Hz 0.3A",
+   "output": "5V 1A",
+   "connector": "Barrel plug",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 3 to 5 ft cord, estimated from the photo. Power: 5W (calculated from volts and amps). Plug size not measured. Device not named on the label."
+  },
+  {
+   "box": "E2",
+   "name": "12V 850mA AC adapter",
+   "qty": 1,
+   "model": "L5A-120085R",
+   "input": "120VAC 60Hz",
+   "output": "12VDC 850mA",
+   "connector": "Barrel plug, center positive",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 5 to 6 ft cord, estimated from the photo. Power: 10.2W (calculated from volts and amps). Older heavy transformer type. Plug size not measured. Device not named on the label."
+  },
+  {
+   "box": "E2",
+   "name": "5V 500mA adapter, mini-USB-style plug",
+   "qty": 1,
+   "model": "SAPA05005US",
+   "input": "AC100-240V 50-60Hz 0.3A",
+   "output": "5V 500mA",
+   "connector": "Mini-USB-style plug",
+   "fits": [
+    "Older small devices with a mini-USB charging port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 4 to 6 ft cord, estimated from the photo. Power: 2.5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "6V 100mA audio/video power supply",
+   "qty": 1,
+   "model": "S003ATU0600010",
+   "input": "100-240V 50/60Hz 150mA",
+   "output": "6.0V 100mA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 to 10 ft cord, estimated from the photo. Power: 0.6W (calculated from volts and amps). Center positive. The plug end is not visible in the photo. Brand logo not identified."
+  },
+  {
+   "box": "E2",
+   "name": "Netgear 12V 1.5A adapter",
+   "qty": 1,
+   "brand": "Netgear",
+   "model": "AD817F10",
+   "input": "100-120V 50/60Hz 0.56A",
+   "output": "12V 1.5A",
+   "connector": "Barrel plug",
+   "fits": [
+    "A Netgear device that needs 12V 1.5A (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 ft cord, estimated from the photo. Power: 18W (calculated from volts and amps). P/N 332-10301-02. Plug size not measured."
+  },
+  {
+   "box": "E2",
+   "name": "USB wall charger, black oval, Travel Charger",
+   "qty": 1,
+   "model": "TN-050100U4A",
+   "input": "100-240V 0.15A",
+   "output": "5.0V 1.0A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Small devices that charge from a USB cable"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "USB wall charger, black",
+   "qty": 1,
+   "model": "MU05BP050100-A1",
+   "input": "100-240V 0.15A",
+   "output": "5V 1A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Small devices that charge from a USB cable"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "Apple USB wall charger, white cube",
+   "qty": 1,
+   "brand": "Apple",
+   "model": "A1385",
+   "output": "5V 1A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "iPhones and iPods, with a USB-A cable"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Power: 5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "Retevis USB wall charger",
+   "qty": 1,
+   "brand": "Retevis",
+   "model": "DSA-5PF07-05 FUS 050100",
+   "input": "100-240V 0.2A",
+   "output": "+5V 1A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Retevis two-way radio with a USB charger (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "Amazon 5W USB wall charger",
+   "qty": 2,
+   "brand": "Amazon",
+   "model": "FANA7R",
+   "input": "100-240V 0.15A",
+   "output": "5V 1A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Kindle e-readers and other small USB devices"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black and white. Power: 5W (printed)."
+  },
+  {
+   "box": "E2",
+   "name": "Amazon 9W USB wall charger",
+   "qty": 1,
+   "brand": "Amazon",
+   "model": "LY87DR",
+   "input": "100-240V 0.3A",
+   "output": "5.2V 1.8A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Fire tablets",
+    "Kindle e-readers",
+    "Echo Dot (older, USB-powered)",
+    "Fire TV Stick"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black and white. Power: 9W (printed). P/N PA-1090-7AZ1. Fits come from seller listings."
+  },
+  {
+   "box": "E2",
+   "name": "YI USB wall charger",
+   "qty": 2,
+   "brand": "YI",
+   "model": "TPA-46B050100UU",
+   "input": "100-240V 0.2A",
+   "output": "5.0V 1000mA",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "YI cameras (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Power: 5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "USB wall charger, ivory",
+   "qty": 1,
+   "model": "SUV-005-050-050-A8",
+   "input": "100-240V 0.15A",
+   "output": "5V 500mA",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Small devices that charge from a USB cable"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Ivory. Power: 2.5W (calculated from volts and amps). Low power, so slow for phones."
+  },
+  {
+   "box": "E2",
+   "name": "Wyze USB wall charger",
+   "qty": 1,
+   "brand": "Wyze",
+   "output": "5V 1000mA",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Wyze cameras (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Power: 5W (calculated from volts and amps). Model looks like KA23-0501000US."
+  },
+  {
+   "box": "E2",
+   "name": "Mass Power USB wall charger, black",
+   "qty": 1,
+   "brand": "Mass Power",
+   "input": "100-240V 0.3A",
+   "output": "5.0V 2.0A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Small devices that charge from a USB cable"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Power: 10W (calculated from volts and amps). Model looks like NBS10B050200VU; the prongs hide part of it."
+  },
+  {
+   "box": "E2",
+   "name": "Arlo USB wall charger",
+   "qty": 1,
+   "brand": "Arlo",
+   "model": "AD2037320",
+   "input": "100-240V 0.3A",
+   "output": "5.0V 2.0A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Arlo cameras (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02."
+  },
+  {
+   "box": "E2",
+   "name": "USB travel adapter, white",
+   "qty": 1,
+   "model": "MCS-02WPE",
+   "input": "100-240V 0.2A",
+   "output": "5.0V 0.85A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "LG phones (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Power: about 4W (calculated from volts and amps). Condition: dirty and stained. Label says \"For use this model only\". Sellers list this model as an LG adapter."
+  },
+  {
+   "box": "E2",
+   "name": "Joyetech USB wall charger",
+   "qty": 1,
+   "brand": "Joyetech",
+   "model": "BEK-QC-001",
+   "input": "100-240V 100mA",
+   "output": "5.0V 1000mA",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Joyetech vape devices (exact model not confirmed)"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps)."
+  },
+  {
+   "box": "E2",
+   "name": "Netgear Quick Charge USB wall charger",
+   "qty": 1,
+   "brand": "Netgear",
+   "model": "AD2085320",
+   "input": "100-240V 0.3A",
+   "output": "5V 1.8A or 9V 1.1A",
+   "connector": "USB-A socket (charging cable not included)",
+   "fits": [
+    "Arlo Pro",
+    "Arlo Pro 2"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: White. Power: about 9 to 10W (calculated from volts and amps). P/N 332-11004-01. Fits come from a seller listing."
+  },
+  {
+   "box": "E2",
+   "name": "VaporTech USB vape battery charger",
+   "qty": 1,
+   "brand": "VaporTech",
+   "connector": "USB-A to threaded battery socket",
+   "fits": [
+    "Threaded vape pen batteries"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. No volts or amps seen in the photo."
+  },
+  {
+   "box": "E2",
+   "name": "USB to barrel plug power cable, smiley on plug",
+   "qty": 1,
+   "connector": "USB-A to barrel plug",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 3 to 4 ft, estimated from the photo. Powers a device with a barrel jack from a USB port; check the voltage first. Plug size not measured."
+  },
+  {
+   "box": "E2",
+   "name": "2-prong power cord, one side squared",
+   "qty": 1,
+   "brand": "I-SHENG",
+   "model": "IS-033A",
+   "connector": "Figure-8 with one squared side, to US 2-prong",
+   "fits": [
+    "Devices with a matching squared figure-8 power socket"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Red zip tie. 18AWGx2C."
+  },
+  {
+   "box": "E2",
+   "name": "Figure-8 power cord",
+   "qty": 1,
+   "connector": "Figure-8 (C7) to US 2-prong",
+   "fits": [
+    "Apple TV A1469 (figure-8 power socket)",
+    "Other devices with a figure-8 power socket"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Condition: dusty."
+  },
+  {
+   "box": "E2",
+   "name": "HDMI cable",
+   "qty": 2,
+   "connector": "HDMI to HDMI",
+   "fits": [
+    "TVs, monitors, game consoles and streaming boxes with HDMI"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: one about 10 ft, one about 3 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "HDMI cable, High Speed with Ethernet",
+   "qty": 1,
+   "connector": "HDMI to HDMI",
+   "fits": [
+    "TVs, monitors, game consoles and streaming boxes with HDMI"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 8 to 10 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "HDMI to mini HDMI cable",
+   "qty": 1,
+   "connector": "HDMI to mini HDMI",
+   "fits": [
+    "Cameras, camcorders and tablets with a mini HDMI port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "iVANKY braided HDMI cable, small end looks like mini HDMI",
+   "qty": 1,
+   "brand": "iVANKY",
+   "connector": "HDMI to what looks like mini HDMI",
+   "fits": [
+    "Cameras, camcorders and tablets with a mini HDMI port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black and gray braid. Length: about 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "HDMI extension cable",
+   "qty": 1,
+   "connector": "HDMI male to female",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "HDMI to AV converter box",
+   "qty": 1,
+   "connector": "HDMI to red/white/yellow RCA",
+   "fits": [
+    "Connecting an HDMI device to an older TV with red/white/yellow jacks"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 2 to 3 ft of attached cable, estimated from the photo. HDMI goes in, red/white/yellow comes out."
+  },
+  {
+   "box": "E2",
+   "name": "Security camera cable, long",
+   "qty": 1,
+   "connector": "BNC video and red DC power jack",
+   "fits": [
+    "Wired security cameras with BNC video"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 50 ft or more, estimated from the photo. Tied in a large coil."
+  },
+  {
+   "box": "E2",
+   "name": "Camera AV cable, small USB-style plug to RCA",
+   "qty": 1,
+   "connector": "Small USB-style plug to white and yellow RCA",
+   "fits": [
+    "A digital camera with a matching AV port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, white and yellow plugs. Length: about 4 to 5 ft, estimated from the photo. Could not settle whether the small plug is mini or micro."
+  },
+  {
+   "box": "E2",
+   "name": "AV cable, small right-angle plug to RCA",
+   "qty": 1,
+   "connector": "Small headphone-style plug, right angle, to yellow and black RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, yellow and black plugs. Length: about 4 to 5 ft, estimated from the photo. Often used to connect a camera or camcorder to a TV."
+  },
+  {
+   "box": "E2",
+   "name": "Camera cable, flat multi-pin plug to RCA and USB",
+   "qty": 1,
+   "connector": "Small flat multi-pin plug to yellow RCA and USB-A",
+   "fits": [
+    "A digital camera with a matching port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 3 to 5 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Single RCA cable, heavy, gold plugs",
+   "qty": 2,
+   "connector": "RCA to RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, gold plugs. Length: about 5 to 6 ft each, estimated from the photo. Suits subwoofer or digital audio connections."
+  },
+  {
+   "box": "E2",
+   "name": "Single RCA cable, heavy, blue rings",
+   "qty": 1,
+   "connector": "RCA to RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, blue rings. Length: about 6 ft, estimated from the photo. Suits subwoofer or digital audio connections."
+  },
+  {
+   "box": "E2",
+   "name": "Sony single RCA cable, orange plugs",
+   "qty": 1,
+   "brand": "Sony",
+   "connector": "RCA to RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, orange plugs. Length: about 3 to 4 ft, estimated from the photo. Orange usually means digital audio."
+  },
+  {
+   "box": "E2",
+   "name": "Single RCA video cable, yellow plugs",
+   "qty": 2,
+   "connector": "Yellow RCA to RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, yellow plugs. Length: about 5 to 6 ft each, estimated from the photo. Photos were taken seconds apart, but the plugs look different, so counted as two."
+  },
+  {
+   "box": "E2",
+   "name": "Headphone plug to RCA cable, red/white",
+   "qty": 1,
+   "connector": "3.5 mm to red/white RCA",
+   "fits": [
+    "Connecting a phone or player with a headphone jack to a stereo"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, red and white plugs. Length: about 10 to 12 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Headphone plug to RCA cable, red/black",
+   "qty": 1,
+   "connector": "3.5 mm to red/black RCA",
+   "fits": [
+    "Connecting a phone or player with a headphone jack to a stereo"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, red and black plugs. Length: about 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Gigaware headphone plug to RCA cable",
+   "qty": 1,
+   "brand": "Gigaware",
+   "connector": "3.5 mm to red/white RCA",
+   "fits": [
+    "Connecting a phone or player with a headphone jack to a stereo"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Aux cable, black",
+   "qty": 1,
+   "connector": "3.5 mm to 3.5 mm",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 4 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Aux cable, light green plugs",
+   "qty": 1,
+   "connector": "3.5 mm to 3.5 mm",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, light green plugs. Length: about 5 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Aux cable, pale green plugs, two ferrites",
+   "qty": 1,
+   "connector": "3.5 mm to 3.5 mm",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, pale green plugs. Length: about 5 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "RCA plug to bare wire, black/white striped",
+   "qty": 1,
+   "connector": "RCA to bare wire",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black with white stripe. Length: about 10 ft or more, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Stereo RCA cable, red/white",
+   "qty": 5,
+   "connector": "Red/white RCA to RCA",
+   "fits": [
+    "Stereos, receivers, DVD players and VCRs"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, red and white plugs. Length: about 3 to 6 ft each, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Stereo RCA cable, red/black",
+   "qty": 1,
+   "connector": "Red/black RCA to RCA",
+   "fits": [
+    "Stereos, receivers, DVD players and VCRs"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, red and black plugs. Length: about 4 to 6 ft, estimated from the photo. Red zip tie."
+  },
+  {
+   "box": "E2",
+   "name": "RCA cable, white/yellow",
+   "qty": 1,
+   "connector": "White/yellow RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, white and yellow plugs. Length: about 6 ft, estimated from the photo. Red zip tie."
+  },
+  {
+   "box": "E2",
+   "name": "RCA cable, gray, yellow/white",
+   "qty": 1,
+   "connector": "Yellow/white RCA",
+   "fitsBasis": "inferred",
+   "notes": "Color: Gray, yellow and white plugs. Length: about 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "RCA AV cable, red/white/yellow",
+   "qty": 1,
+   "connector": "Red/white/yellow RCA",
+   "fits": [
+    "DVD players, VCRs and older TVs"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black, red, white and yellow plugs. Length: about 3 to 6 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Component video cable, gray, tagged",
+   "qty": 1,
+   "model": "1000944-1",
+   "connector": "Component video (RCA)",
+   "fits": [
+    "TVs and players with component video jacks"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Component video cable, gray",
+   "qty": 1,
+   "connector": "Component video (RCA)",
+   "fits": [
+    "TVs and players with component video jacks"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "TV Link Modulator (AV to antenna-style converter)",
+   "qty": 1,
+   "model": "TV LINK MODULATOR",
+   "connector": "RF in/out, CVBS, L, R, IR Emitter, USB 5V",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Puts a red/white/yellow video source onto an antenna or coax TV channel. Has a channel display."
+  },
+  {
+   "box": "E2",
+   "name": "USB extension cable",
+   "qty": 1,
+   "connector": "USB-A extension",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length: about 3 ft, estimated from the photo."
+  },
+  {
+   "box": "E2",
+   "name": "Philips retractable USB extension cable",
+   "qty": 1,
+   "brand": "Philips",
+   "connector": "USB-A extension",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black. Length not visible because it is wound inside."
+  },
+  {
+   "box": "E2",
+   "name": "USB adapter for Panasonic",
+   "qty": 1,
+   "connector": "USB-A to small camera plug",
+   "fits": [
+    "Panasonic (printed \"For use with Panasonic\")"
+   ],
+   "fitsBasis": "printed",
+   "notes": "Color: Black."
+  },
+  {
+   "box": "E2",
+   "name": "USB adapter, micro-USB-style",
+   "qty": 1,
+   "connector": "USB-A to micro-USB-style",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black."
+  },
+  {
+   "box": "E2",
+   "name": "USB adapter, small camera-style plug, no label",
+   "qty": 1,
+   "connector": "USB-A to small camera-style plug",
+   "fitsBasis": "inferred",
+   "notes": "Color: Black."
+  },
+  {
+   "box": "E2",
+   "name": "USB-A to USB-B adapter",
+   "qty": 1,
+   "connector": "USB-A to USB-B",
+   "fits": [
+    "Printers and scanners with a square USB port"
+   ],
+   "fitsBasis": "inferred",
+   "notes": "Color: Black."
+  },
+  {
+   "box": "E2",
+   "name": "Laptop memory, 2GB DDR2",
+   "qty": 2,
+   "brand": "Micron",
+   "model": "MT16HTF25664HY-800E1",
+   "connector": "DDR2 laptop (PC2-6400S)",
+   "fits": [
+    "Older laptops that take DDR2 SODIMM memory"
+   ],
+   "fitsBasis": "inferred"
+  },
+  {
+   "box": "E2",
+   "name": "Laptop memory, 1GB DDR2",
+   "qty": 2,
+   "brand": "Hynix",
+   "model": "HYMP512S64CP8-Y5",
+   "connector": "DDR2 laptop (PC2-5300S)",
+   "fits": [
+    "Older laptops that take DDR2 SODIMM memory"
+   ],
+   "fitsBasis": "inferred"
+  },
+  {
+   "box": "E2",
+   "name": "Laptop memory, 1GB DDR2",
+   "qty": 2,
+   "brand": "Hynix",
+   "model": "HYMP512S64BP8-Y5",
+   "connector": "DDR2 laptop (PC2-5300S)",
+   "fits": [
+    "Older laptops that take DDR2 SODIMM memory"
+   ],
+   "fitsBasis": "inferred"
+  }
+ ]
+}
