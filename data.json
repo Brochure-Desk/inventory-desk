@@ -642,8 +642,8 @@
    "fits": [
     "Connecting an HDMI device to a DVI monitor"
    ],
+   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Two ferrites. One cable in two photos: the same gray scuff on the cord shows in both.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Two ferrites. Photographed twice; counted as one.",
    "photos": [
     "7608.jpg",
     "7656.jpg"
@@ -657,8 +657,8 @@
    "fits": [
     "Older computers, monitors and projectors with VGA"
    ],
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible. One cable in two photos: the same white fleck shows on the cord just past the ferrite in both. Condition: small white specks along the cord.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible. Photographed twice; counted as one.",
    "photos": [
     "7609.jpg",
     "7657.jpg"
@@ -667,13 +667,13 @@
   {
    "box": "E1",
    "name": "DVI monitor cable",
-   "qty": 1,
+   "qty": 2,
    "connector": "DVI to DVI",
    "fits": [
     "Computers and monitors with DVI"
    ],
+   "notes": "Color: Black, white plugs. Length: about 6 ft each, estimated from the photo. Has a ferrite. Cable is printed HONGLIN LM. In one photo the plugs are wrapped in white tape; in the other they are bare. Counted as two. The photos show no mark that proves whether they are one cable or two.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, white plugs. Length: about 6 ft, estimated from the photo. Has a ferrite. Cable is printed HONGLIN LM. Photographed twice; counted as one.",
    "photos": [
     "7610.jpg",
     "7655.jpg"
@@ -682,11 +682,12 @@
   {
    "box": "E1",
    "name": "Belkin Pro Series cable with mini gender changer, beige",
-   "qty": 1,
+   "qty": 2,
    "brand": "Belkin",
+   "model": "F2N025-06",
    "connector": "VGA-style plug (three rows of pins); other end has a yellow Mini Gender Changer with a two-row plug",
+   "notes": "Color: Beige. Length: about 6 ft each, estimated from the photo. Yellow zip tie. Gender changer is printed U.S.A. Patent 5199906. Counted as two. The photos show no mark that proves whether they are one cable or two. Belkin part number F2N025-06 is molded on the plug in one photo.",
    "fitsBasis": "inferred",
-   "notes": "Color: Beige. Length: about 6 ft, estimated from the photo. Yellow zip tie. Gender changer is printed U.S.A. Patent 5199906. Photographed twice; counted as one.",
    "photos": [
     "7611.jpg",
     "7658.jpg"
@@ -695,14 +696,14 @@
   {
    "box": "E1",
    "name": "Optical audio cable, thin black",
-   "qty": 1,
+   "qty": 2,
    "connector": "Optical (TOSLINK)",
    "fits": [
     "TVs, soundbars and receivers with optical audio",
     "Apple TV A1469 (optical audio port)"
    ],
+   "notes": "Color: Black. Length: about 6 to 8 ft each, estimated from the photo. Counted as two. The photos show no mark that proves whether they are one cable or two.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Two photos taken seconds apart; counted as one.",
    "photos": [
     "7623.jpg",
     "7624.jpg"
@@ -711,14 +712,14 @@
   {
    "box": "E1",
    "name": "Optical audio cable, thin, gold-colored tips",
-   "qty": 1,
+   "qty": 2,
    "connector": "Optical (TOSLINK)",
    "fits": [
     "TVs, soundbars and receivers with optical audio",
     "Apple TV A1469 (optical audio port)"
    ],
+   "notes": "Color: Black. Length: about 5 to 6 ft each, estimated from the photo. Counted as two. The photos show no mark that proves whether they are one cable or two.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Two photos taken seconds apart; counted as one.",
    "photos": [
     "7625.jpg",
     "7626.jpg"
@@ -734,8 +735,8 @@
     "TVs, soundbars and receivers with optical audio",
     "Apple TV A1469 (optical audio port)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo. Low-loss text is printed along the jacket.",
+   "fitsBasis": "inferred",
    "photos": [
     "7628.jpg"
    ]
@@ -748,8 +749,8 @@
    "fits": [
     "Older computers, monitors and projectors with VGA"
    ],
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. Tell apart: tied, a ferrite at each end, monitor symbol on the plugs, clean cord.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo.",
    "photos": [
     "7629.jpg"
    ]
@@ -762,8 +763,8 @@
    "fits": [
     "Older computers, monitors and projectors with VGA"
    ],
+   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. Tell apart: HOTRON is printed on the cord, and the cord has no large white fleck.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, blue plugs. Length: about 5 to 6 ft, estimated from the photo. One ferrite visible.",
    "photos": [
     "7630.jpg"
    ]
@@ -776,8 +777,8 @@
    "fits": [
     "Older printers with a parallel port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Beige. Length: about 6 to 10 ft, estimated from the photo. Red zip ties.",
+   "fitsBasis": "inferred",
    "photos": [
     "7631.jpg"
    ]
@@ -790,8 +791,8 @@
    "fits": [
     "Landline phones, fax machines and modems"
    ],
+   "notes": "Color: Black, clear plugs. Length: one about 15 to 25 ft (thickest bundle), the other two about 7 to 12 ft, estimated from the photo. Tell apart: one is a thick bundle with white print and 26AWG on the cord; one is a flat bundle with FOXCONN printed on the cord; one is a loose oval with a twist tie around it.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, clear plugs. Length: one about 15 to 25 ft (thickest bundle), the other two about 7 to 12 ft, estimated from the photo.",
    "photos": [
     "7632.jpg",
     "7634.jpg",
@@ -806,8 +807,8 @@
    "fits": [
     "Landline phones, fax machines and modems"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Gray, green plugs. Length: about 6 to 7 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7633.jpg"
    ]
@@ -820,8 +821,8 @@
    "fits": [
     "Landline phones, fax machines and modems"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Gray, clear plugs. Length: about 6 to 7 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7637.jpg"
    ]
@@ -831,8 +832,8 @@
    "name": "Phone jack coupler, ivory",
    "qty": 1,
    "connector": "Modular phone jack",
-   "fitsBasis": "inferred",
    "notes": "Color: Ivory. For joining or extending phone cords.",
+   "fitsBasis": "inferred",
    "photos": [
     "7636.jpg"
    ]
@@ -842,8 +843,8 @@
    "name": "Phone jack box with short cord, black",
    "qty": 1,
    "connector": "Modular phone plug and jack",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 3 in cord, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7638.jpg"
    ]
@@ -856,8 +857,8 @@
    "fits": [
     "Devices with a figure-8 power socket, in Europe"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Needs a plug adapter to work in a US outlet.",
+   "fitsBasis": "inferred",
    "photos": [
     "7639.jpg"
    ]
@@ -871,8 +872,8 @@
     "Apple TV A1469 (figure-8 power socket)",
     "Other devices with a figure-8 power socket"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7640.jpg"
    ]
@@ -886,8 +887,8 @@
     "Apple TV A1469 (figure-8 power socket)",
     "Other devices with a figure-8 power socket"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7641.jpg"
    ]
@@ -897,8 +898,8 @@
    "name": "Extension cord, gray, 3-prong, several outlets",
    "qty": 1,
    "connector": "US 3-prong",
-   "fitsBasis": "inferred",
    "notes": "Color: Gray. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie.",
+   "fitsBasis": "inferred",
    "photos": [
     "7642.jpg"
    ]
@@ -908,8 +909,8 @@
    "name": "Extension cord, green, 2-prong, dirty",
    "qty": 1,
    "connector": "US 2-prong",
-   "fitsBasis": "inferred",
    "notes": "Color: Green. Length: about 9 to 12 ft, estimated from the photo. Condition: dirty. Tag is only partly legible; it includes warnings about indoor storage and not using it when wet.",
+   "fitsBasis": "inferred",
    "photos": [
     "7643.jpg"
    ]
@@ -919,8 +920,8 @@
    "name": "Extension cord, white, 2-prong",
    "qty": 2,
    "connector": "US 2-prong",
+   "notes": "Color: White. Length: about 6 to 9 ft each, estimated from the photo. Condition: used, some dirt. Tell apart: one is yellowed with a tight red zip tie; the other is whiter, tangled, and has a torn silver label near the plug marked 03/05 and E199399.",
    "fitsBasis": "inferred",
-   "notes": "Color: White. Length: about 6 to 9 ft each, estimated from the photo. Condition: used, some dirt.",
    "photos": [
     "7644.jpg",
     "7645.jpg"
@@ -932,8 +933,8 @@
    "qty": 1,
    "input": "125 VOLTS, 1250 WATTS",
    "connector": "US 2-prong",
-   "fitsBasis": "inferred",
    "notes": "Color: Ivory, yellowed. Length: about 9 ft, estimated from the photo. Condition: old; check the insulation before use. Tag is only partly legible.",
+   "fitsBasis": "inferred",
    "photos": [
     "7646.jpg"
    ]
@@ -943,8 +944,8 @@
    "name": "Extension cord, brown, 2-prong",
    "qty": 1,
    "connector": "US 2-prong",
-   "fitsBasis": "inferred",
    "notes": "Color: Brown. Length: about 6 to 9 ft, estimated from the photo. Red zip tie.",
+   "fitsBasis": "inferred",
    "photos": [
     "7647.jpg"
    ]
@@ -954,8 +955,8 @@
    "name": "Extension cord, green, 2-prong, with outlet covers",
    "qty": 1,
    "connector": "US 2-prong",
-   "fitsBasis": "inferred",
    "notes": "Color: Green. Length: about 12 to 15 ft, estimated from the photo. Yellow zip tie.",
+   "fitsBasis": "inferred",
    "photos": [
     "7648.jpg"
    ]
@@ -968,8 +969,8 @@
    "fits": [
     "May go with the TV Link Modulator in box E2, which has an IR Emitter jack"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black, dark red heads. Length: about 4 to 6 ft, estimated from the photo. Relays remote control signals to equipment inside a cabinet.",
+   "fitsBasis": "inferred",
    "photos": [
     "7650.jpg"
    ]
@@ -982,8 +983,8 @@
    "model": "A1469",
    "input": "100-240V 50-60Hz 0.3A",
    "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
+   "notes": "Color: Black, silver remote. Condition: scuffed. EMC 2633. Tell apart: the model text on the bottom is readable.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, silver remote. Condition: scuffed. EMC 2633.",
    "photos": [
     "7651.jpg"
    ]
@@ -994,8 +995,8 @@
    "qty": 1,
    "brand": "Apple",
    "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
+   "notes": "Color: Black, silver remote. Condition: scuffed, remote stained. Tell apart: stained remote.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, silver remote. Condition: scuffed, remote stained.",
    "photos": [
     "7652.jpg"
    ]
@@ -1006,8 +1007,8 @@
    "qty": 1,
    "brand": "Apple",
    "connector": "HDMI, Optical Audio, Ethernet, USB, figure-8 power",
+   "notes": "Color: Black, silver remote. Condition: scuffed. Model text is faint; it may read A1469. Tell apart: faint model text, clean remote.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, silver remote. Condition: scuffed. Model text is faint; it may read A1469.",
    "photos": [
     "7654.jpg"
    ]
@@ -1017,8 +1018,8 @@
    "name": "Sony FM Walkman radio, blue",
    "qty": 2,
    "brand": "Sony",
+   "notes": "Color: Blue. Portable FM radio. Model on the bottom starts with SRF; the rest is not legible. Both radios are in the same photo.",
    "fitsBasis": "inferred",
-   "notes": "Color: Blue. Portable FM radio. Model on the bottom starts with SRF; the rest is not legible.",
    "photos": [
     "7653.jpg"
    ]
@@ -1032,8 +1033,8 @@
    "input": "100-240V 1.5A max",
    "output": "12V 2A",
    "connector": "Barrel plug, center positive",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 4 to 5 ft cord, estimated from the photo. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Device not named on the label.",
+   "fitsBasis": "inferred",
    "photos": [
     "7709.jpg"
    ]
@@ -1046,8 +1047,8 @@
    "input": "100-240VAC 50/60Hz 0.3A",
    "output": "5V 1A",
    "connector": "Barrel plug",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 3 to 5 ft cord, estimated from the photo. Power: 5W (calculated from volts and amps). Plug size not measured. Device not named on the label.",
+   "fitsBasis": "inferred",
    "photos": [
     "7711.jpg"
    ]
@@ -1060,8 +1061,8 @@
    "input": "120VAC 60Hz",
    "output": "12VDC 850mA",
    "connector": "Barrel plug, center positive",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 5 to 6 ft cord, estimated from the photo. Power: 10.2W (calculated from volts and amps). Older heavy transformer type. Plug size not measured. Device not named on the label.",
+   "fitsBasis": "inferred",
    "photos": [
     "7713.jpg"
    ]
@@ -1077,8 +1078,8 @@
    "fits": [
     "Older small devices with a mini-USB charging port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 4 to 6 ft cord, estimated from the photo. Power: 2.5W (calculated from volts and amps).",
+   "fitsBasis": "inferred",
    "photos": [
     "7714.jpg"
    ]
@@ -1090,8 +1091,8 @@
    "model": "S003ATU0600010",
    "input": "100-240V 50/60Hz 150mA",
    "output": "6.0V 100mA",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 to 10 ft cord, estimated from the photo. Power: 0.6W (calculated from volts and amps). Center positive. The plug end is not visible in the photo. Brand logo not identified.",
+   "fitsBasis": "inferred",
    "photos": [
     "7715.jpg"
    ]
@@ -1108,8 +1109,8 @@
    "fits": [
     "A Netgear device that needs 12V 1.5A (exact model not confirmed)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 ft cord, estimated from the photo. Power: 18W (calculated from volts and amps). P/N 332-10301-02. Plug size not measured.",
+   "fitsBasis": "inferred",
    "photos": [
     "7716.jpg"
    ]
@@ -1125,8 +1126,8 @@
    "fits": [
     "Small devices that charge from a USB cable"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7699.jpg",
@@ -1145,8 +1146,8 @@
    "fits": [
     "Small devices that charge from a USB cable"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7699.jpg",
@@ -1164,8 +1165,8 @@
    "fits": [
     "iPhones and iPods, with a USB-A cable"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: White. Power: 5W (calculated from volts and amps).",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7699.jpg",
@@ -1184,8 +1185,8 @@
    "fits": [
     "Retevis two-way radio with a USB charger (exact model not confirmed)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7700.jpg",
@@ -1205,8 +1206,8 @@
    "fits": [
     "Kindle e-readers and other small USB devices"
    ],
+   "notes": "Color: Black and white. Power: 5W (printed). Both are in the same photo, with different serial numbers.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black and white. Power: 5W (printed).",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1231,8 +1232,8 @@
     "Echo Dot (older, USB-powered)",
     "Fire TV Stick"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black and white. Power: 9W (printed). P/N PA-1090-7AZ1. Fits come from seller listings.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7699.jpg",
@@ -1252,8 +1253,8 @@
    "fits": [
     "YI cameras (exact model not confirmed)"
    ],
+   "notes": "Color: White. Power: 5W (calculated from volts and amps). Both are in the same photo.",
    "fitsBasis": "inferred",
-   "notes": "Color: White. Power: 5W (calculated from volts and amps).",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1273,8 +1274,8 @@
    "fits": [
     "Small devices that charge from a USB cable"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Ivory. Power: 2.5W (calculated from volts and amps). Low power, so slow for phones.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1293,8 +1294,8 @@
    "fits": [
     "Wyze cameras (exact model not confirmed)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: White. Power: 5W (calculated from volts and amps). Model looks like KA23-0501000US.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1314,8 +1315,8 @@
    "fits": [
     "Small devices that charge from a USB cable"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Power: 10W (calculated from volts and amps). Model looks like NBS10B050200VU; the prongs hide part of it.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1336,8 +1337,8 @@
    "fits": [
     "Arlo cameras (exact model not confirmed)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1355,8 +1356,8 @@
    "fits": [
     "LG phones (exact model not confirmed)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: White. Power: about 4W (calculated from volts and amps). Condition: dirty and stained. Label says \"For use this model only\". Sellers list this model as an LG adapter.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1376,8 +1377,8 @@
    "fits": [
     "Joyetech vape devices (exact model not confirmed)"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1397,8 +1398,8 @@
     "Arlo Pro",
     "Arlo Pro 2"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: White. Power: about 9 to 10W (calculated from volts and amps). P/N 332-11004-01. Fits come from a seller listing.",
+   "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
     "7697.jpg",
@@ -1414,8 +1415,8 @@
    "fits": [
     "Threaded vape pen batteries"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. No volts or amps seen in the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7705.jpg"
    ]
@@ -1425,8 +1426,8 @@
    "name": "USB to barrel plug power cable, smiley on plug",
    "qty": 1,
    "connector": "USB-A to barrel plug",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 3 to 4 ft, estimated from the photo. Powers a device with a barrel jack from a USB port; check the voltage first. Plug size not measured.",
+   "fitsBasis": "inferred",
    "photos": [
     "7706.jpg"
    ]
@@ -1441,8 +1442,8 @@
    "fits": [
     "Devices with a matching squared figure-8 power socket"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 5 to 6 ft, estimated from the photo. Red zip tie. 18AWGx2C.",
+   "fitsBasis": "inferred",
    "photos": [
     "7707.jpg"
    ]
@@ -1456,8 +1457,8 @@
     "Apple TV A1469 (figure-8 power socket)",
     "Other devices with a figure-8 power socket"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 ft, estimated from the photo. Condition: dusty.",
+   "fitsBasis": "inferred",
    "photos": [
     "7708.jpg"
    ]
@@ -1470,8 +1471,8 @@
    "fits": [
     "TVs, monitors, game consoles and streaming boxes with HDMI"
    ],
+   "notes": "Color: Black. Length: one about 10 ft, one about 3 to 6 ft, estimated from the photo. Tell apart: the longer one is coiled with a red zip tie; the shorter one is folded.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black. Length: one about 10 ft, one about 3 to 6 ft, estimated from the photo.",
    "photos": [
     "7659.jpg",
     "7662.jpg"
@@ -1485,8 +1486,8 @@
    "fits": [
     "TVs, monitors, game consoles and streaming boxes with HDMI"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 8 to 10 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7660.jpg"
    ]
@@ -1499,8 +1500,8 @@
    "fits": [
     "Cameras, camcorders and tablets with a mini HDMI port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7661.jpg"
    ]
@@ -1514,8 +1515,8 @@
    "fits": [
     "Cameras, camcorders and tablets with a mini HDMI port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black and gray braid. Length: about 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7663.jpg"
    ]
@@ -1525,8 +1526,8 @@
    "name": "HDMI extension cable",
    "qty": 1,
    "connector": "HDMI male to female",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 to 8 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7664.jpg"
    ]
@@ -1539,8 +1540,8 @@
    "fits": [
     "Connecting an HDMI device to an older TV with red/white/yellow jacks"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 2 to 3 ft of attached cable, estimated from the photo. HDMI goes in, red/white/yellow comes out.",
+   "fitsBasis": "inferred",
    "photos": [
     "7667.jpg"
    ]
@@ -1553,8 +1554,8 @@
    "fits": [
     "Wired security cameras with BNC video"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 50 ft or more, estimated from the photo. Tied in a large coil.",
+   "fitsBasis": "inferred",
    "photos": [
     "7668.jpg"
    ]
@@ -1567,8 +1568,8 @@
    "fits": [
     "A digital camera with a matching AV port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black, white and yellow plugs. Length: about 4 to 5 ft, estimated from the photo. Could not settle whether the small plug is mini or micro.",
+   "fitsBasis": "inferred",
    "photos": [
     "7666.jpg"
    ]
@@ -1578,8 +1579,8 @@
    "name": "AV cable, small right-angle plug to RCA",
    "qty": 1,
    "connector": "Small headphone-style plug, right angle, to yellow and black RCA",
-   "fitsBasis": "inferred",
    "notes": "Color: Black, yellow and black plugs. Length: about 4 to 5 ft, estimated from the photo. Often used to connect a camera or camcorder to a TV.",
+   "fitsBasis": "inferred",
    "photos": [
     "7669.jpg"
    ]
@@ -1592,8 +1593,8 @@
    "fits": [
     "A digital camera with a matching port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 3 to 5 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7677.jpg"
    ]
@@ -1603,8 +1604,8 @@
    "name": "Single RCA cable, heavy, gold plugs",
    "qty": 2,
    "connector": "RCA to RCA",
+   "notes": "Color: Black, gold plugs. Length: about 5 to 6 ft each, estimated from the photo. Suits subwoofer or digital audio connections. Tell apart: one has black zip ties; the other has white zip ties and a pale spot on the cord.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, gold plugs. Length: about 5 to 6 ft each, estimated from the photo. Suits subwoofer or digital audio connections.",
    "photos": [
     "7670.jpg",
     "7673.jpg"
@@ -1615,8 +1616,8 @@
    "name": "Single RCA cable, heavy, blue rings",
    "qty": 1,
    "connector": "RCA to RCA",
-   "fitsBasis": "inferred",
    "notes": "Color: Black, blue rings. Length: about 6 ft, estimated from the photo. Suits subwoofer or digital audio connections.",
+   "fitsBasis": "inferred",
    "photos": [
     "7675.jpg"
    ]
@@ -1627,8 +1628,8 @@
    "qty": 1,
    "brand": "Sony",
    "connector": "RCA to RCA",
-   "fitsBasis": "inferred",
    "notes": "Color: Black, orange plugs. Length: about 3 to 4 ft, estimated from the photo. Orange usually means digital audio.",
+   "fitsBasis": "inferred",
    "photos": [
     "7676.jpg"
    ]
@@ -1638,8 +1639,8 @@
    "name": "Single RCA video cable, yellow plugs",
    "qty": 2,
    "connector": "Yellow RCA to RCA",
+   "notes": "Color: Black, yellow plugs. Length: about 5 to 6 ft each, estimated from the photo. Tell apart: one has cross-hatched oval grips on the plugs; the other has smooth plugs with ridges.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, yellow plugs. Length: about 5 to 6 ft each, estimated from the photo. Photos were taken seconds apart, but the plugs look different, so counted as two.",
    "photos": [
     "7691.jpg",
     "7692.jpg"
@@ -1653,8 +1654,8 @@
    "fits": [
     "Connecting a phone or player with a headphone jack to a stereo"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black, red and white plugs. Length: about 10 to 12 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7671.jpg"
    ]
@@ -1667,8 +1668,8 @@
    "fits": [
     "Connecting a phone or player with a headphone jack to a stereo"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black, red and black plugs. Length: about 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7672.jpg"
    ]
@@ -1682,8 +1683,8 @@
    "fits": [
     "Connecting a phone or player with a headphone jack to a stereo"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7685.jpg"
    ]
@@ -1693,8 +1694,8 @@
    "name": "Aux cable, black",
    "qty": 1,
    "connector": "3.5 mm to 3.5 mm",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 4 to 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7674.jpg"
    ]
@@ -1704,8 +1705,8 @@
    "name": "Aux cable, light green plugs",
    "qty": 1,
    "connector": "3.5 mm to 3.5 mm",
-   "fitsBasis": "inferred",
    "notes": "Color: Black, light green plugs. Length: about 5 to 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7678.jpg"
    ]
@@ -1715,8 +1716,8 @@
    "name": "Aux cable, pale green plugs, two ferrites",
    "qty": 1,
    "connector": "3.5 mm to 3.5 mm",
-   "fitsBasis": "inferred",
    "notes": "Color: Black, pale green plugs. Length: about 5 to 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7693.jpg"
    ]
@@ -1726,8 +1727,8 @@
    "name": "RCA plug to bare wire, black/white striped",
    "qty": 1,
    "connector": "RCA to bare wire",
-   "fitsBasis": "inferred",
    "notes": "Color: Black with white stripe. Length: about 10 ft or more, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7679.jpg"
    ]
@@ -1740,8 +1741,8 @@
    "fits": [
     "Stereos, receivers, DVD players and VCRs"
    ],
+   "notes": "Color: Black, red and white plugs. Length: about 3 to 6 ft each, estimated from the photo. Tell apart: 1) textured plugs with a small square slider on the cord; 2) smooth angular plugs with a clear plastic tie; 3) textured plugs, black zip tie, dusty cord; 4) cream plugs with diamond texture and a twist tie; 5) cream plugs with fine rings and a wide black tie.",
    "fitsBasis": "inferred",
-   "notes": "Color: Black, red and white plugs. Length: about 3 to 6 ft each, estimated from the photo.",
    "photos": [
     "7683.jpg",
     "7687.jpg",
@@ -1758,8 +1759,8 @@
    "fits": [
     "Stereos, receivers, DVD players and VCRs"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black, red and black plugs. Length: about 4 to 6 ft, estimated from the photo. Red zip tie.",
+   "fitsBasis": "inferred",
    "photos": [
     "7684.jpg"
    ]
@@ -1769,8 +1770,8 @@
    "name": "RCA cable, white/yellow",
    "qty": 1,
    "connector": "White/yellow RCA",
-   "fitsBasis": "inferred",
    "notes": "Color: Black, white and yellow plugs. Length: about 6 ft, estimated from the photo. Red zip tie.",
+   "fitsBasis": "inferred",
    "photos": [
     "7686.jpg"
    ]
@@ -1780,8 +1781,8 @@
    "name": "RCA cable, gray, yellow/white",
    "qty": 1,
    "connector": "Yellow/white RCA",
-   "fitsBasis": "inferred",
    "notes": "Color: Gray, yellow and white plugs. Length: about 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7690.jpg"
    ]
@@ -1794,8 +1795,8 @@
    "fits": [
     "DVD players, VCRs and older TVs"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black, red, white and yellow plugs. Length: about 3 to 6 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7689.jpg"
    ]
@@ -1809,8 +1810,8 @@
    "fits": [
     "TVs and players with component video jacks"
    ],
+   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo. Tell apart: white tag reads 1000944-1, coiled with white ties.",
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo.",
    "photos": [
     "7681.jpg"
    ]
@@ -1823,8 +1824,8 @@
    "fits": [
     "TVs and players with component video jacks"
    ],
+   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo. Tell apart: no tag seen, no ties, smaller coil.",
    "fitsBasis": "inferred",
-   "notes": "Color: Gray, red, green and blue plugs. Length: about 12 to 15 ft, estimated from the photo.",
    "photos": [
     "7682.jpg"
    ]
@@ -1835,8 +1836,8 @@
    "qty": 1,
    "model": "TV LINK MODULATOR",
    "connector": "RF in/out, CVBS, L, R, IR Emitter, USB 5V",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Puts a red/white/yellow video source onto an antenna or coax TV channel. Has a channel display.",
+   "fitsBasis": "inferred",
    "photos": [
     "7680.jpg"
    ]
@@ -1846,8 +1847,8 @@
    "name": "USB extension cable",
    "qty": 1,
    "connector": "USB-A extension",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length: about 3 ft, estimated from the photo.",
+   "fitsBasis": "inferred",
    "photos": [
     "7712.jpg"
    ]
@@ -1858,8 +1859,8 @@
    "qty": 1,
    "brand": "Philips",
    "connector": "USB-A extension",
-   "fitsBasis": "inferred",
    "notes": "Color: Black. Length not visible because it is wound inside.",
+   "fitsBasis": "inferred",
    "photos": [
     "7712.jpg"
    ]
@@ -1872,8 +1873,8 @@
    "fits": [
     "Panasonic (printed \"For use with Panasonic\")"
    ],
-   "fitsBasis": "printed",
    "notes": "Color: Black.",
+   "fitsBasis": "printed",
    "photos": [
     "7712.jpg"
    ]
@@ -1883,8 +1884,8 @@
    "name": "USB adapter, micro-USB-style",
    "qty": 1,
    "connector": "USB-A to micro-USB-style",
-   "fitsBasis": "inferred",
    "notes": "Color: Black.",
+   "fitsBasis": "inferred",
    "photos": [
     "7712.jpg"
    ]
@@ -1894,8 +1895,8 @@
    "name": "USB adapter, small camera-style plug, no label",
    "qty": 1,
    "connector": "USB-A to small camera-style plug",
-   "fitsBasis": "inferred",
    "notes": "Color: Black.",
+   "fitsBasis": "inferred",
    "photos": [
     "7712.jpg"
    ]
@@ -1908,8 +1909,8 @@
    "fits": [
     "Printers and scanners with a square USB port"
    ],
-   "fitsBasis": "inferred",
    "notes": "Color: Black.",
+   "fitsBasis": "inferred",
    "photos": [
     "7712.jpg"
    ]

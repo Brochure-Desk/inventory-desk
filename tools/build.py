@@ -15,7 +15,7 @@ COLOURS = {"A": ("#1B5FAA", "#fff"), "B": ("#C4391D", "#fff"), "C": ("#2C6E3F", 
            "D": ("#F2B400", "#141414"), "E": ("#7A3E9D", "#fff"), "F": ("#0C7480", "#fff")}
 CSS = """:root{color-scheme:light dark}*{box-sizing:border-box;min-width:0}
 body{margin:0;font:17px/1.5 Barlow,system-ui,Arial,sans-serif;background:light-dark(#fff,#141414);color:light-dark(#141414,#f4f2ee)}
-header{background:var(--r);color:var(--on);padding:24px max(5vw,16px)}header b{display:block;font:800 88px/.9 'Barlow Condensed','Arial Narrow',sans-serif}
+header{background:var(--r);color:var(--on);padding:24px max(5vw,16px,calc(50vw - 550px + 5vw))}header b{display:block;font:800 88px/.9 'Barlow Condensed','Arial Narrow',sans-serif}
 h1{font-size:26px;line-height:1.2;margin:10px 0 0}header p{margin:6px 0 0}
 main{max-width:1100px;margin:auto;padding:22px max(5vw,16px) 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:28px 20px}
@@ -67,7 +67,8 @@ def main():
         done = [item(i, code) for i in mine]
         cards = "".join(h for ok, h in done if ok)
         rows = "".join(h for ok, h in done if not ok)
-        count = f'{len(mine)} item{"" if len(mine) == 1 else "s"}'
+        total = sum(i.get("qty") or 1 for i in mine)
+        count = f'{total} item{"" if total == 1 else "s"}'
         body = f'<header><b>{code}</b><h1>{e(box.get("title") or "Box " + code)}</h1><p>{count}</p></header><main>'
         body += f'<div class="grid">{cards}</div>' if cards else ""
         body += f'<ul class="plain">{rows}</ul>' if rows else ""
