@@ -175,10 +175,6 @@
   {
    "id": "E8",
    "title": ""
-  },
-  {
-   "id": "E9",
-   "title": ""
   }
  ],
  "items": [
@@ -4847,7 +4843,7 @@
    "model": "SL-NP1",
    "input": "3V DC, or two AA batteries",
    "connector": "Headphone jack and DC power jack",
-   "notes": "Color: Black. Made March 1990. Battery cover is off. The Panasonic 3V adapter in box E9 is labeled for a CD player and may fit. Quality is judged from the photo: made by Panasonic.",
+   "notes": "Color: Black. Made March 1990. Battery cover is off. Quality is judged from the photo: made by Panasonic.",
    "fitsBasis": "inferred",
    "photos": [
     "7850.jpg"
@@ -5913,198 +5909,6 @@
    "length": "about 5 to 6 ft",
    "fits": [
     "Older computers, monitors and projectors with VGA"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Extension cord, white, heavy, 3-prong",
-   "qty": 1,
-   "connector": "US 3-prong",
-   "notes": "Color: White. Quality is judged from the photo: heavy or thick build.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7878.jpg"
-   ],
-   "category": "Extension cord",
-   "length": "about 15 to 25 ft"
-  },
-  {
-   "box": "E9",
-   "name": "100W USB-C laptop charger",
-   "qty": 1,
-   "model": "JUP2290",
-   "input": "100-240V 50/60Hz 1.2A",
-   "output": "USB-C up to 20V 5A (100W); USB-A 5V 2.4A",
-   "connector": "USB-C and USB-A outputs; figure-8 wall cord socket",
-   "notes": "Color: Black. USB-C also gives 5V, 9V, 12V and 15V at 3A. Quality is judged from the photo: rating label present, brand not well known.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7878.jpg"
-   ],
-   "category": "Charger",
-   "length": "about 5 to 6 ft",
-   "fits": [
-    "Laptops, tablets and phones that charge by USB-C"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "19V 3.42A power supply",
-   "qty": 1,
-   "brand": "HOIOTO (Shenzhen Honor)",
-   "model": "ADS-65HI-19A-2 19065E",
-   "input": "100-240V 50/60Hz 1.5A max",
-   "output": "19V 3.42A",
-   "connector": "Large barrel plug, center positive; figure-8 wall cord socket",
-   "notes": "Color: Black. Power: 65W (calculated from volts and amps). The wall cord was not in the photo. Has a ferrite. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7878.jpg"
-   ],
-   "category": "Charger",
-   "length": "about 4 to 5 ft",
-   "fits": [
-    "Jackery power stations (the label names Jackery Japan; exact model not confirmed)"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "USB wall charger, white",
-   "qty": 1,
-   "model": "starts with US201",
-   "input": "100-240V",
-   "output": "5V, amps hidden",
-   "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: White. The prongs hide part of the label. Condition: some brown spots. Quality is judged from the photo: rating label present, brand not well known.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7878.jpg"
-   ],
-   "category": "Charger",
-   "fits": [
-    "Small devices that charge from a USB cable"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Retractable USB charging cable, red, three ends",
-   "qty": 1,
-   "brand": "Fox (promotional)",
-   "connector": "USB-A to micro-USB, Lightning and USB-C",
-   "notes": "Color: Red and white. Quality is judged from the photo: known maker, normal build.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7878.jpg"
-   ],
-   "category": "USB cable",
-   "length": "about 3 ft, winds up",
-   "fits": [
-    "iPhones, Android phones and small USB devices"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Braided cable, green and black",
-   "qty": 1,
-   "connector": "Only part of the cable is in the photo",
-   "notes": "Color: Green and black braid. Quality is judged from the photo: gold, shielded or braided build.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7878.jpg"
-   ],
-   "category": "USB cable",
-   "length": "about 3 to 6 ft"
-  },
-  {
-   "box": "E9",
-   "name": "Harman Kardon 15V AC adapter, yellowed",
-   "qty": 1,
-   "brand": "Harman Kardon",
-   "model": "A481511OT",
-   "input": "120VAC 60Hz 22W",
-   "output": "15VAC 1100mA",
-   "connector": "Barrel plug",
-   "notes": "Color: Ivory, yellowed. Part HK-01T. Blue-green caution tag on the cord. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
-   "fitsBasis": "printed",
-   "photos": [
-    "7879.jpg"
-   ],
-   "category": "Charger",
-   "length": "about 6 ft",
-   "fits": [
-    "Harman Kardon computer speakers"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Harman Kardon 15V AC adapter",
-   "qty": 2,
-   "brand": "Harman Kardon",
-   "model": "A481511OT",
-   "input": "120VAC 60Hz 22W",
-   "output": "15VAC 1100mA",
-   "connector": "Barrel plug",
-   "notes": "Color: One ivory, one gray. Part HK195-01T. Both are in the same photo. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7880.jpg"
-   ],
-   "category": "Charger",
-   "length": "about 6 ft each",
-   "fits": [
-    "Harman Kardon computer speakers"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Panasonic 3V 800mA adapter for CD player",
-   "qty": 1,
-   "brand": "Panasonic (Matsushita)",
-   "model": "RFEA301",
-   "input": "AC 120V 60Hz 6W",
-   "output": "3V 800mA",
-   "connector": "Right-angle small barrel plug",
-   "notes": "Color: Black. Power: 2.4W (calculated from volts and amps). Label says for use with CD player only. The amps look like 800mA. Plug size not measured. Quality is judged from the photo: made by Panasonic.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7879.jpg"
-   ],
-   "category": "Charger",
-   "length": "about 6 ft",
-   "fits": [
-    "A Panasonic portable CD player; may fit the SL-NP1 in box E7"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Parallel cable, beige, 25-pin",
-   "qty": 1,
-   "connector": "25-pin to 25-pin (DB25)",
-   "notes": "Color: Beige. Quality is judged from the photo: generic, no brand seen.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7880.jpg"
-   ],
-   "category": "Computer cable",
-   "length": "about 6 ft",
-   "fits": [
-    "Older computers, printers and switch boxes with a 25-pin port"
-   ]
-  },
-  {
-   "box": "E9",
-   "name": "Phone cord, brown, long",
-   "qty": 1,
-   "connector": "Phone plug to phone plug",
-   "notes": "Color: Brown. White ties. Quality is judged from the photo: generic, no brand seen.",
-   "fitsBasis": "inferred",
-   "photos": [
-    "7880.jpg"
-   ],
-   "category": "Phone cable",
-   "length": "about 25 ft",
-   "fits": [
-    "Landline phones, fax machines and modems"
    ]
   }
  ]
