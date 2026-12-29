@@ -1521,7 +1521,7 @@
    "fits": [
     "Arlo cameras (exact model not confirmed)"
    ],
-   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02.",
+   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02. Searched for AD2037320; no source found with details for this exact number (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
@@ -1561,9 +1561,9 @@
    "output": "5.0V 1000mA",
    "connector": "USB-A socket (charging cable not included)",
    "fits": [
-    "Joyetech vape devices (exact model not confirmed)"
+    "Likely Joyetech eGo ONE vape kits, with their USB cable"
    ],
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps). Joyetech eGo ONE kits came with a 1A wall adapter. This exact adapter number was not matched to a kit. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
@@ -2764,7 +2764,7 @@
    "input": "100-240V",
    "output": "5V 350mA",
    "connector": "Thin round Nokia pin",
-   "notes": "Color: Black. Power: 1.8W (calculated from volts and amps). Black zip ties. Quality is judged from the photo: made by Nokia.",
+   "notes": "Color: Black. Power: 1.8W (calculated from volts and amps). Black zip ties. Quality is judged from the photo: made by Nokia. Likely fits the Nokia 6133 and 6555 in box E4, whose guides name Nokia AC-3 and AC-4 chargers. Check the plug. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7756.jpg"
@@ -2772,7 +2772,7 @@
    "category": "Charger",
    "length": "about 4 to 6 ft",
    "fits": [
-    "Older Nokia phones with the thin pin socket"
+    "Likely the Nokia 6133 and 6555 in box E4 (check the thin pin)"
    ]
   },
   {
@@ -3426,7 +3426,7 @@
    "brand": "Google",
    "model": "H2G2-42",
    "connector": "HDMI, micro-USB power",
-   "notes": "Color: Black. Goes with the USB cable in the same photo. Quality is judged from the photo: made by Google.",
+   "notes": "Color: Black. Goes with the USB cable in the same photo. Quality is judged from the photo: made by Google. Google ended support for this first model in 2023. It gets no updates, and some apps may stop working. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7789.jpg"
@@ -3507,7 +3507,7 @@
    "qty": 1,
    "brand": "Nokia",
    "model": "3595",
-   "notes": "Color: Gray. Model is handwritten on the bag. Quality is judged from the photo: made by Nokia.",
+   "notes": "Color: Gray. Model is handwritten on the bag. Quality is judged from the photo: made by Nokia. Nokia lists the ACP-12 charger for the 3595, which a seller gives as a 3.5 mm round plug. The thin-pin chargers in box E3 should not fit. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7792.jpg"
@@ -3520,7 +3520,7 @@
    "qty": 1,
    "brand": "Nokia",
    "model": "6133",
-   "notes": "Color: Black. Battery not seen. Quality is judged from the photo: made by Nokia.",
+   "notes": "Color: Black. Battery not seen. Quality is judged from the photo: made by Nokia. A flip phone first sold by T-Mobile in 2006. Its help page names Nokia AC-3 or AC-4 chargers. The Nokia thin-pin chargers in box E3 are likely matches; check the plug. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7792.jpg"
@@ -3533,7 +3533,7 @@
    "qty": 1,
    "brand": "Nokia",
    "model": "6555",
-   "notes": "Color: Black. Battery is a Nokia BL-5C, 3.7V. Back cover is off, in the bag. Quality is judged from the photo: made by Nokia.",
+   "notes": "Color: Black. Battery is a Nokia BL-5C, 3.7V. Back cover is off, in the bag. Quality is judged from the photo: made by Nokia. Released in 2007. Uses the BL-5C battery shown. Its manual names Nokia AC-3U, AC-4U or AC-5U chargers. The Nokia thin-pin chargers in box E3 are likely matches; check the plug. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7792.jpg"
@@ -3578,11 +3578,11 @@
   },
   {
    "box": "E4",
-   "name": "Samsung phone SM-B311V with battery",
+   "name": "Samsung Gusto 3 flip phone (SM-B311V) with battery",
    "qty": 1,
    "brand": "Samsung",
    "model": "SM-B311V",
-   "notes": "Color: Dark blue or black. Battery is out, in the same bag. Quality is judged from the photo: made by Samsung.",
+   "notes": "Color: Dark blue or black. Battery is out, in the same bag. Quality is judged from the photo: made by Samsung. This is the Samsung Gusto 3, a Verizon flip phone. A replacement battery listing gives the original as AB553446BZ. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7795.jpg"
@@ -4542,9 +4542,9 @@
    "qty": 1,
    "brand": "SVI",
    "model": "SV-A15PRS-m",
-   "input": "12VDC 200mA",
+   "input": "12V DC 200mA",
    "connector": "Three coax (F-type) jacks",
-   "notes": "Color: Gray. 53 to 1000 MHz. Powered by the 12V 200mA adapter in this box. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Gray. 53 to 1000 MHz. Powered by the 12V 200mA adapter in this box. Quality is judged from the photo: known maker, normal build. The maker's manual lists 12V DC, 200 mA. The 12V 200mA coax adapter in this box matches that. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7838.jpg"
@@ -4814,7 +4814,7 @@
    "brand": "3Com",
    "model": "3C589D-TP",
    "connector": "PC Card; dongle gives an Ethernet port",
-   "notes": "Color: Gray, ivory dongle. 10BASE-T. The last letter of the model is unclear. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Gray, ivory dongle. 10BASE-T. The last letter of the model is unclear. Quality is judged from the photo: known maker, normal build. Wired network card for 10 Mbps Ethernet. Fits 16-bit PC Card (PCMCIA) Type II or III slots. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7848.jpg"
@@ -5013,7 +5013,7 @@
    "model": "GS-D6108CT-E11",
    "input": "12V 2A",
    "connector": "8 BNC in, HDMI, VGA, Ethernet, USB, RCA audio, 12V power",
-   "notes": "Color: Black and gray. NTSC. Condition: dusty with some rust. The 12V 2A CS power supply in this box matches its rating. Quality is judged from the photo: worn or dirty: dusty with some rust.",
+   "notes": "Color: Black and gray. NTSC. Condition: dusty with some rust. The 12V 2A CS power supply in this box matches its rating. Quality is judged from the photo: worn or dirty: dusty with some rust. Searched for GS-D6108CT-E11; no source found with details for this exact number (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7853.jpg",
@@ -5392,7 +5392,7 @@
    "model": "SH330W",
    "input": "110-125V 50/60Hz, 10A max",
    "connector": "US 3-prong plug and socket",
-   "notes": "Color: White. The model is printed on one; the other shows its front. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: White. The model is printed on one; the other shows its front. Quality is judged from the photo: known maker, normal build. Works with the Smart Life app, Alexa and Google Assistant. Needs 2.4GHz Wi-Fi. The amp limit was not found, so check its label. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7864.jpg"
@@ -5679,7 +5679,7 @@
    "input": "100-240V 50/60Hz 0.3A",
    "output": "5V 2A",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: White. Power: 10W (calculated from volts and amps). P/N 332-50032-02. Quality is judged from the photo: known maker, normal build. Searched for AD2037320; no source found with details for this exact number (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7874.jpg"
@@ -5747,7 +5747,7 @@
    "input": "120V 60Hz",
    "output": "9V 600mA",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: Black. Power: 5.4W (calculated from volts and amps). Blue band. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 5.4W (calculated from volts and amps). Blue band. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for MW41-0900600; no source found with details for this exact number (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7872.jpg"
@@ -5892,7 +5892,7 @@
    "brand": "Roku",
    "model": "3800X",
    "connector": "HDMI; USB power",
-   "notes": "Color: Black. The third digit of the model is hard to read. Quality is judged from the photo: made by Roku.",
+   "notes": "Color: Black. The third digit of the model is hard to read. Quality is judged from the photo: made by Roku. If it is the 3800X, it was released in 2017 and plays up to 1080p, not 4K. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7875.jpg"
