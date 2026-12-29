@@ -1195,13 +1195,16 @@
    "input": "100-240V 1.5A max",
    "output": "12V 2A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: Black. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Device not named on the label.",
+   "notes": "Color: Black. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Device not named on the label. Seagate's picture of the Maxtor OneTouch 4 supply reads +12V 2.0A, and this label reads 12V 2A, center positive. Plug size is not printed on either one.",
    "fitsBasis": "inferred",
    "photos": [
     "7709.jpg"
    ],
    "category": "Charger",
-   "length": "about 4 to 5 ft"
+   "length": "about 4 to 5 ft",
+   "fits": [
+    "The Maxtor OneTouch 4 desktop drive, by volts and amps (check that the plug fits)"
+   ]
   },
   {
    "box": "E2",
@@ -1210,8 +1213,8 @@
    "model": "JTHY-0501000",
    "input": "100-240VAC 50/60Hz 0.3A",
    "output": "5V 1A",
-   "connector": "Barrel plug",
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps). Plug size not measured. Device not named on the label.",
+   "connector": "Barrel plug, center positive",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps). Plug size not measured. Device not named on the label. Center positive symbol on the label.",
    "fitsBasis": "inferred",
    "photos": [
     "7711.jpg"
@@ -1476,7 +1479,7 @@
    "fits": [
     "Wyze cameras (exact model not confirmed)"
    ],
-   "notes": "Color: White. Power: 5W (calculated from volts and amps). Model looks like KA23-0501000US.",
+   "notes": "Color: White. Power: 5W (calculated from volts and amps).",
    "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
@@ -1485,14 +1488,16 @@
     "7701.jpg",
     "7698.jpg"
    ],
-   "category": "Charger"
+   "category": "Charger",
+   "model": "KA23-0501000US (first letters hard to read)",
+   "input": "100-240V 50/60Hz 0.25A max"
   },
   {
    "box": "E2",
    "name": "Mass Power USB wall charger, black",
    "qty": 1,
    "brand": "Mass Power",
-   "input": "100-240V 0.3A",
+   "input": "100-240V 50/60Hz 0.3A",
    "output": "5.0V 2.0A",
    "connector": "USB-A socket (charging cable not included)",
    "fits": [
@@ -1507,7 +1512,8 @@
     "7703.jpg",
     "7698.jpg"
    ],
-   "category": "Charger"
+   "category": "Charger",
+   "model": "NBS10B050200VU (last characters worn)"
   },
   {
    "box": "E2",
@@ -1603,7 +1609,7 @@
    "fits": [
     "Threaded vape pen batteries"
    ],
-   "notes": "Color: Black. No volts or amps seen in the photo.",
+   "notes": "Color: Black. No volts or amps seen in the photo. Rating not known: only the brand shows (photo 7705).",
    "fitsBasis": "inferred",
    "photos": [
     "7705.jpg"
@@ -2249,9 +2255,9 @@
    "qty": 1,
    "model": "SC/5WM500020-US",
    "input": "100-240V 50/60Hz 0.4A",
-   "output": "5V, amps unclear",
+   "output": "5.0V 200mA",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: Black. The amps line looks like 200mA, but the model number suggests 2A. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "Color: Black. The label reads 200mA, so it charges very slowly. Quality is judged from the photo: rating label present, brand not well known.",
    "fitsBasis": "inferred",
    "photos": [
     "7730.jpg",
@@ -2415,7 +2421,7 @@
    "brand": "Google",
    "input": "100-240V",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: Black. Date code 10-23-2013. The prongs hide the output line. Quality is judged from the photo: made by Google.",
+   "notes": "Color: Black. Date code 10-23-2013. The prongs hide the output line. Quality is judged from the photo: made by Google. The start of the model reads MST; the prong hides the rest. Rating not known: the prong covers the output line (photo 7734).",
    "fitsBasis": "inferred",
    "photos": [
     "7730.jpg",
@@ -2471,7 +2477,7 @@
    "name": "Wall charger with wide flat phone or PDA plug",
    "qty": 1,
    "connector": "Wide flat multi-pin plug with a side release button",
-   "notes": "Color: Black. Black zip tie. The label is not visible in the photo. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. Black zip tie. The label is not visible in the photo. Quality is judged from the photo: generic, no brand seen. Rating not known: the label faces away from the camera under the cord (photo 7739).",
    "fitsBasis": "inferred",
    "photos": [
     "7739.jpg"
@@ -2487,7 +2493,7 @@
    "name": "Car charger, old wide phone plug",
    "qty": 1,
    "connector": "12V car plug to a wide plug with two side prongs",
-   "notes": "Color: Black. Condition: cord cover is split and a red wire shows. Do not use as is. Quality is judged from the photo: damaged, so not for use as is.",
+   "notes": "Color: Black. Condition: cord cover is split and a red wire shows. Do not use as is. Quality is judged from the photo: damaged, so not for use as is. Rating not known: no volts or amps show on the side in the photo (photo 7740).",
    "fitsBasis": "inferred",
    "photos": [
     "7740.jpg"
@@ -2503,7 +2509,7 @@
    "name": "Car charger, mini-USB",
    "qty": 1,
    "connector": "12V car plug to mini-USB",
-   "notes": "Color: Black. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. Quality is judged from the photo: generic, no brand seen. Rating not known: no volts or amps show on the side in the photo (photo 7741).",
    "fitsBasis": "inferred",
    "photos": [
     "7741.jpg"
@@ -2520,7 +2526,7 @@
    "qty": 1,
    "brand": "Rocketfish",
    "connector": "12V car plug to micro-USB",
-   "notes": "Color: Black, chrome end. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black, chrome end. Quality is judged from the photo: known maker, normal build. Rating not known: no volts or amps show on the side in the photo (photo 7742).",
    "fitsBasis": "inferred",
    "photos": [
     "7742.jpg"
@@ -2537,7 +2543,7 @@
    "qty": 1,
    "model": "MOT-V9",
    "connector": "12V car plug to small USB-style plug, looks like micro-USB",
-   "notes": "Color: Black. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "Color: Black. Quality is judged from the photo: rating label present, brand not well known. Rating not known: no volts or amps show on the side in the photo (photo 7743).",
    "fitsBasis": "inferred",
    "photos": [
     "7743.jpg"
@@ -2554,7 +2560,7 @@
    "name": "Car power adapter, right-angle barrel plug, yellow label",
    "qty": 1,
    "connector": "12V car plug to right-angle barrel plug",
-   "notes": "Color: Black. Has a California warning tag. Device not known. Plug size not measured. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. Has a California warning tag. Device not known. Plug size not measured. Quality is judged from the photo: generic, no brand seen. Rating not known: the yellow label is out of focus and partly behind fingers (photo 7744).",
    "fitsBasis": "inferred",
    "photos": [
     "7744.jpg"
@@ -2567,7 +2573,7 @@
    "name": "Car charger, thin round Nokia-style pin",
    "qty": 1,
    "connector": "12V car plug to thin round pin",
-   "notes": "Color: Black. Condition: scuffed. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. Condition: scuffed. Quality is judged from the photo: generic, no brand seen. Rating not known: no volts or amps show on the side in the photo (photo 7745).",
    "fitsBasis": "inferred",
    "photos": [
     "7745.jpg"
@@ -2583,7 +2589,7 @@
    "name": "Car power adapter, right-angle barrel plug",
    "qty": 1,
    "connector": "12V car plug to right-angle barrel plug",
-   "notes": "Color: Black. Device not known. No label seen. Plug size not measured. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. Device not known. No label seen. Plug size not measured. Quality is judged from the photo: generic, no brand seen. Rating not known: no volts or amps show on the side in the photo (photo 7746).",
    "fitsBasis": "inferred",
    "photos": [
     "7746.jpg"
@@ -2636,7 +2642,7 @@
    "input": "100-240V 50/60Hz",
    "output": "5.0 to 5.5V DC, no amps printed",
    "connector": "Micro-USB",
-   "notes": "Color: Black. Lot 2-002452, so it is a different one from the charger with the yellow zip tie. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Lot 2-002452, so it is a different one from the charger with the yellow zip tie. Quality is judged from the photo: known maker, normal build. The label prints no amps.",
    "fitsBasis": "inferred",
    "photos": [
     "7750.jpg"
@@ -2672,7 +2678,7 @@
    "name": "Wall adapter, barrel plug, yellow zip tie",
    "qty": 1,
    "connector": "Barrel plug",
-   "notes": "Color: Black. The label is not visible in the photo. Plug size not measured. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. The label is not visible in the photo. Plug size not measured. Quality is judged from the photo: generic, no brand seen. Rating not known: the label faces away from the camera (photo 7751).",
    "fitsBasis": "inferred",
    "photos": [
     "7751.jpg"
@@ -2745,7 +2751,7 @@
    "input": "100-240V 1.5A max",
    "output": "12V 2A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: Black. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 24W (calculated from volts and amps). Has a ferrite. Plug size not measured. Quality is judged from the photo: known maker, normal build. Seagate's picture of the Maxtor OneTouch 4 supply reads +12V 2.0A, and this label reads 12V 2A, center positive. Plug size is not printed on either one.",
    "fitsBasis": "inferred",
    "photos": [
     "7755.jpg"
@@ -2753,7 +2759,8 @@
    "category": "Charger",
    "length": "about 4 to 5 ft",
    "fits": [
-    "Security camera recorders and other 12V 2A devices"
+    "Security camera recorders and other 12V 2A devices",
+    "The Maxtor OneTouch 4 desktop drive, by volts and amps (check that the plug fits)"
    ]
   },
   {
@@ -3127,7 +3134,7 @@
    "input": "120VAC 60Hz 0.5A",
    "output": "12V 1A",
    "connector": "Yellow-tip barrel plug, center positive",
-   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Plug size not measured. Quality is judged from the photo: made by Roku.",
+   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Plug size not measured. Quality is judged from the photo: made by Roku. The Roku 4200X label itself shows no volts or amps, so this pairing is by brand and box, not by label.",
    "fitsBasis": "inferred",
    "photos": [
     "7774.jpg"
@@ -3377,17 +3384,18 @@
   },
   {
    "box": "E4",
-   "name": "Amazon Echo speaker, black, dustier",
+   "name": "Amazon Echo Dot, 3rd generation, black, dustier",
    "qty": 1,
    "brand": "Amazon",
-   "input": "12V 1.25A",
+   "input": "12V 1.25A max",
    "connector": "Round power jack",
-   "notes": "Color: Black fabric. Different serial number from the other black one. Condition: dusty. No power adapter seen. Quality is judged from the photo: worn or dirty: dusty.",
+   "notes": "Color: Black fabric. Different serial number from the other black one. Condition: dusty. No power adapter seen. Quality is judged from the photo: worn or dirty: dusty. FCC ID 2ARIW-2778 belongs to the C78MP8, a 3rd generation Echo Dot. It needs 12V 1.25A. Do not use a 5V adapter. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7788.jpg"
    ],
-   "category": "Smart home"
+   "category": "Smart home",
+   "model": "C78MP8"
   },
   {
    "box": "E4",
@@ -3542,15 +3550,16 @@
   },
   {
    "box": "E4",
-   "name": "Ericsson phone with antenna",
+   "name": "Ericsson T28 World phone",
    "qty": 1,
    "brand": "Ericsson",
-   "notes": "Color: Gray. Bag is marked Erick. Battery is off. Two antenna-style stubs show, so there may be more than one piece. Quality is judged from the photo: made by Ericsson. Label reads FCC ID AXATR-395-A2, type 1141101-BV, made in Sweden, week 31 of 2000. No match to a model name was found. A second gray piece with its own antenna is behind it in the bag, so this may be two phones.",
+   "notes": "Color: Gray. Bag is marked Erick. Battery is off. Two antenna-style stubs show, so there may be more than one piece. Quality is judged from the photo: made by Ericsson. Label reads FCC ID AXATR-395-A2, type 1141101-BV, made in Sweden, week 31 of 2000. A second gray piece with its own antenna is behind it in the bag, so this may be two phones. FCC ID AXATR-395-A2 belongs to the Ericsson T28 World. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7792.jpg"
    ],
-   "category": "Phone"
+   "category": "Phone",
+   "model": "T28 World"
   },
   {
    "box": "E4",
@@ -3917,7 +3926,7 @@
    "box": "E5",
    "name": "Wireless charging pad with watch arm",
    "qty": 1,
-   "notes": "Color: Black. Marked only WIRELESS CHARGER. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: Black. Marked only WIRELESS CHARGER. Quality is judged from the photo: generic, no brand seen. Rating not known: only the top shows, so the underside label is not seen (photo 7821).",
    "fitsBasis": "inferred",
    "photos": [
     "7821.jpg"
@@ -4521,11 +4530,11 @@
    "box": "E6",
    "name": "12V 200mA adapter with coax plug, paint specks",
    "qty": 1,
-   "model": "ADS5120020DU",
+   "model": "AD35-1200200DU",
    "input": "120V 60Hz 45mA",
    "output": "12V 200mA",
    "connector": "Coax (F-type) screw connector",
-   "notes": "Color: Black. Power: 2.4W (calculated from volts and amps). Condition: white paint specks. Model is partly unclear. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "Color: Black. Power: 2.4W (calculated from volts and amps). Condition: white paint specks. Quality is judged from the photo: rating label present, brand not well known. Label match: the SVI amplifier in this box reads 12Vdc 200mA, and this adapter reads 12V 200mA, center positive.",
    "fitsBasis": "inferred",
    "photos": [
     "7838.jpg",
@@ -4533,7 +4542,7 @@
    ],
    "category": "Charger",
    "fits": [
-    "The SVI coax amplifier in this box"
+    "The SVI coax amplifier in this box (label match: 12V 200mA)"
    ]
   },
   {
@@ -4544,7 +4553,7 @@
    "model": "SV-A15PRS-m",
    "input": "12V DC 200mA",
    "connector": "Three coax (F-type) jacks",
-   "notes": "Color: Gray. 53 to 1000 MHz. Powered by the 12V 200mA adapter in this box. Quality is judged from the photo: known maker, normal build. The maker's manual lists 12V DC, 200 mA. The 12V 200mA coax adapter in this box matches that. Found by web search, Dec 29, 2026.",
+   "notes": "Color: Gray. 53 to 1000 MHz. Powered by the 12V 200mA adapter in this box. Quality is judged from the photo: known maker, normal build. The maker's manual lists 12V DC, 200 mA. The 12V 200mA coax adapter in this box matches that. Found by web search, Dec 29, 2026. The label reads 12Vdc 200mA.",
    "fitsBasis": "inferred",
    "photos": [
     "7838.jpg"
@@ -4849,7 +4858,7 @@
    "model": "SL-NP1",
    "input": "3V DC, or two AA batteries",
    "connector": "Headphone jack and DC power jack",
-   "notes": "Color: Black. Made March 1990. Battery cover is off. Quality is judged from the photo: made by Panasonic.",
+   "notes": "Color: Black. Made March 1990. Battery cover is off. Quality is judged from the photo: made by Panasonic. Its label reads external power DC 3V. No amps are printed.",
    "fitsBasis": "inferred",
    "photos": [
     "7850.jpg"
@@ -4862,9 +4871,9 @@
    "qty": 1,
    "brand": "Netgear",
    "model": "CM400",
-   "input": "12V 1A",
+   "input": "12V 1.0A, center positive",
    "connector": "Coax, Ethernet, 12V power",
-   "notes": "Color: Black. The Netgear 12V 1A adapter in this box likely goes with it. Quality is judged from the photo: known maker, normal build. Netgear's manual also lists 12V 1A. Found by web search, Dec 29, 2026.",
+   "notes": "Color: Black. The Netgear 12V 1A adapter in this box likely goes with it. Quality is judged from the photo: known maker, normal build. Netgear's manual also lists 12V 1A. Found by web search, Dec 29, 2026. Its label reads 12V 1.0A, center positive.",
    "fitsBasis": "inferred",
    "photos": [
     "7850.jpg"
@@ -4945,7 +4954,7 @@
    "input": "100-240V 1.5A max",
    "output": "12V 2A",
    "connector": "Barrel plugs (looks like more than one)",
-   "notes": "Color: Black. Power: 24W (calculated from volts and amps). Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 24W (calculated from volts and amps). Plug size not measured. Quality is judged from the photo: known maker, normal build. Label match: the recorder in this box reads DC12V/2A, center positive, and this supply reads 12V 2A, center positive.",
    "fitsBasis": "inferred",
    "photos": [
     "7851.jpg"
@@ -4953,7 +4962,7 @@
    "category": "Charger",
    "length": "about 4 to 5 ft",
    "fits": [
-    "The security recorder in this box, which needs 12V 2A"
+    "The security recorder in this box (label match: 12V 2A, center positive)"
    ]
   },
   {
@@ -4977,10 +4986,10 @@
    "name": "Netgear 12V 1A adapter",
    "qty": 1,
    "brand": "Netgear",
-   "input": "100-120V 50/60Hz",
+   "input": "100-120V 50/60Hz 0.5A",
    "output": "12V 1A",
    "connector": "Barrel plug",
-   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Label print is small, so confirm the rating before use. Plug size not measured. Quality is judged from the photo: known maker, normal build. Likely fits the Netgear CM400 modem in this box and the Netgear R6080 router in box E8, which both need 12V 1A. Check the plug. Found by web search, Dec 29, 2026.",
+   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Label print is small, so confirm the rating before use. Plug size not measured. Quality is judged from the photo: known maker, normal build. Likely fits the Netgear CM400 modem in this box and the Netgear R6080 router in box E8, which both need 12V 1A. Check the plug. Found by web search, Dec 29, 2026. Label match on volts and amps: the CM400 modem reads 12V 1.0A and the R6080 router reads 12V 1A, both center positive. The polarity symbol on this adapter is too small to read in photo 7852.",
    "fitsBasis": "inferred",
    "photos": [
     "7852.jpg"
@@ -4988,9 +4997,10 @@
    "category": "Charger",
    "length": "about 5 to 6 ft",
    "fits": [
-    "Likely the Netgear CM400 modem in this box",
-    "Likely the Netgear R6080 router in box E8"
-   ]
+    "Netgear CM400 modem in this box (label match on 12V 1A)",
+    "Netgear R6080 router in box E8 (label match on 12V 1A)"
+   ],
+   "model": "AD2071F10 (hard to read)"
   },
   {
    "box": "E7",
@@ -5011,9 +5021,9 @@
    "name": "8-channel security camera recorder (DVR)",
    "qty": 1,
    "model": "GS-D6108CT-E11",
-   "input": "12V 2A",
+   "input": "12V 2A, center positive",
    "connector": "8 BNC in, HDMI, VGA, Ethernet, USB, RCA audio, 12V power",
-   "notes": "Color: Black and gray. NTSC. Condition: dusty with some rust. The 12V 2A CS power supply in this box matches its rating. Quality is judged from the photo: worn or dirty: dusty with some rust. Searched for GS-D6108CT-E11; no source found with details for this exact number (Dec 29, 2026).",
+   "notes": "Color: Black and gray. NTSC. Condition: dusty with some rust. The 12V 2A CS power supply in this box matches its rating. Quality is judged from the photo: worn or dirty: dusty with some rust. Searched for GS-D6108CT-E11; no source found with details for this exact number (Dec 29, 2026). Its power jack is marked 12V, center positive.",
    "fitsBasis": "inferred",
    "photos": [
     "7853.jpg",
@@ -5233,7 +5243,7 @@
    "qty": 1,
    "brand": "Nokia",
    "connector": "Round Nokia plug",
-   "notes": "Color: Black. The molded label is too dark to read. Quality is judged from the photo: made by Nokia.",
+   "notes": "Color: Black. The molded label is too dark to read. Quality is judged from the photo: made by Nokia. Rating not known: the raised black print has too little contrast (photo 7862).",
    "fitsBasis": "inferred",
    "photos": [
     "7862.jpg"
@@ -5330,7 +5340,7 @@
    "box": "E8",
    "name": "Smart Charger in box",
    "qty": 1,
-   "notes": "Color: White box. The box shows a small gray USB-style charger. Contents not seen. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Color: White box. The box shows a small gray USB-style charger. Contents not seen. Quality is judged from the photo: generic, no brand seen. Rating not known: the small print on the box is blurred (photo 7863).",
    "fitsBasis": "inferred",
    "photos": [
     "7863.jpg"
@@ -5343,7 +5353,7 @@
    "qty": 1,
    "brand": "Sengled",
    "connector": "Ethernet, DC power",
-   "notes": "Color: White. Likely powered by the white USB cable in the same photo. Quality is judged from the photo: known maker, normal build. A related Sengled hub runs on 5V DC from a 5V 1A adapter and connects to the router by Ethernet. Found by web search, Dec 29, 2026.",
+   "notes": "Color: White. Likely powered by the white USB cable in the same photo. Quality is judged from the photo: known maker, normal build. A related Sengled hub runs on 5V DC from a 5V 1A adapter and connects to the router by Ethernet. Found by web search, Dec 29, 2026. Rating not known: the bottom label is not shown (photo 7863).",
    "fitsBasis": "inferred",
    "photos": [
     "7863.jpg"
@@ -5781,9 +5791,9 @@
    "qty": 1,
    "brand": "Netgear",
    "model": "R6080",
-   "input": "12V 1A",
+   "input": "12V 1A, center positive",
    "connector": "Ethernet, 12V power",
-   "notes": "Color: Black. Two antennas. The Netgear 12V 1A adapter in box E7 matches its rating. Quality is judged from the photo: known maker, normal build. Netgear's own list also gives 12V 1A. Found by web search, Dec 29, 2026.",
+   "notes": "Color: Black. Two antennas. The Netgear 12V 1A adapter in box E7 matches its rating. Quality is judged from the photo: known maker, normal build. Netgear's own list also gives 12V 1A. Found by web search, Dec 29, 2026. Its label reads 12V 1A, center positive.",
    "fitsBasis": "inferred",
    "photos": [
     "7872.jpg"
