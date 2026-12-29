@@ -1351,7 +1351,8 @@
     "7699.jpg",
     "7698.jpg"
    ],
-   "category": "Charger"
+   "category": "Charger",
+   "input": "100-240V 50/60Hz 0.15A"
   },
   {
    "box": "E2",
@@ -2419,9 +2420,9 @@
    "name": "Google USB wall charger, black",
    "qty": 1,
    "brand": "Google",
-   "input": "100-240V",
+   "input": "100-240V 50/60Hz 0.2A",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: Black. Date code 10-23-2013. The prongs hide the output line. Quality is judged from the photo: made by Google. The start of the model reads MST; the prong hides the rest. Rating not known: the prong covers the output line (photo 7734).",
+   "notes": "Color: Black. Date code 10-23-2013. Quality is judged from the photo: made by Google. Enhanced photo 7735 shows 850mA. The prong hides the volts. A tech wiki lists the first Chromecast (H2G2-42) charger as 5.1V 850mA. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7730.jpg",
@@ -2430,8 +2431,10 @@
    ],
    "category": "Charger",
    "fits": [
-    "Older Google devices such as the first Chromecast and Nexus phones"
-   ]
+    "Google Chromecast, 1st generation, such as the one in box E4"
+   ],
+   "model": "MST3K-US (K could be X)",
+   "output": "850mA (volts hidden by the prong, likely 5.1V)"
   },
   {
    "box": "E3",
@@ -2560,7 +2563,7 @@
    "name": "Car power adapter, right-angle barrel plug, yellow label",
    "qty": 1,
    "connector": "12V car plug to right-angle barrel plug",
-   "notes": "Color: Black. Has a California warning tag. Device not known. Plug size not measured. Quality is judged from the photo: generic, no brand seen. Rating not known: the yellow label is out of focus and partly behind fingers (photo 7744).",
+   "notes": "Color: Black. Has a California warning tag. Device not known. Plug size not measured. Quality is judged from the photo: generic, no brand seen. The yellow label is only a fuse notice (Fuse Inside). No volts or amps show (photo 7744).",
    "fitsBasis": "inferred",
    "photos": [
     "7744.jpg"
@@ -5243,7 +5246,7 @@
    "qty": 1,
    "brand": "Nokia",
    "connector": "Round Nokia plug",
-   "notes": "Color: Black. The molded label is too dark to read. Quality is judged from the photo: made by Nokia. Rating not known: the raised black print has too little contrast (photo 7862).",
+   "notes": "Color: Black. Enhancing the photo shows 3.7V. Quality is judged from the photo: made by Nokia. The amps stay unreadable. It may be the ACP-7U, which sellers list as 3.7V and about 350mA. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7862.jpg"
@@ -5252,7 +5255,9 @@
    "length": "about 5 to 6 ft",
    "fits": [
     "Older Nokia phones"
-   ]
+   ],
+   "output": "3.7V (amps unreadable)",
+   "model": "ACP- (rest unreadable)"
   },
   {
    "box": "E8",
@@ -5340,7 +5345,7 @@
    "box": "E8",
    "name": "Smart Charger in box",
    "qty": 1,
-   "notes": "Color: White box. The box shows a small gray USB-style charger. Contents not seen. Quality is judged from the photo: generic, no brand seen. Rating not known: the small print on the box is blurred (photo 7863).",
+   "notes": "Color: White box. The box shows a small gray USB-style charger. Contents not seen. Quality is judged from the photo: generic, no brand seen. No volts or amps show on the box sides in photo 7863.",
    "fitsBasis": "inferred",
    "photos": [
     "7863.jpg"
