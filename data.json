@@ -1279,9 +1279,9 @@
    "output": "12V 1.5A",
    "connector": "Barrel plug",
    "fits": [
-    "A Netgear device that needs 12V 1.5A (exact model not confirmed)"
+    "Netgear routers that need 12V 1.5A, such as R6220, R6230, R6260, R6350, R6850 (check the plug)"
    ],
-   "notes": "Color: Black. Power: 18W (calculated from volts and amps). P/N 332-10301-02. Plug size not measured.",
+   "notes": "Color: Black. Power: 18W (calculated from volts and amps). P/N 332-10301-02. Plug size not measured. Netgear lists the R6220, R6230, R6260, R6350 and R6850 routers as using 12V 1.5A. This exact adapter number was not matched to a model. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7716.jpg"
@@ -1360,9 +1360,9 @@
    "output": "+5V 1A",
    "connector": "USB-A socket (charging cable not included)",
    "fits": [
-    "Retevis two-way radio with a USB charger (exact model not confirmed)"
+    "Retevis H-777, H-777S, RT7, RT19, RT22 and RT27 two-way radios, with their USB cable or base"
    ],
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps).",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps). A product page lists this adapter for Retevis H-777, H-777S, RT7, RT19, RT22 and RT27 radios. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7696.jpg",
@@ -2231,7 +2231,7 @@
    "input": "100-240V 50/60Hz 0.2A",
    "output": "5V 1A",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: Black. Power: 5W (calculated from volts and amps). Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 5W (calculated from volts and amps). Quality is judged from the photo: known maker, normal build. A product page lists this adapter for Retevis H-777, H-777S, RT7, RT19, RT22 and RT27 radios. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7730.jpg",
@@ -2240,7 +2240,7 @@
    ],
    "category": "Charger",
    "fits": [
-    "Retevis two-way radio with a USB charger (exact model not confirmed)"
+    "Retevis H-777, H-777S, RT7, RT19, RT22 and RT27 two-way radios, with their USB cable or base"
    ]
   },
   {
@@ -2291,7 +2291,7 @@
    "input": "100-240V 50/60Hz 0.5A",
    "output": "5V 2A, 9V 1.5A or 12V 1.2A",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: Black. Power: up to about 14W. P/N 40123126.01. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: up to about 14W. P/N 40123126.01. Quality is judged from the photo: known maker, normal build. One buyer review says it quick-charges a Verizon MiFi. The Verizon hotspot in box E8 is the likely match. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7730.jpg",
@@ -2302,7 +2302,7 @@
    ],
    "category": "Charger",
    "fits": [
-    "Inseego hotspots",
+    "Verizon and Inseego MiFi hotspots, likely the one in box E8",
     "Phones that support Quick Charge 2.0"
    ]
   },
@@ -2709,7 +2709,7 @@
    "input": "100-120V 50/60Hz 25VA",
    "output": "12V 1A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Plug size not measured. Quality is judged from the photo: made by Toshiba.",
+   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Plug size not measured. Quality is judged from the photo: made by Toshiba. Searched for Toshiba AT7020A; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7753.jpg"
@@ -2784,7 +2784,7 @@
    "input": "120VAC 60Hz 22.5W",
    "output": "15V 1A",
    "connector": "Yellow-tip barrel plug",
-   "notes": "Color: Black. Power: 15W (calculated from volts and amps). Yellow zip tie. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 15W (calculated from volts and amps). Yellow zip tie. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for T481510OO3CT; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7757.jpg"
@@ -2801,7 +2801,7 @@
    "input": "100-240V 50/60Hz 0.5A",
    "output": "6V 0.8A",
    "connector": "Thin yellow-tip barrel plug, center positive",
-   "notes": "Color: Black. Power: 4.8W (calculated from volts and amps). Label photo is slightly blurred. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 4.8W (calculated from volts and amps). Label photo is slightly blurred. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for MU12-2060080-A1; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7758.jpg"
@@ -2818,7 +2818,7 @@
    "input": "100-240V 50/60Hz 0.4A",
    "output": "7.5V 1.6A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: White. Power: 12W (calculated from volts and amps). Same model as one in box E5. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: White. Power: 12W (calculated from volts and amps). Same model as one in box E5. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for HKP12-0751600dU; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7759.jpg"
@@ -3087,7 +3087,7 @@
    "input": "100-240V 2.5A",
    "output": "15V 8A",
    "connector": "4-hole plug",
-   "notes": "Color: Black. Power: 120W (calculated from volts and amps). Needs a figure-8 wall cord, which is not in the photo. Has a ferrite. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 120W (calculated from volts and amps). Needs a figure-8 wall cord, which is not in the photo. Has a ferrite. Quality is judged from the photo: known maker, normal build. Sellers list 15V 8A 4-hole adapters for Toshiba Satellite A20, A25, A40, A45, P100 and P105, Satellite Pro A40 and A60, and Qosmio G10 to G55. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7773.jpg"
@@ -3095,7 +3095,9 @@
    "category": "Charger",
    "length": "about 5 to 6 ft",
    "fits": [
-    "Older Toshiba laptops with a 4-hole power socket (check the plug first)"
+    "Toshiba Satellite A20, A25, A40, A45, P100, P105",
+    "Toshiba Satellite Pro A40, A60",
+    "Toshiba Qosmio G10 to G55 (check the 4-hole plug first)"
    ]
   },
   {
@@ -3215,15 +3217,18 @@
    "input": "100-240V 50/60Hz 1A",
    "output": "32V 940mA and 16V 625mA",
    "connector": "Gray 3-hole plug",
-   "notes": "Color: Black, gray plug. Quality is judged from the photo: made by HP.",
-   "fitsBasis": "printed",
+   "notes": "Color: Black, gray plug. Quality is judged from the photo: made by HP. Sellers list it for the printers shown here. Found by web search, Dec 29, 2026.",
+   "fitsBasis": "inferred",
    "photos": [
     "7778.jpg"
    ],
    "category": "Charger",
    "length": "about 5 to 6 ft",
    "fits": [
-    "HP inkjet printers that use adapter 0957-2146"
+    "HP Photosmart C3140 and C4180",
+    "HP PSC 1300, 1350, 1510, 1610, 2310, 2410, 2510",
+    "HP OfficeJet 5500",
+    "HP DeskJet F380"
    ]
   },
   {
@@ -3363,7 +3368,7 @@
    "model": "D9N29T",
    "input": "12V 1.25A max",
    "connector": "Round power jack",
-   "notes": "Color: Black fabric. No power adapter seen with this one. The gray Echo Dot in this box has one. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black fabric. No power adapter seen with this one. The gray Echo Dot in this box has one. Quality is judged from the photo: known maker, normal build. The 3rd generation Echo Dot uses a 12V 1.25A (15W) Amazon adapter, model GP92NB. Do not use a 5V adapter. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7787.jpg"
@@ -3392,7 +3397,7 @@
    "model": "D9N29T",
    "input": "12V 1.25A max",
    "connector": "Round power jack",
-   "notes": "Color: Gray fabric, black adapter. Adapter is still in plastic. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Gray fabric, black adapter. Adapter is still in plastic. Quality is judged from the photo: known maker, normal build. The 3rd generation Echo Dot uses a 12V 1.25A (15W) Amazon adapter, model GP92NB. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7791.jpg"
@@ -3407,7 +3412,7 @@
    "model": "RS03QR",
    "input": "5V",
    "connector": "Micro-USB power",
-   "notes": "Color: Black. Runs from a USB charger with a micro-USB cable. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Runs from a USB charger with a micro-USB cable. Quality is judged from the photo: known maker, normal build. Its label says it takes 5V. Do not use the 12V adapter from the 3rd generation. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7794.jpg"
@@ -3486,10 +3491,10 @@
   },
   {
    "box": "E4",
-   "name": "Nokia phone, gray, Cingular",
+   "name": "Nokia phone, gray, Cingular (looks like a 6590)",
    "qty": 1,
    "brand": "Nokia",
-   "notes": "Color: Gray. In a plastic bag with no writing. Quality is judged from the photo: made by Nokia.",
+   "notes": "Color: Gray. In a plastic bag with no writing. Quality is judged from the photo: made by Nokia. Looks like a Nokia 6590 or 6590i, the North American version of the Nokia 6510, sold by Cingular from 2002. Judged from the shape and keys; the label is not visible. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7792.jpg"
@@ -3540,7 +3545,7 @@
    "name": "Ericsson phone with antenna",
    "qty": 1,
    "brand": "Ericsson",
-   "notes": "Color: Gray. Bag is marked Erick. Battery is off. Two antenna-style stubs show, so there may be more than one piece. Quality is judged from the photo: made by Ericsson.",
+   "notes": "Color: Gray. Bag is marked Erick. Battery is off. Two antenna-style stubs show, so there may be more than one piece. Quality is judged from the photo: made by Ericsson. Label reads FCC ID AXATR-395-A2, type 1141101-BV, made in Sweden, week 31 of 2000. No match to a model name was found. A second gray piece with its own antenna is behind it in the bag, so this may be two phones.",
    "fitsBasis": "inferred",
    "photos": [
     "7792.jpg"
@@ -3549,10 +3554,10 @@
   },
   {
    "box": "E4",
-   "name": "Motorola flip phone, silver",
+   "name": "Motorola flip phone, silver (looks like a V360 type)",
    "qty": 1,
    "brand": "Motorola",
-   "notes": "Color: Silver. Quality is judged from the photo: made by Motorola.",
+   "notes": "Color: Silver. Quality is judged from the photo: made by Motorola. Looks like the Motorola V360, V361 or V365 family. Judged from the shape; the label is not visible.",
    "fitsBasis": "inferred",
    "photos": [
     "7795.jpg"
@@ -3561,10 +3566,10 @@
   },
   {
    "box": "E4",
-   "name": "Sony Ericsson flip phone, Cingular",
+   "name": "Sony Ericsson flip phone, Cingular (looks like a Z520a or Z525a)",
    "qty": 1,
    "brand": "Sony Ericsson",
-   "notes": "Color: Gray and silver. Has a VGA camera. Quality is judged from the photo: made by Sony Ericsson.",
+   "notes": "Color: Gray and silver. Has a VGA camera. Quality is judged from the photo: made by Sony Ericsson. Looks like a Sony Ericsson Z520a or Z525a, which Cingular sold with a VGA camera. The two are nearly the same. The label is not visible. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7795.jpg"
@@ -3609,7 +3614,7 @@
    "input": "100-240V 1.0A",
    "output": "12V 1.5A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: Black. Power: 18W (calculated from volts and amps). Device not named on the label. Plug size not measured. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "Color: Black. Power: 18W (calculated from volts and amps). Device not named on the label. Plug size not measured. Quality is judged from the photo: rating label present, brand not well known. Searched for GFD18-1201500U; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7797.jpg"
@@ -3642,7 +3647,7 @@
    "input": "120V 60Hz 0.25A",
    "output": "12V 1A",
    "connector": "Barrel plug",
-   "notes": "Color: Black. Power: 12W (calculated from volts and amps). P/N 490081-01. Has a ferrite. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 12W (calculated from volts and amps). P/N 490081-01. Has a ferrite. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for HER-48-12010; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7799.jpg"
@@ -3659,7 +3664,7 @@
    "input": "100-240V 50/60Hz 1.5A",
    "output": "18.5V 2.7A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: Black. Power: 50W (calculated from volts and amps). Part 159224-002, spare 163444-001, ADP-50SB. Blue tie. Plug size not measured. Quality is judged from the photo: made by Compaq.",
+   "notes": "Color: Black. Power: 50W (calculated from volts and amps). Part 159224-002, spare 163444-001, ADP-50SB. Blue tie. Plug size not measured. Quality is judged from the photo: made by Compaq. Sellers list the part numbers on this label, 159224-002 and 163444-001, under Compaq Armada 100, 110, E500, E700, M300, M700 and V300. Those listings are for a stronger 3.5A adapter, so check the laptop's needs first. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7800.jpg"
@@ -3667,7 +3672,7 @@
    "category": "Charger",
    "length": "about 6 ft plus wall cord",
    "fits": [
-    "Older Compaq laptops that take 18.5V (exact model not confirmed)"
+    "Compaq Armada 100, 110, E500, E700, M300, M700, V300 (check the laptop's amps first)"
    ]
   },
   {
@@ -3738,7 +3743,7 @@
    "brand": "TiVo",
    "model": "TCD846510",
    "connector": "Coax, Ethernet, HDMI, USB, optical audio",
-   "notes": "Color: Black. Label date April 21, 2015. Condition: dusty and smudged. The power adapter was not in the photo. The model number is the antenna (OTA) version. Quality is judged from the photo: worn or dirty: dusty and smudged.",
+   "notes": "Color: Black. Label date April 21, 2015. Condition: dusty and smudged. The power adapter was not in the photo. The model number is the antenna (OTA) version. Quality is judged from the photo: worn or dirty: dusty and smudged. This is the Roamio OTA. It needs a separate TiVo Stream box to send shows to a phone. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7810.jpg"
@@ -3753,8 +3758,8 @@
    "name": "TiVo Mini",
    "qty": 1,
    "brand": "TiVo",
-   "connector": "Coax, HDMI, Ethernet, USB, power",
-   "notes": "Color: Black. The power adapter was not in the photo. Quality is judged from the photo: made by TiVo.",
+   "connector": "Coax, component (green), A/V (yellow), HDMI, Ethernet, USB, 12V power",
+   "notes": "Color: Black. The power adapter was not in the photo. Quality is judged from the photo: made by TiVo. Confirmed as a TiVo Mini, not a TiVo Stream: its back has coax, green component, yellow A/V, HDMI, Ethernet, USB and power jacks, matching TiVo's Mini guide. Needs 12V DC power. The model number is not visible. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7810.jpg"
@@ -3762,7 +3767,8 @@
    "category": "Audio/Video",
    "fits": [
     "Works with a main TiVo DVR such as the Roamio in this box"
-   ]
+   ],
+   "input": "12V DC"
   },
   {
    "box": "E5",
@@ -3899,7 +3905,7 @@
    "input": "100-240V 50/60Hz 0.4A",
    "output": "7.5V 1.6A",
    "connector": "Barrel plug, center positive",
-   "notes": "Color: White. Power: 12W (calculated from volts and amps). Same model as one in box E3. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: White. Power: 12W (calculated from volts and amps). Same model as one in box E3. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for HKP12-0751600dU; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7819.jpg"
@@ -4793,7 +4799,7 @@
    "input": "120V 60Hz 18W",
    "output": "9.45VAC 600mA",
    "connector": "Barrel plug",
-   "notes": "Color: Black. Output is AC, not DC, so use it only with a device that asks for AC. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Output is AC, not DC, so use it only with a device that asks for AC. Device not named on the label. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for A7-10-02; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7847.jpg"
@@ -4858,7 +4864,7 @@
    "model": "CM400",
    "input": "12V 1A",
    "connector": "Coax, Ethernet, 12V power",
-   "notes": "Color: Black. The Netgear 12V 1A adapter in this box likely goes with it. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. The Netgear 12V 1A adapter in this box likely goes with it. Quality is judged from the photo: known maker, normal build. Netgear's manual also lists 12V 1A. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7850.jpg"
@@ -4870,18 +4876,20 @@
   },
   {
    "box": "E7",
-   "name": "Hitachi-style VCR and TV remote, illuminated",
+   "name": "Hitachi VCR and TV remote, illuminated",
    "qty": 1,
    "model": "VT-RM613A",
-   "notes": "Color: Black. Has a jog dial and a Light button. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "Color: Black. Has a jog dial and a Light button. Quality is judged from the photo: rating label present, brand not well known. A parts dealer lists this remote on its Hitachi VT-FX613A VCR page, and a remote-code site also lists it for Hitachi TVs. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7850.jpg"
    ],
    "category": "Remote",
    "fits": [
-    "A VCR and TV; the model looks like a Hitachi number (not confirmed)"
-   ]
+    "Hitachi VT-FX613A VCR",
+    "Hitachi TVs"
+   ],
+   "brand": "Hitachi"
   },
   {
    "box": "E7",
@@ -4972,7 +4980,7 @@
    "input": "100-120V 50/60Hz",
    "output": "12V 1A",
    "connector": "Barrel plug",
-   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Label print is small, so confirm the rating before use. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Power: 12W (calculated from volts and amps). Label print is small, so confirm the rating before use. Plug size not measured. Quality is judged from the photo: known maker, normal build. Likely fits the Netgear CM400 modem in this box and the Netgear R6080 router in box E8, which both need 12V 1A. Check the plug. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7852.jpg"
@@ -4980,8 +4988,8 @@
    "category": "Charger",
    "length": "about 5 to 6 ft",
    "fits": [
-    "The Netgear CM400 modem in this box",
-    "The Netgear R6080 router in box E8"
+    "Likely the Netgear CM400 modem in this box",
+    "Likely the Netgear R6080 router in box E8"
    ]
   },
   {
@@ -5335,7 +5343,7 @@
    "qty": 1,
    "brand": "Sengled",
    "connector": "Ethernet, DC power",
-   "notes": "Color: White. Likely powered by the white USB cable in the same photo. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: White. Likely powered by the white USB cable in the same photo. Quality is judged from the photo: known maker, normal build. A related Sengled hub runs on 5V DC from a 5V 1A adapter and connects to the router by Ethernet. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7863.jpg"
@@ -5629,10 +5637,10 @@
   },
   {
    "box": "E8",
-   "name": "Verizon mobile hotspot",
+   "name": "Verizon mobile hotspot (looks like a MiFi 8800L or 7730L)",
    "qty": 1,
    "brand": "Verizon",
-   "notes": "Color: Black. Condition: scratched screen. The charger was not in the photo. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Condition: scratched screen. The charger was not in the photo. Quality is judged from the photo: known maker, normal build. Looks like a Verizon Jetpack MiFi 8800L or 7730L, which look nearly the same. The 7730L has an extra full-size USB port; the 8800L does not. The Inseego charger in box E3 is a likely match. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7870.jpg"
@@ -5756,7 +5764,7 @@
    "input": "120V 60Hz 8W",
    "output": "9V 400mA",
    "connector": "Barrel plug, center negative",
-   "notes": "Color: Light gray. Power: 3.6W (calculated from volts and amps). The polarity drawing shows center negative, the reverse of the Ahead 9V adapter. Do not swap them. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Light gray. Power: 3.6W (calculated from volts and amps). The polarity drawing shows center negative, the reverse of the Ahead 9V adapter. Do not swap them. Plug size not measured. Quality is judged from the photo: known maker, normal build. Searched for D41-09-400; no source found that says which device it came with (Dec 29, 2026).",
    "fitsBasis": "inferred",
    "photos": [
     "7872.jpg"
@@ -5775,7 +5783,7 @@
    "model": "R6080",
    "input": "12V 1A",
    "connector": "Ethernet, 12V power",
-   "notes": "Color: Black. Two antennas. The Netgear 12V 1A adapter in box E7 matches its rating. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Color: Black. Two antennas. The Netgear 12V 1A adapter in box E7 matches its rating. Quality is judged from the photo: known maker, normal build. Netgear's own list also gives 12V 1A. Found by web search, Dec 29, 2026.",
    "fitsBasis": "inferred",
    "photos": [
     "7872.jpg"
