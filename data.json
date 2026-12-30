@@ -175,6 +175,14 @@
   {
    "id": "E8",
    "title": ""
+  },
+  {
+   "id": "E9",
+   "title": ""
+  },
+  {
+   "id": "E10",
+   "title": ""
   }
  ],
  "items": [
@@ -5933,6 +5941,2118 @@
    "fits": [
     "Older computers, monitors and projectors with VGA"
    ]
+  },
+  {
+   "box": "E9",
+   "name": "Extension cord, white, heavy, 3-prong",
+   "qty": 1,
+   "connector": "US 3-prong plug to 3-prong outlet end",
+   "notes": "Color: White. Quality is judged from the photo: heavy or thick build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7878.jpg"
+   ],
+   "category": "Extension cord",
+   "length": "about 15 to 25 ft"
+  },
+  {
+   "box": "E9",
+   "name": "100W USB-C laptop charger",
+   "qty": 1,
+   "model": "JUP2290",
+   "input": "100-240V 50/60Hz 1.2A",
+   "output": "USB-C up to 20V 5A (100W); USB-A 5V 2.4A",
+   "connector": "USB-C and USB-A outputs; figure-8 wall cord socket",
+   "notes": "Color: Black. USB-C also gives 5V, 9V, 12V and 15V at 3A. Quality is judged from the photo: rating label present, brand not well known.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7878.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 5 to 6 ft",
+   "fits": [
+    "Laptops, tablets and phones that charge by USB-C"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "19V 3.42A power supply",
+   "qty": 1,
+   "brand": "HOIOTO (Shenzhen Honor)",
+   "model": "ADS-65HI-19A-2 19065E",
+   "input": "100-240V 50/60Hz 1.5A max",
+   "output": "19V 3.42A",
+   "connector": "Large barrel plug, center positive; figure-8 wall cord socket",
+   "notes": "Color: Black. Power: 65W (calculated from volts and amps). The wall cord was not in the photo. Has a ferrite. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7878.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 4 to 5 ft",
+   "fits": [
+    "Jackery power stations (the label names Jackery Japan; exact model not confirmed)"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "USB wall charger, white",
+   "qty": 1,
+   "model": "starts with US201",
+   "input": "100-240V",
+   "output": "5V, amps hidden",
+   "connector": "USB-A socket (charging cable not included)",
+   "notes": "Color: White. The prongs hide part of the label. Condition: some brown spots. Quality is judged from the photo: rating label present, brand not well known.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7878.jpg"
+   ],
+   "category": "Charger",
+   "fits": [
+    "Small devices that charge from a USB cable"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Retractable USB charging cable, red, three ends",
+   "qty": 1,
+   "brand": "Fox (promotional)",
+   "connector": "USB-A to micro-USB, Lightning and USB-C",
+   "notes": "Color: Red and white. Quality is judged from the photo: known maker, normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7878.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft, winds up",
+   "fits": [
+    "iPhones, Android phones and small USB devices"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Braided cable, green and black",
+   "qty": 1,
+   "connector": "Only part of the cable is in the photo",
+   "notes": "Color: Green and black braid. Quality is judged from the photo: gold, shielded or braided build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7878.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 to 6 ft"
+  },
+  {
+   "box": "E9",
+   "name": "Harman Kardon 15V AC adapter, yellowed",
+   "qty": 1,
+   "brand": "Harman Kardon",
+   "model": "A481511OT",
+   "input": "120VAC 60Hz 22W",
+   "output": "15VAC 1100mA",
+   "connector": "Barrel plug",
+   "notes": "Color: Ivory, yellowed. Part HK-01T. Blue-green caution tag on the cord. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7879.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 6 ft",
+   "fits": [
+    "Harman Kardon computer speakers"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Harman Kardon 15V AC adapter",
+   "qty": 2,
+   "brand": "Harman Kardon",
+   "model": "A481511OT",
+   "input": "120VAC 60Hz 22W",
+   "output": "15VAC 1100mA",
+   "connector": "Barrel plug",
+   "notes": "Color: One ivory, one gray. Part HK195-01T. Both are in the same photo. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7880.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 6 ft each",
+   "fits": [
+    "Harman Kardon computer speakers"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Panasonic 3V 800mA adapter for CD player",
+   "qty": 1,
+   "brand": "Panasonic (Matsushita)",
+   "model": "RFEA301",
+   "input": "AC 120V 60Hz 5W",
+   "output": "3V 800mA",
+   "connector": "Right-angle small barrel plug, center positive",
+   "notes": "Color: Black. Power: 2.4W (calculated from volts and amps). Label says for use with CD player only. The amps look like 800mA. Plug size not measured. Quality is judged from the photo: made by Panasonic. Volts match the Panasonic SL-NP1 CD player in box E7: this label reads DC 3V 800mA, center positive, and the player reads external power DC 3V. The player prints no amps or polarity.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7879.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 6 ft",
+   "fits": [
+    "The Panasonic SL-NP1 CD player in box E7 (3V on both labels; check that the plug fits)"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Parallel cable, beige, 25-pin",
+   "qty": 1,
+   "connector": "25-pin to 25-pin (DB25)",
+   "notes": "Color: Beige. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7880.jpg"
+   ],
+   "category": "Computer cable",
+   "length": "about 6 ft",
+   "fits": [
+    "Older computers, printers and switch boxes with a 25-pin port"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Phone cord, brown, long",
+   "qty": 1,
+   "connector": "Phone plug to phone plug",
+   "notes": "Color: Brown. White ties. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7880.jpg"
+   ],
+   "category": "Phone cable",
+   "length": "about 25 ft",
+   "fits": [
+    "Landline phones, fax machines and modems"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Computer power cord, gray-beige, 3-prong",
+   "qty": 1,
+   "connector": "US 3-prong to IEC C13 (3-slot)",
+   "notes": "Color: Gray-beige. Photos 7895, 7896, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg",
+    "7896.jpg",
+    "7897.jpg"
+   ],
+   "category": "Power cord",
+   "length": "about 6 ft",
+   "fits": [
+    "Desktop computers, monitors and printers with the standard 3-prong inlet"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Phone cord, white, red tie",
+   "qty": 1,
+   "connector": "Phone plug to phone plug",
+   "notes": "Color: White. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg",
+    "7897.jpg"
+   ],
+   "category": "Phone cable",
+   "length": "about 10 to 15 ft",
+   "fits": [
+    "Landline phones, fax machines and modems"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Ethernet cable, blue",
+   "qty": 1,
+   "connector": "RJ45",
+   "notes": "Color: Blue. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg",
+    "7897.jpg"
+   ],
+   "category": "Ethernet cable",
+   "length": "about 10 to 15 ft",
+   "fits": [
+    "Routers, modems, computers and smart TVs"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "6-outlet wall tap, 3-prong",
+   "qty": 1,
+   "connector": "US 3-prong plug, 6 outlets",
+   "notes": "Color: White. Condition: chipped and stained. Check it before using it. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg"
+   ],
+   "category": "Electrical",
+   "fits": [
+    "Any US 3-prong wall outlet"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Fast wireless charging stand",
+   "qty": 1,
+   "model": "T524-S",
+   "input": "5V 2A or 9V 1.8A",
+   "output": "10W max, wireless",
+   "connector": "USB socket on the stand, type not shown",
+   "notes": "Color: Black. Needs its own USB cable and wall charger; neither was seen with it. Photos 7895, 7896 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg",
+    "7896.jpg"
+   ],
+   "category": "Charger",
+   "fits": [
+    "Phones with Qi wireless charging"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Figure-8 power cord, black, 2-prong",
+   "qty": 1,
+   "connector": "US 2-prong to figure-8 (IEC C7)",
+   "notes": "Color: Black. Condition: dusty. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg",
+    "7897.jpg"
+   ],
+   "category": "Power cord",
+   "length": "about 6 ft",
+   "fits": [
+    "The 100W USB-C charger and the HOIOTO 19V supply in this box (both have a figure-8 socket)",
+    "Many radios, players, printers and game consoles"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Small audio cable, two right-angle gold plugs",
+   "qty": 1,
+   "connector": "Small stereo plug to small stereo plug, right-angle, 2.5 or 3.5 mm",
+   "notes": "Color: Black. The plugs look like the 2.5 mm size, but they were not measured. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 3 ft",
+   "fits": [
+    "Headset, camera remote or audio links with that plug size"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Phone cord, beige, short",
+   "qty": 1,
+   "connector": "Phone plug to phone plug",
+   "notes": "Color: Beige. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg"
+   ],
+   "category": "Phone cable",
+   "length": "about 3 to 6 ft",
+   "fits": [
+    "Landline phones, fax machines and modems"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Mono audio cable, black, straight plug",
+   "qty": 1,
+   "connector": "Small mono plug (3.5 mm type)",
+   "notes": "Color: Black, white twist tie. Only one plug shows clearly. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 3 to 5 ft"
+  },
+  {
+   "box": "E9",
+   "name": "Roku remote with purple pad, A and B game buttons",
+   "qty": 1,
+   "brand": "Roku",
+   "notes": "Color: Black, purple pad. Has a headphone jack on the side. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg"
+   ],
+   "category": "Remote",
+   "fits": [
+    "Roku players that shipped with a game or enhanced remote"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Flat Ethernet cable, gray, orange plugs",
+   "qty": 1,
+   "connector": "RJ45",
+   "notes": "Color: Gray, orange plugs. A tag says to install the software first and connect the cable only when told to, so it came with a router or similar device. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7895.jpg"
+   ],
+   "category": "Ethernet cable",
+   "length": "about 5 to 6 ft",
+   "fits": [
+    "Routers, modems, computers and smart TVs"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Pace 12V 3A power supply",
+   "qty": 1,
+   "brand": "Pace",
+   "model": "EADP-36FB A (P/N 2901-800058-003)",
+   "input": "100-240V 50-60Hz 0.8A",
+   "output": "12V 3A",
+   "connector": "Barrel plug, center positive; 2-prong wall cord included",
+   "notes": "Color: Black. Power: 36W (calculated from volts and amps). Efficiency level V. A tag suggests using a surge protector. Seller listings give a 5.5 x 2.1 mm plug and AT&T and Verizon gateways, but that is not confirmed by Pace. Plug size not measured. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7898.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 10 ft with the wall cord",
+   "fits": [
+    "Pace gateways and other 12V center-positive gear that needs 3A or less (check that the plug fits)"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Thunderbolt cable, white",
+   "qty": 1,
+   "brand": "Apple style",
+   "connector": "Thunderbolt 2 (Mini DisplayPort shape) both ends",
+   "notes": "Color: White. The lightning mark on the plug means Thunderbolt 1 or 2, not USB-C. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7899.jpg"
+   ],
+   "category": "Computer cable",
+   "length": "about 6 ft",
+   "fits": [
+    "Older Macs, drives and docks with Thunderbolt 1 or 2"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "USB camera cable, black, with noise filter",
+   "qty": 1,
+   "connector": "USB-A to small camera plug (looks like Mini-USB)",
+   "notes": "Color: Black. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7900.jpg"
+   ],
+   "category": "Camera cable",
+   "length": "about 3 to 4 ft",
+   "fits": [
+    "Older cameras, card readers and drives with a Mini-USB port"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Antec 90W laptop power supply",
+   "qty": 1,
+   "brand": "Antec",
+   "model": "SNP90",
+   "input": "100-240V 50-60Hz 2.0A",
+   "output": "19V 4.74A",
+   "connector": "Changeable laptop tips; wall cord included",
+   "notes": "Color: Black. Power: 90W (calculated from volts and amps). Uses changeable tips; the tips are listed next to this entry. The adapter came with 7 tips, and which of the ones here belong to it is not confirmed. Photos 7901, 7902, 7903, 7904, 7905 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7901.jpg",
+    "7902.jpg",
+    "7903.jpg",
+    "7904.jpg",
+    "7905.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 10 ft with the wall cord",
+   "fits": [
+    "19V laptops up to 90W, with the right tip. Antec listed Dell, Toshiba, Acer, HP, Sony, Fujitsu, Compaq and ASUS"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Laptop charger tips on two holder strips",
+   "qty": 11,
+   "connector": "2-pin back to round laptop tips, several sizes",
+   "notes": "Color: Black with colored tips. One strip holds 5 tips and the other holds 6. Photos 7901, 7902, 7904 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7901.jpg",
+    "7902.jpg",
+    "7904.jpg"
+   ],
+   "category": "Adapter",
+   "fits": [
+    "Changeable-tip laptop chargers; likely the Antec SNP90 in this box, not confirmed"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Laptop charger tips, loose",
+   "qty": 13,
+   "brand": "iGo and others",
+   "connector": "iGo and 2-pin backs to round and square laptop plugs",
+   "notes": "Color: Black. Several are iGo tips. One reads Dell 702 REV.A. One has the yellow square plug that Lenovo laptops use. One has a purple end and one has a white end with 2 pins. Photos 7901, 7902, 7903, 7904, 7905 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7901.jpg",
+    "7902.jpg",
+    "7903.jpg",
+    "7904.jpg",
+    "7905.jpg"
+   ],
+   "category": "Adapter",
+   "fits": [
+    "iGo laptop chargers (the tips marked iGo)",
+    "Dell (tip 702) and Lenovo (yellow square tip) laptops"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "iGo zip pouch",
+   "qty": 1,
+   "brand": "iGo",
+   "notes": "Color: Black. Soft case for a charger and tips. Photos 7901, 7905 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7901.jpg",
+    "7905.jpg"
+   ],
+   "category": "Other"
+  },
+  {
+   "box": "E9",
+   "name": "Acer monitor power supply, 19V 1.3A",
+   "qty": 1,
+   "brand": "HOIOTO (Shenzhen Honor)",
+   "model": "ADS-25SG-19-3 19025E",
+   "input": "100-240V 50/60Hz 0.7A max",
+   "output": "19V 1.3A",
+   "connector": "Right-angle barrel plug, center positive; 3-prong wall cord included",
+   "notes": "Color: Black. Power: 25W (calculated from volts and amps). Efficiency level VI. The label names Acer. Plug size not measured. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7906.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 10 ft with the wall cord",
+   "fits": [
+    "Acer monitors that need 19V 1.3A or less (exact model not confirmed)"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "RadioShack indoor FM antenna",
+   "qty": 1,
+   "brand": "RadioShack",
+   "model": "15-1843",
+   "connector": "Bare wire ends",
+   "notes": "Color: Black. Condition: dusty. Ends in bare wires. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "7907.jpg"
+   ],
+   "category": "Audio/Video",
+   "fits": [
+    "Stereo receivers with FM antenna screw terminals"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Earbuds, white, wired",
+   "qty": 1,
+   "connector": "3.5 mm plug",
+   "notes": "Color: White. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7908.jpg"
+   ],
+   "category": "Headphones",
+   "length": "about 4 ft",
+   "fits": [
+    "Anything with a headphone jack"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Phone or data cord, black, one green plug and one clear plug",
+   "qty": 1,
+   "connector": "Modular plugs, one green and one clear",
+   "notes": "Color: Black. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7908.jpg"
+   ],
+   "category": "Phone cable",
+   "length": "about 6 to 10 ft",
+   "fits": [
+    "DSL modems or phone jacks (likely; the green plug usually marks a DSL cord)"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Apple EarPods with Lightning plug",
+   "qty": 1,
+   "brand": "Apple",
+   "connector": "Lightning",
+   "notes": "Color: White. In the paper holder; looks unused. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7908.jpg"
+   ],
+   "category": "Headphones",
+   "length": "about 4 ft",
+   "fits": [
+    "iPhones and iPads with a Lightning port"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Packaged item, blue and black card, not identified",
+   "qty": 1,
+   "notes": "Color: Blue and black card in clear plastic. Only a corner shows at the edge of the photo. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7908.jpg"
+   ],
+   "category": "Other"
+  },
+  {
+   "box": "E9",
+   "name": "Thin clear and copper wire, bare ends",
+   "qty": 1,
+   "connector": "Bare wire",
+   "notes": "Color: Clear and copper. Likely speaker or antenna wire. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7909.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "not known, small coil",
+   "fits": [
+    "Speakers or an antenna"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "FM wire antenna, white",
+   "qty": 1,
+   "connector": "FM coax push-on plug",
+   "notes": "Color: White. In the same photo as the Sony STR-DN1030 papers, so likely from that receiver. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7954.jpg"
+   ],
+   "category": "Audio/Video",
+   "length": "about 5 ft",
+   "fits": [
+    "Sony STR-DN1030 receiver (likely)",
+    "Other receivers with an FM coax jack"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "Sony STR-DN1030 receiver menu sheet",
+   "qty": 1,
+   "brand": "Sony",
+   "model": "STR-DN1030",
+   "notes": "Color: White paper. GUI Menu List. The quick setup guide, manual and microphone for the same receiver are in box E10. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "7954.jpg"
+   ],
+   "category": "Other",
+   "fits": [
+    "Sony STR-DN1030 receiver"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "AM loop antenna, black, cleaner one",
+   "qty": 1,
+   "connector": "White 3-slot plug",
+   "notes": "Color: Black, white twist tie. A different antenna from the one in photo 7956: this one has no screw holes or scratch. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7955.jpg"
+   ],
+   "category": "Audio/Video",
+   "fits": [
+    "Home stereo receivers with an AM antenna plug of this type"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "AM loop antenna, black, dusty, two screw holes",
+   "qty": 1,
+   "connector": "White 3-slot plug",
+   "notes": "Color: Black. A different antenna from the one in photo 7955. Condition: dusty, with a scratch. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7956.jpg"
+   ],
+   "category": "Audio/Video",
+   "fits": [
+    "Home stereo receivers with an AM antenna plug of this type"
+   ]
+  },
+  {
+   "box": "E9",
+   "name": "1byone amplified indoor TV antenna",
+   "qty": 1,
+   "brand": "1byone",
+   "input": "USB power, 5V",
+   "connector": "Coax to TV; USB-A for the amplifier",
+   "notes": "Color: Black, flat. With the amplifier, a 5 ft USB power cable and the manual. The manual lists an optional 5V 200mA USB adapter, which is not in the photos. Photos 7957, 7958 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "7957.jpg",
+    "7958.jpg"
+   ],
+   "category": "Audio/Video",
+   "length": "16.5 ft coax, 5 ft USB cable",
+   "fits": [
+    "Any TV with an antenna input"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB to 30-pin Apple cable, white",
+   "qty": 1,
+   "brand": "JETech",
+   "connector": "USB-A to Apple 30-pin",
+   "notes": "Color: White. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7961.jpg",
+    "7965.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "iPhone 4s and older, iPad 1 to 3, older iPods"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Apple Watch charging cable, USB-C",
+   "qty": 1,
+   "brand": "Apple style",
+   "connector": "USB-C to magnetic round pad",
+   "notes": "Color: White. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7961.jpg",
+    "7965.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 3 ft",
+   "fits": [
+    "Apple Watch"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Earbuds, blue, wired, tangled",
+   "qty": 1,
+   "connector": "3.5 mm plug",
+   "notes": "Color: Blue. Photos 7960, 7961, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7961.jpg",
+    "7963.jpg"
+   ],
+   "category": "Headphones",
+   "length": "about 4 ft",
+   "fits": [
+    "Anything with a headphone jack"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "3-in-1 charging cable, red braided",
+   "qty": 1,
+   "connector": "USB-A to Lightning, micro-USB and USB-C",
+   "notes": "Color: Red. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7961.jpg",
+    "7965.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 4 ft",
+   "fits": [
+    "iPhones, iPads and AirPods with a Lightning port",
+    "Android phones and small USB devices"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Lightning cable, white with blue ends, thick",
+   "qty": 1,
+   "connector": "USB-A to Lightning",
+   "notes": "Color: White with blue ends. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7963.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 5 to 6 ft",
+   "fits": [
+    "iPhones, iPads and AirPods with a Lightning port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Lightning cable, silver and white braided",
+   "qty": 1,
+   "connector": "USB-A to Lightning",
+   "notes": "Color: Silver and white. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7963.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "iPhones, iPads and AirPods with a Lightning port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Lightning cable, white, short, yellowed",
+   "qty": 1,
+   "connector": "USB-A to Lightning",
+   "notes": "Color: White, yellowed. Condition: cord is yellowed. Photos 7960, 7965, 7966 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7965.jpg",
+    "7966.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1 ft",
+   "fits": [
+    "iPhones, iPads and AirPods with a Lightning port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Braided USB cable, tan and black, rose-gold ends",
+   "qty": 1,
+   "connector": "USB-A to a small plug that does not show",
+   "notes": "Color: Tan and black, rose-gold ends. The small plug points away from the camera in every photo. Photos 7960, 7964, 7965, 7966 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7964.jpg",
+    "7965.jpg",
+    "7966.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 6 to 10 ft"
+  },
+  {
+   "box": "E10",
+   "name": "Lightning cable, black braided, long",
+   "qty": 1,
+   "connector": "USB-A to Lightning",
+   "notes": "Color: Black. Photos 7960, 7964 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7964.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 10 ft",
+   "fits": [
+    "iPhones, iPads and AirPods with a Lightning port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Lightning cable, white, long, damaged",
+   "qty": 1,
+   "connector": "USB-A to Lightning",
+   "notes": "Color: White. Condition: the cord is torn at the Lightning end and wires show. Do not use it. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7960.jpg",
+    "7963.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 6 to 10 ft"
+  },
+  {
+   "box": "E10",
+   "name": "Mouse pad with Mac shortcuts",
+   "qty": 1,
+   "brand": "EXCOVIP",
+   "notes": "Color: Black. In clear plastic. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "7967.jpg"
+   ],
+   "category": "Computer",
+   "fits": [
+    "Mac computers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB cable, black, small plug, with noise filter",
+   "qty": 1,
+   "connector": "USB-A to small plug (looks like micro-USB)",
+   "notes": "Color: Black. Photos 7967, 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7967.jpg",
+    "7968.jpg",
+    "7969.jpg",
+    "7971.jpg"
+   ],
+   "category": "Camera cable",
+   "length": "about 5 to 6 ft",
+   "fits": [
+    "Cameras and devices with that small port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB 3.0 hard drive cable, white, short",
+   "qty": 1,
+   "connector": "USB-A 3.0 to micro-B 3.0",
+   "notes": "Color: White. Photos 7967, 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7967.jpg",
+    "7968.jpg",
+    "7969.jpg",
+    "7971.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1.5 to 2 ft",
+   "fits": [
+    "External hard drives with the wide micro-B port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB 3.0 A to B cable, black",
+   "qty": 1,
+   "connector": "USB-A 3.0 to USB-B 3.0",
+   "notes": "Color: Black. Photos 7967, 7968, 7970, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7967.jpg",
+    "7968.jpg",
+    "7970.jpg",
+    "7971.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "Desktop hard drives, docks and hubs with the square USB 3.0 port"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Belkin USB-C hard drive cable, white",
+   "qty": 1,
+   "brand": "Belkin",
+   "connector": "USB-C to micro-B 3.0",
+   "notes": "Color: White. Photos 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7968.jpg",
+    "7969.jpg",
+    "7971.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "External hard drives with the wide micro-B port",
+    "Computers with USB-C"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "DisplayPort cable, black",
+   "qty": 1,
+   "connector": "DisplayPort to DisplayPort",
+   "notes": "Color: Black. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7972.jpg"
+   ],
+   "category": "Video cable",
+   "length": "about 6 ft",
+   "fits": [
+    "Computers and monitors with DisplayPort"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Meter test lead, black",
+   "qty": 1,
+   "connector": "Right-angle shrouded banana plug to probe tip",
+   "notes": "Color: Black. One lead only; the red one was not seen. Photos 7973, 7974, 7975 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7973.jpg",
+    "7974.jpg",
+    "7975.jpg"
+   ],
+   "category": "Tools",
+   "length": "about 3 ft",
+   "fits": [
+    "Multimeters with 4 mm jacks"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Figure-8 power cord, short, black",
+   "qty": 1,
+   "connector": "US 2-prong to figure-8 (IEC C7)",
+   "notes": "Color: Black, gray strap. Photos 7973, 7974 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7973.jpg",
+    "7974.jpg"
+   ],
+   "category": "Power cord",
+   "length": "about 2 to 3 ft",
+   "fits": [
+    "Laptop chargers, radios and players with a figure-8 socket"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Cable with half-round black plug and 3.5 mm plug",
+   "qty": 1,
+   "connector": "3.5 mm stereo plug to half-round connector",
+   "notes": "Color: Black. The half-round end is a special connector. What it belongs to is not known. Photos 7973, 7976 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7973.jpg",
+    "7976.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 3 ft"
+  },
+  {
+   "box": "E10",
+   "name": "Apple Watch charging cable, USB-A, clear jacket",
+   "qty": 1,
+   "brand": "Apple style",
+   "connector": "USB-A to magnetic round pad",
+   "notes": "Color: White. Photos 7973, 7976 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7973.jpg",
+    "7976.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 3 ft",
+   "fits": [
+    "Apple Watch"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Turbot wireless charging stand",
+   "qty": 1,
+   "brand": "Turbot",
+   "input": "5V 1500mA",
+   "connector": "USB socket on the stand, type not shown",
+   "notes": "Color: Black. Needs its own USB cable and wall charger; neither was seen with it. No output rating is printed. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7974.jpg"
+   ],
+   "category": "Charger",
+   "fits": [
+    "Phones with Qi wireless charging"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "3-prong to 2-prong plug adapters",
+   "qty": 8,
+   "connector": "3-prong outlet to 2-prong plug",
+   "notes": "Color: White, gray, tan, orange. Five are stacked together and three are in a second stack. One in the second stack has a green ground wire. Photos 7977, 7978, 7979, 7980 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7978.jpg",
+    "7979.jpg",
+    "7980.jpg"
+   ],
+   "category": "Electrical",
+   "fits": [
+    "Old 2-slot outlets, with the ground tab screwed down"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "2-prong wall tap, ivory, yellowed",
+   "qty": 1,
+   "connector": "US 2-prong plug, several outlets",
+   "notes": "Color: Ivory, yellowed. Photos 7977, 7978 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7978.jpg"
+   ],
+   "category": "Electrical"
+  },
+  {
+   "box": "E10",
+   "name": "2-prong wall tap, white",
+   "qty": 1,
+   "connector": "US 2-prong plug, several outlets",
+   "notes": "Color: White. Photos 7977, 7978 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7978.jpg"
+   ],
+   "category": "Electrical"
+  },
+  {
+   "box": "E10",
+   "name": "3-outlet swivel wall tap, tan, 2-prong",
+   "qty": 1,
+   "connector": "Swivel US 2-prong plug, 3 outlets",
+   "notes": "Color: Tan. Photos 7977, 7979, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7979.jpg",
+    "7980.jpg"
+   ],
+   "category": "Electrical"
+  },
+  {
+   "box": "E10",
+   "name": "Wireless mouse, white, battery cover off",
+   "qty": 1,
+   "connector": "Wireless",
+   "notes": "Color: White and silver. Takes 2 batteries, and they are in it. The battery cover is missing. The USB receiver was not seen. Photos 7977, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7980.jpg"
+   ],
+   "category": "Computer"
+  },
+  {
+   "box": "E10",
+   "name": "Klipsch sound bar remote",
+   "qty": 1,
+   "brand": "Klipsch",
+   "notes": "Color: Black. Has Analog, Digital, TV, HDMI 1, 2 and 3, Sub, Dialog, Sur and Night buttons. Photos 7977, 7979, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7979.jpg",
+    "7980.jpg"
+   ],
+   "category": "Remote",
+   "fits": [
+    "Klipsch Cinema sound bars (model not confirmed)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Roku remote, blue pad",
+   "qty": 1,
+   "brand": "Roku",
+   "notes": "Color: Black, blue pad. Netflix, Hulu, Prime Video and Disney+ buttons. Photos 7977, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7977.jpg",
+    "7980.jpg"
+   ],
+   "category": "Remote",
+   "fits": [
+    "Roku TVs and players (exact model not confirmed)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Kensington LiquidFM Plus car FM transmitter",
+   "qty": 1,
+   "brand": "Kensington",
+   "model": "K33408US",
+   "connector": "Car lighter plug, 3.5 mm plug, USB-A port",
+   "notes": "Color: Black. Plays a phone or MP3 player through the car radio. Also has a USB charging port. FCC ID GV333408, date code A0735A. Photos 7981, 7982, 7983, 7984 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "7981.jpg",
+    "7982.jpg",
+    "7983.jpg",
+    "7984.jpg"
+   ],
+   "category": "Electrical",
+   "length": "about 3 to 4 ft",
+   "fits": [
+    "Cars with a 12V lighter socket; any player with a headphone jack"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Wireless FM transmitter, white",
+   "qty": 1,
+   "model": "XN-001A",
+   "connector": "3.5 mm plug",
+   "notes": "Color: White. Sends sound from a player to an FM radio. Photos 7981, 7982, 7984 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7981.jpg",
+    "7982.jpg",
+    "7984.jpg"
+   ],
+   "category": "Audio",
+   "fits": [
+    "Any player with a headphone jack"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Apple charger plug heads in a bag",
+   "qty": 3,
+   "brand": "Apple style",
+   "connector": "US 2-prong slide-on plugs",
+   "notes": "Color: White. They look like the fold-out wall plugs that slide onto Apple chargers. About 3 show through the bag. Photos 7985, 7988 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7988.jpg"
+   ],
+   "category": "Adapter",
+   "fits": [
+    "Apple MacBook and iPad power adapters"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Earbuds, black and white, wired",
+   "qty": 1,
+   "connector": "3.5 mm plug",
+   "notes": "Color: Black and white. Photos 7985, 7988, 7989 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7988.jpg",
+    "7989.jpg"
+   ],
+   "category": "Headphones",
+   "length": "about 4 ft",
+   "fits": [
+    "Anything with a headphone jack"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Samsung earbuds, white, in a bag",
+   "qty": 1,
+   "brand": "Samsung",
+   "connector": "3.5 mm plug",
+   "notes": "Color: White. Samsung is printed on the side of the earbud. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7989.jpg",
+    "7990.jpg"
+   ],
+   "category": "Headphones",
+   "length": "about 4 ft",
+   "fits": [
+    "Anything with a headphone jack"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Sound bar remote, black, BASS and Bluetooth buttons",
+   "qty": 1,
+   "notes": "Color: Black. No brand on the front. Buttons: mute, minus, plus, power, input, BASS, Bluetooth and TV. Photos 7985, 7988 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7988.jpg"
+   ],
+   "category": "Remote",
+   "fits": [
+    "A sound bar with those buttons, brand not known"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB charger cable for RC toy battery",
+   "qty": 1,
+   "connector": "USB-A to 2-pin white Tamiya-type plug",
+   "notes": "Color: Black, white plug. Volts and amps do not show in the photos. Photos 7985, 7986, 7987, 7988 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7986.jpg",
+    "7987.jpg",
+    "7988.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 1 to 2 ft",
+   "fits": [
+    "A toy car or boat battery with the same plug; check the battery volts first"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Airplane headphone adapter",
+   "qty": 1,
+   "connector": "Two airline pins to 3.5 mm jack",
+   "notes": "Color: Black. Photos 7985, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7990.jpg"
+   ],
+   "category": "Adapter",
+   "fits": [
+    "Older airplane seats with two headphone holes"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Lightning to 30-pin adapter",
+   "qty": 1,
+   "brand": "Apple style",
+   "connector": "Lightning plug to 30-pin socket",
+   "notes": "Color: White. Photos 7985, 7986, 7987 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7986.jpg",
+    "7987.jpg"
+   ],
+   "category": "Adapter",
+   "fits": [
+    "Newer iPhones and iPads on older 30-pin docks and cables"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Light socket to outlet adapter",
+   "qty": 1,
+   "connector": "Screw-in bulb base to 2-prong outlet",
+   "notes": "Color: White. Prints 660, likely 660W; the rest is not readable. Photos 7985, 7986, 7987 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7986.jpg",
+    "7987.jpg"
+   ],
+   "category": "Electrical",
+   "fits": [
+    "Standard bulb sockets"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Intermatic lamp timer",
+   "qty": 1,
+   "brand": "Intermatic",
+   "connector": "US plug with outlet on the side",
+   "notes": "Color: White. Dial timer with one red and one green pin. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7989.jpg",
+    "7990.jpg"
+   ],
+   "category": "Timer",
+   "fits": [
+    "Lamps and small appliances"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Clip charger, black, USB, for a fitness band",
+   "qty": 1,
+   "connector": "USB-A to charging clip",
+   "notes": "Color: Black. Squeeze clip that looks like a Fitbit charger; the exact band is not confirmed. Photos 7985, 7986 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7986.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 1.5 to 2 ft",
+   "fits": [
+    "A Fitbit-style fitness band (not confirmed)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Intel digital audio player",
+   "qty": 1,
+   "brand": "Intel",
+   "model": "Pocket Concert (looks like)",
+   "connector": "Headphone jack and USB",
+   "notes": "Color: Black with blue and purple dimples. Early MP3 player that looks like the Intel Pocket Concert from 2001. The 128MB model cost about $300 new. Not tested. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7985.jpg",
+    "7989.jpg",
+    "7990.jpg"
+   ],
+   "category": "Audio"
+  },
+  {
+   "box": "E10",
+   "name": "Tiny USB plug, white grip",
+   "qty": 1,
+   "connector": "USB-A",
+   "notes": "Color: White grip. Likely a wireless receiver or Bluetooth plug. The use is not known. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7991.jpg"
+   ],
+   "category": "Computer"
+  },
+  {
+   "box": "E10",
+   "name": "Apple Watch charging cable, USB-A, white",
+   "qty": 1,
+   "brand": "Apple style",
+   "connector": "USB-A to magnetic round pad",
+   "notes": "Color: White. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7995.jpg",
+    "7996.jpg"
+   ],
+   "category": "Charger",
+   "length": "about 3 ft",
+   "fits": [
+    "Apple Watch"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB cable, black, wide flat plug",
+   "qty": 1,
+   "connector": "USB-A to wide flat plug",
+   "notes": "Color: Black. The wide plug looks like the one on older Samsung Galaxy tablets; not confirmed. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7995.jpg",
+    "7996.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "Older Samsung Galaxy Tab tablets (not confirmed)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "GoPro USB-C cable, short",
+   "qty": 1,
+   "brand": "GoPro (looks like)",
+   "connector": "USB-A to USB-C",
+   "notes": "Color: Black. The logo molded in the plug looks like GoPro. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7995.jpg",
+    "7996.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1.5 ft",
+   "fits": [
+    "GoPro cameras with USB-C",
+    "Phones, tablets and devices with USB-C"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "GoPro USB-C cable, longer",
+   "qty": 1,
+   "brand": "GoPro (looks like)",
+   "connector": "USB-A to USB-C",
+   "notes": "Color: Black. A second cable with the same molded logo, separate from the short one; both show in photo 7996. Photos 7992, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7996.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 2 to 3 ft",
+   "fits": [
+    "GoPro cameras with USB-C",
+    "Phones, tablets and devices with USB-C"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB-C cable, white with orange inside the plugs",
+   "qty": 1,
+   "connector": "USB-A to USB-C",
+   "notes": "Color: White, orange inside the plugs. Orange inside the plugs often marks a fast-charge cable. Photos 7992, 7994, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7994.jpg",
+    "7995.jpg",
+    "7996.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "Phones, tablets and devices with USB-C"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB 3 to USB-C cable, black, with tag",
+   "qty": 1,
+   "model": "PN 60423048 R2",
+   "connector": "USB-A 3.0 to USB-C",
+   "notes": "Color: Black, white tag. Photos 7992, 7994 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7994.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 ft",
+   "fits": [
+    "Phones, tablets and devices with USB-C",
+    "External drives with USB-C"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Braided USB cable, black, blue and gold ends, long",
+   "qty": 1,
+   "connector": "USB-A to small gold plug (looks like USB-C)",
+   "notes": "Color: Black, blue and gold ends. With a hook-and-loop strap. Photos 7992, 7993, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7993.jpg",
+    "7996.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 10 to 15 ft",
+   "fits": [
+    "Devices with USB-C (check the plug)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB-C cable, black, thin",
+   "qty": 1,
+   "connector": "USB-A to USB-C",
+   "notes": "Color: Black. Tangled with the next cable. Photos 7992, 7993 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7993.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 to 4 ft",
+   "fits": [
+    "Phones, tablets and devices with USB-C"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "USB cable, black, blue inside the USB plug",
+   "qty": 1,
+   "connector": "USB-A 3.0 to a small plug that does not show",
+   "notes": "Color: Black. Tangled with the thin USB-C cable. The small plug is hidden. Photos 7992, 7993 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7993.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 5 to 6 ft"
+  },
+  {
+   "box": "E10",
+   "name": "Braided USB cable, black, red USB plug",
+   "qty": 1,
+   "connector": "USB-A to small plug (looks like USB-C)",
+   "notes": "Color: Black, red plug. Photos 7992, 7993, 7994 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7992.jpg",
+    "7993.jpg",
+    "7994.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 6 ft",
+   "fits": [
+    "Devices with USB-C (check the plug)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, white, short",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: White. Photos 7999, 8001, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7999.jpg",
+    "8001.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, black, long, thick",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: Black. Photos 7999, 8001, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7999.jpg",
+    "8001.jpg",
+    "8004.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 6 to 10 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, white with silver metal ends",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: White, silver ends. Photos 8002, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8002.jpg",
+    "8004.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 to 4 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, white, bundled, purple inside the USB plug",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: White. Photos 8002, 8003, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8002.jpg",
+    "8003.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 3 to 5 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, white, flat, with barcode sticker",
+   "qty": 1,
+   "model": "310-50001-02",
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: White. The sticker reads 310-50001-02. Photos 7999, 8001, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7999.jpg",
+    "8001.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1 to 2 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, black, medium, thin",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: Black. Photos 7999, 8002, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7999.jpg",
+    "8002.jpg",
+    "8004.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 4 to 6 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, black, USB logo on the plug",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: Black. Photos 8003, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8003.jpg",
+    "8004.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 4 to 6 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, orange",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: Orange. Photos 7999, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7999.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1.5 to 2 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, black, thick, wide plug",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: Black. Photos 8003, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8003.jpg",
+    "8004.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 6 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, white, flat, no sticker",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: White. Photos 7999, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7999.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1 to 1.5 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Micro-USB cable, off-white, short, dirty",
+   "qty": 1,
+   "connector": "USB-A to micro-USB",
+   "notes": "Color: Off-white. Condition: dirty marks on the cord. Photos 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8004.jpg",
+    "8005.jpg"
+   ],
+   "category": "USB cable",
+   "length": "about 1 ft",
+   "fits": [
+    "Older Android phones, speakers, battery packs and small devices with micro-USB"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "EFUN Wi-Fi smart plugs",
+   "qty": 3,
+   "brand": "EFUN",
+   "model": "SH330W",
+   "input": "110-125V 50/60Hz",
+   "output": "10A max",
+   "connector": "US 3-prong plug and outlet",
+   "notes": "Color: White. FCC ID S7JSH330. All three show in the photo. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "8006.jpg"
+   ],
+   "category": "Smart home",
+   "fits": [
+    "Lamps and small appliances up to 10A"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Wi-Fi Socket USA smart plug",
+   "qty": 1,
+   "model": "WiWo-S20-U3",
+   "input": "100-240V",
+   "output": "10A max",
+   "connector": "US 3-prong plug and outlet",
+   "notes": "Color: White. Wide oval shape. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "8006.jpg"
+   ],
+   "category": "Smart home",
+   "fits": [
+    "Lamps and small appliances up to 10A"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Amazon Smart Plug",
+   "qty": 1,
+   "brand": "Amazon",
+   "model": "HD34BX",
+   "input": "120V 60Hz",
+   "output": "15A resistive",
+   "connector": "US 3-prong plug and outlet",
+   "notes": "Color: White. Works with Alexa. Indoor use only. FCC ID 2ALBG-2017. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "8006.jpg"
+   ],
+   "category": "Smart home",
+   "fits": [
+    "Lamps and small appliances up to 15A; needs the Alexa app"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Sony STR-DN1030 receiver guides",
+   "qty": 2,
+   "brand": "Sony",
+   "model": "STR-DN1030",
+   "notes": "Color: White paper. Quick Setup Guide and Operating Instructions. The menu sheet for the same receiver is in box E9. Quality is judged from the photo: normal build.",
+   "fitsBasis": "printed",
+   "photos": [
+    "8007.jpg"
+   ],
+   "category": "Other",
+   "fits": [
+    "Sony STR-DN1030 receiver"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Sony speaker calibration microphone",
+   "qty": 1,
+   "brand": "Sony (likely)",
+   "connector": "3.5 mm plug",
+   "notes": "Color: Black. In the photo with the STR-DN1030 guides, so likely from that receiver. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8007.jpg"
+   ],
+   "category": "Audio",
+   "length": "about 10 ft",
+   "fits": [
+    "Sony STR-DN1030 receiver (likely)"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Speaker wire, clear copper, red and black pin plugs",
+   "qty": 1,
+   "connector": "Pin plugs, red and black",
+   "notes": "Color: Clear and copper. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8008.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 10 to 15 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Speaker wire, cream, red tie",
+   "qty": 1,
+   "brand": "Monster Cable (likely)",
+   "connector": "Bare wire",
+   "notes": "Color: Cream. The print mentions Magnetic Flux Tube, which is Monster Cable wording. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8008.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 10 to 20 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Cable, gray, bundled with red tie",
+   "qty": 1,
+   "connector": "Cut ends",
+   "notes": "Color: Gray. Looks like speaker or phone wire. The ends are cut. Quality is judged from the photo: generic, no brand seen.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8008.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 25 to 50 ft"
+  },
+  {
+   "box": "E10",
+   "name": "Speaker wire, cream, small bundle, red tie",
+   "qty": 1,
+   "connector": "Bare wire",
+   "notes": "Color: Cream. A separate piece from the larger cream bundle in the same photo. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8008.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 5 to 8 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "RCA stereo cable, black, thick, gold plugs, long",
+   "qty": 1,
+   "connector": "2 RCA to 2 RCA",
+   "notes": "Color: Black, gold plugs. Two RCA plugs on each end. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8009.jpg",
+    "8010.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 15 to 25 ft",
+   "fits": [
+    "Stereo receivers, TVs, players and subwoofers with RCA jacks"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Speaker wire, cream, small coil",
+   "qty": 1,
+   "connector": "Bare wire",
+   "notes": "Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8009.jpg",
+    "8010.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 3 to 5 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Speaker wire, cream, yellow tie",
+   "qty": 1,
+   "connector": "Bare wire",
+   "notes": "Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8009.jpg",
+    "8010.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 5 to 10 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Monster XP speaker wire, cream, large",
+   "qty": 1,
+   "brand": "Monster Cable",
+   "model": "XP NW",
+   "connector": "Bare wire",
+   "notes": "Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8009.jpg",
+    "8010.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 15 to 25 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Speaker wire, tan, clear tie",
+   "qty": 1,
+   "brand": "Monster Cable (likely)",
+   "connector": "Bare wire",
+   "notes": "Color: Tan. The print reads High Resolution Speaker Cable with Magnetic Flux Tube, like the Monster XP wire in this box, but it is a separate piece. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8009.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 15 to 25 ft",
+   "fits": [
+    "Speakers and stereo receivers"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "RCA stereo cable, gray, red and white plugs",
+   "qty": 1,
+   "connector": "2 RCA to 2 RCA",
+   "notes": "Color: Gray. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8012.jpg"
+   ],
+   "category": "Audio cable",
+   "length": "about 10 to 15 ft",
+   "fits": [
+    "Stereo receivers, TVs and players with RCA jacks"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Samsung TV AV adapter",
+   "qty": 1,
+   "brand": "Samsung",
+   "model": "BN39-02189A",
+   "connector": "3.5 mm 4-part plug to 3 RCA sockets",
+   "notes": "Color: Black with red, white and yellow ends. Lets older players with red, white and yellow plugs connect to a Samsung TV that has the small AV jack. Photos 8012, 8013 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8012.jpg",
+    "8013.jpg"
+   ],
+   "category": "AV cable",
+   "length": "a few inches",
+   "fits": [
+    "Samsung TVs with a 3.5 mm AV input"
+   ]
+  },
+  {
+   "box": "E10",
+   "name": "Laptop screen cable",
+   "qty": 1,
+   "connector": "Laptop screen connectors (LVDS type)",
+   "notes": "Color: Tan cloth and black. Flat display cable from a laptop lid. It may go with one of the two laptop webcams in this box; which laptop is not confirmed. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "8015.jpg"
+   ],
+   "category": "Computer cable",
+   "length": "about 1 ft",
+   "fits": [
+    "One laptop model only, not confirmed"
+   ]
+  },
+  {
+   "box": "E4",
+   "name": "Nokia phone, yellow",
+   "qty": 1,
+   "brand": "Nokia",
+   "model": "8210 or 8290 (looks like)",
+   "notes": "Color: Yellow, black and silver face. Looks like an 8210 or its US version, the 8290. The label is under the battery and does not show. Not tested. Quality is judged from the photo: normal build.",
+   "fitsBasis": "inferred",
+   "photos": [
+    "7959.jpg"
+   ],
+   "category": "Phone"
+  },
+  {
+   "box": "E10",
+   "name": "Webcam from Dell Studio 1735 laptop",
+   "qty": 1,
+   "brand": "Dell",
+   "notes": "Pulled from the laptop lid 12/30/2026 for the screen project. Long strip board with a blue tab and a long red and black ribbon cable. The wires were pulled loose at the laptop end, so it needs a plug added. Photos 8014 and 8015 show this same webcam again for detail, so it is counted once.",
+   "photos": [
+    "8014.jpg",
+    "8015.jpg"
+   ],
+   "category": "Camera"
+  },
+  {
+   "box": "E10",
+   "name": "Webcam from HP Pavilion dv7 laptop",
+   "qty": 1,
+   "brand": "HP",
+   "model": "PK400002Y00",
+   "notes": "Pulled from the laptop lid 12/30/2026 for the screen project. Black strip board with a white plug at one end. Its cable is separate. Photos 8014 and 8015 show this same webcam again for detail, so it is counted once.",
+   "photos": [
+    "8014.jpg",
+    "8015.jpg"
+   ],
+   "category": "Camera"
   }
  ]
 }
