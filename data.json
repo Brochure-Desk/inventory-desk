@@ -5947,7 +5947,7 @@
    "name": "Extension cord, white, heavy, 3-prong",
    "qty": 1,
    "connector": "US 3-prong plug to 3-prong outlet end",
-   "notes": "Color: White. Quality is judged from the photo: heavy or thick build.",
+   "notes": "Grounded household extension cord with one three-hole outlet on the end. The jacket print reads SJTW 3 x 1.31 mm2 (16 AWG), so it is a medium-duty cord, thinner than it looks. SJTW means a 300-volt cord with a jacket rated for outdoor use. Cords of this gauge are commonly rated for up to 13 amps at 25 ft, which suits lamps, fans, TVs, chargers and small tools. Do not use it for space heaters, air conditioners or large power tools. Color: White. Quality is judged from the photo: heavy or thick build.",
    "fitsBasis": "inferred",
    "photos": [
     "7878.jpg"
@@ -5957,13 +5957,13 @@
   },
   {
    "box": "E9",
-   "name": "100W USB-C laptop charger",
+   "name": "j5create 100W USB-C laptop charger",
    "qty": 1,
    "model": "JUP2290",
    "input": "100-240V 50/60Hz 1.2A",
    "output": "USB-C up to 20V 5A (100W); USB-A 5V 2.4A",
    "connector": "USB-C and USB-A outputs; figure-8 wall cord socket",
-   "notes": "Color: Black. USB-C also gives 5V, 9V, 12V and 15V at 3A. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "j5create 100W USB-C Super Charger, a laptop-size power brick with a built-in USB-C cord plus one USB-A port. It uses USB-C Power Delivery, so it picks the right voltage for whatever is plugged in, up to 20V 5A for large laptops. j5create says the USB-C side drops to 87W when the USB-A port is also in use. It works for USB-C MacBooks, Chromebooks, Windows laptops, tablets and phones. It needs a figure-8 wall cord, and the black figure-8 cord in this box fits it. New ones sold for about $40 to $50. Color: Black. USB-C also gives 5V, 9V, 12V and 15V at 3A. Quality is judged from the photo: rating label present, known maker.",
    "fitsBasis": "inferred",
    "photos": [
     "7878.jpg"
@@ -5972,7 +5972,8 @@
    "length": "about 5 to 6 ft",
    "fits": [
     "Laptops, tablets and phones that charge by USB-C"
-   ]
+   ],
+   "brand": "j5create"
   },
   {
    "box": "E9",
@@ -5983,7 +5984,7 @@
    "input": "100-240V 50/60Hz 1.5A max",
    "output": "19V 3.42A",
    "connector": "Large barrel plug, center positive; figure-8 wall cord socket",
-   "notes": "Color: Black. Power: 65W (calculated from volts and amps). The wall cord was not in the photo. Has a ferrite. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Power brick made by Shenzhen Honor (HOIOTO brand) for Jackery portable power stations; the label names Jackery Japan. It gives 19V DC at up to 3.42A, 65W, through a large round plug with the positive side in the center. Jackery sells its chargers matched to each Explorer model, so check the volts and the plug against the power station before using it. Many laptops also use 19V 3.42A, but their plugs are usually smaller. It needs a figure-8 wall cord, and the black one in this box fits. Color: Black. Power: 65W (calculated from volts and amps). The wall cord was not in the photo. Has a ferrite. Plug size not measured. Quality is judged from the photo: known maker, normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7878.jpg"
@@ -6002,7 +6003,7 @@
    "input": "100-240V",
    "output": "5V, amps hidden",
    "connector": "USB-A socket (charging cable not included)",
-   "notes": "Color: White. The prongs hide part of the label. Condition: some brown spots. Quality is judged from the photo: rating label present, brand not well known.",
+   "notes": "Small cube wall charger with fold-out style US prongs and one USB-A socket. The label reads Power Adapter, input 100V and up, output 5V DC. The prongs cover the amps, so treat it as a slow, basic charger for earbuds, remotes and other small devices until the label is read. It has no safety-lab mark that shows in the photo, only FCC and indoor-use marks. Color: White. The prongs hide part of the label. Condition: some brown spots. Quality is judged from the photo: rating label present, brand not well known.",
    "fitsBasis": "inferred",
    "photos": [
     "7878.jpg"
@@ -6018,7 +6019,7 @@
    "qty": 1,
    "brand": "Fox (promotional)",
    "connector": "USB-A to micro-USB, Lightning and USB-C",
-   "notes": "Color: Red and white. Quality is judged from the photo: known maker, normal build.",
+   "notes": "Giveaway charging cable with a Fox logo on a round reel. The cord pulls out and winds back into the case. One end is USB-A and the other end has three plugs in one head: micro-USB, Lightning and USB-C, so it charges almost any phone made since about 2010. Cables like this are meant for charging one device at a time at normal speed, not for fast charging. Color: Red and white. Quality is judged from the photo: known maker, normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7878.jpg"
@@ -6034,7 +6035,7 @@
    "name": "Braided cable, green and black",
    "qty": 1,
    "connector": "Only part of the cable is in the photo",
-   "notes": "Color: Green and black braid. Quality is judged from the photo: gold, shielded or braided build.",
+   "notes": "Cord with a green and black zigzag cloth braid, which resists tangling and wear. In the enhanced photo the end that shows looks like a slim round audio plug, like a headphone or aux plug. If so, it is an aux cord for connecting a phone or player to a car or speaker. The other end is outside the photo. Color: Green and black braid. Quality is judged from the photo: gold, shielded or braided build.",
    "fitsBasis": "inferred",
    "photos": [
     "7878.jpg"
@@ -6051,7 +6052,7 @@
    "input": "120VAC 60Hz 22W",
    "output": "15VAC 1100mA",
    "connector": "Barrel plug",
-   "notes": "Color: Ivory, yellowed. Part HK-01T. Blue-green caution tag on the cord. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
+   "notes": "Original Harman Kardon power adapter for computer speakers. It is a plain transformer made for Harman Kardon multimedia computer speakers of the HK195 type, which were also sold with Dell computers. It puts out 15 volts AC, not DC. Almost all other adapters put out DC, so never swap this for a 15V DC adapter or use it on anything that asks for DC. Replacement sellers list the HK195, HK-01T and A481511OT together. Color: Ivory, yellowed. Part HK-01T. Blue-green caution tag on the cord. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
    "fitsBasis": "inferred",
    "photos": [
     "7879.jpg"
@@ -6071,7 +6072,7 @@
    "input": "120VAC 60Hz 22W",
    "output": "15VAC 1100mA",
    "connector": "Barrel plug",
-   "notes": "Color: One ivory, one gray. Part HK195-01T. Both are in the same photo. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
+   "notes": "Two original Harman Kardon power adapters for computer speakers, one for each speaker set. It is a plain transformer made for Harman Kardon multimedia computer speakers of the HK195 type, which were also sold with Dell computers. It puts out 15 volts AC, not DC. Almost all other adapters put out DC, so never swap this for a 15V DC adapter or use it on anything that asks for DC. Replacement sellers list the HK195, HK-01T and A481511OT together. Color: One ivory, one gray. Part HK195-01T. Both are in the same photo. Output is AC, not DC. Plug size not measured. Quality is judged from the photo: made by Harman Kardon.",
    "fitsBasis": "inferred",
    "photos": [
     "7880.jpg"
@@ -6091,7 +6092,7 @@
    "input": "AC 120V 60Hz 5W",
    "output": "3V 800mA",
    "connector": "Right-angle small barrel plug, center positive",
-   "notes": "Color: Black. Power: 2.4W (calculated from volts and amps). Label says for use with CD player only. The amps look like 800mA. Plug size not measured. Quality is judged from the photo: made by Panasonic. Volts match the Panasonic SL-NP1 CD player in box E7: this label reads DC 3V 800mA, center positive, and the player reads external power DC 3V. The player prints no amps or polarity.",
+   "notes": "Original Panasonic wall adapter for a portable CD player. It gives 3V DC, regulated for a CD player, through a small right-angle plug with the positive side in the center. Sears lists a part from the same RFEA301 family for the Panasonic SL-NP500 CD player. No source was found that names the SL-NP1, so the match to that player rests on the volts. The low 3V output is unusual and will not run 5V or 9V devices. Color: Black. Power: 2.4W (calculated from volts and amps). Label says for use with CD player only. The amps look like 800mA. Plug size not measured. Quality is judged from the photo: made by Panasonic. Volts match the Panasonic SL-NP1 CD player in box E7: this label reads DC 3V 800mA, center positive, and the player reads external power DC 3V. The player prints no amps or polarity.",
    "fitsBasis": "inferred",
    "photos": [
     "7879.jpg"
@@ -6107,7 +6108,7 @@
    "name": "Parallel cable, beige, 25-pin",
    "qty": 1,
    "connector": "25-pin to 25-pin (DB25)",
-   "notes": "Color: Beige. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Old-style computer cable with a wide 25-pin plug on each end. Cables like this linked computers to parallel printers, scanners, Zip drives and switch boxes from the 1980s to the early 2000s. Some 25-pin cables are serial instead of parallel, and the plugs look alike, so check the wiring before using it with old equipment. No modern computer has this port. Color: Beige. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7880.jpg"
@@ -6123,7 +6124,7 @@
    "name": "Phone cord, brown, long",
    "qty": 1,
    "connector": "Phone plug to phone plug",
-   "notes": "Color: Brown. White ties. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Long brown telephone line cord with the small clear phone plugs (RJ11 type). It connects a landline phone, fax machine, answering machine or dial-up or DSL modem to a wall jack. It does not fit network ports, which are wider. The length makes it useful for reaching a jack across a room. Color: Brown. White ties. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7880.jpg"
@@ -6139,7 +6140,7 @@
    "name": "Computer power cord, gray-beige, 3-prong",
    "qty": 1,
    "connector": "US 3-prong to IEC C13 (3-slot)",
-   "notes": "Color: Gray-beige. Photos 7895, 7896, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Standard grounded computer power cord. One end is a US three-prong plug and the other is the common three-slot plug called C13. It fits desktop computers, monitors, laser printers, many TVs, amplifiers and game consoles with that inlet. These cords are interchangeable between brands. Beige ones usually came with computers from the 1990s and early 2000s. Color: Gray-beige. Photos 7895, 7896, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg",
@@ -6157,7 +6158,7 @@
    "name": "Phone cord, white, red tie",
    "qty": 1,
    "connector": "Phone plug to phone plug",
-   "notes": "Color: White. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "White telephone line cord with the small clear phone plugs (RJ11 type). It connects a landline phone, fax machine, answering machine or dial-up or DSL modem to a wall jack. It does not fit network ports, which are wider. Color: White. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg",
@@ -6174,7 +6175,7 @@
    "name": "Ethernet cable, blue",
    "qty": 1,
    "connector": "RJ45",
-   "notes": "Color: Blue. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Blue Ethernet network cable with molded strain reliefs and a standard clear RJ45 plug on each end. It connects a computer, TV, game console or printer to a router, modem or switch. The category printed on the jacket could not be read, so its top speed is not known. Color: Blue. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg",
@@ -6191,7 +6192,7 @@
    "name": "6-outlet wall tap, 3-prong",
    "qty": 1,
    "connector": "US 3-prong plug, 6 outlets",
-   "notes": "Color: White. Condition: chipped and stained. Check it before using it. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Plug-in block that turns a wall outlet into six grounded outlets. The case is chipped and has brown stains that could be dirt, glue or heat marks. No rating or surge protection shows. Look at the back and the prongs for melting before using it, and throw it out if there is any. Color: White. Condition: chipped and stained. Check it before using it. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg"
@@ -6203,13 +6204,13 @@
   },
   {
    "box": "E9",
-   "name": "Fast wireless charging stand",
+   "name": "Choetech fast wireless charging stand",
    "qty": 1,
    "model": "T524-S",
    "input": "5V 2A or 9V 1.8A",
    "output": "10W max, wireless",
    "connector": "USB socket on the stand, type not shown",
-   "notes": "Color: Black. Needs its own USB cable and wall charger; neither was seen with it. Photos 7895, 7896 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Choetech T524-S upright wireless charging stand. It charges phones with Qi charging through the back of the phone, standing up or lying sideways, and Choetech says it works through cases up to about 5 mm thick. It gives up to 10W, with a 7.5W mode for iPhones. To reach full speed it needs a quick-charge wall plug that can give 9V; a plain 5V 2A plug also works, more slowly. Color: Black. Needs its own USB cable and wall charger; neither was seen with it. Photos 7895, 7896 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg",
@@ -6218,14 +6219,15 @@
    "category": "Charger",
    "fits": [
     "Phones with Qi wireless charging"
-   ]
+   ],
+   "brand": "Choetech"
   },
   {
    "box": "E9",
    "name": "Figure-8 power cord, black, 2-prong",
    "qty": 1,
    "connector": "US 2-prong to figure-8 (IEC C7)",
-   "notes": "Color: Black. Condition: dusty. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Two-prong power cord with the small figure-8 plug, also called C7. It runs small electronics such as radios, DVD players, printers, game consoles and laptop bricks. These cords are interchangeable between brands. This one fits both bricks in this box that have no cord. Wipe off the dust before use. Color: Black. Condition: dusty. Photos 7895, 7897 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg",
@@ -6243,7 +6245,7 @@
    "name": "Small audio cable, two right-angle gold plugs",
    "qty": 1,
    "connector": "Small stereo plug to small stereo plug, right-angle, 2.5 or 3.5 mm",
-   "notes": "Color: Black. The plugs look like the 2.5 mm size, but they were not measured. Quality is judged from the photo: normal build.",
+   "notes": "Short, thin cord with a slim gold plug set at a right angle on both ends. The enhanced photo shows dark rings on each plug, so it carries more than one signal, such as stereo sound or sound plus a microphone or control line. The plugs look smaller than a normal headphone plug, close to the 2.5 mm size used on old cell phone headsets and camera remotes. Try it in the jack gently, or measure it, before relying on it. Color: Black. The plugs look like the 2.5 mm size, but they were not measured. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg"
@@ -6259,7 +6261,7 @@
    "name": "Phone cord, beige, short",
    "qty": 1,
    "connector": "Phone plug to phone plug",
-   "notes": "Color: Beige. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Short flat beige telephone line cord with the small clear phone plugs (RJ11 type). It connects a landline phone, fax machine, answering machine or dial-up or DSL modem to a wall jack. It does not fit network ports, which are wider. Color: Beige. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg"
@@ -6272,10 +6274,10 @@
   },
   {
    "box": "E9",
-   "name": "Mono audio cable, black, straight plug",
+   "name": "Mono audio cable, black, straight plugs",
    "qty": 1,
    "connector": "Small mono plug (3.5 mm type)",
-   "notes": "Color: Black, white twist tie. Only one plug shows clearly. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Thin black cord with a small round plug on each end. The enhanced photo now shows both plugs, and each has a single dark ring, so it carries one signal (mono). Cords like this link an infrared control, a trigger, a cassette recorder remote or a mono speaker. It would pass only one channel of stereo music. Color: Black, white twist tie. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg"
@@ -6288,7 +6290,7 @@
    "name": "Roku remote with purple pad, A and B game buttons",
    "qty": 1,
    "brand": "Roku",
-   "notes": "Color: Black, purple pad. Has a headphone jack on the side. Quality is judged from the photo: normal build.",
+   "notes": "Roku game remote with a purple arrow pad and green A and blue B buttons. Roku's guide for the Roku 3 shows this kind of remote, with a headphone jack for private listening and motion control for games. Sellers list the headphone-jack version as model RC03. It pairs wirelessly with its player, so it does not need to be pointed. One owner online reports that the headphone jack does not work with the 3500 streaming stick. Color: Black, purple pad. Has a headphone jack on the side. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg"
@@ -6303,7 +6305,7 @@
    "name": "Flat Ethernet cable, gray, orange plugs",
    "qty": 1,
    "connector": "RJ45",
-   "notes": "Color: Gray, orange plugs. A tag says to install the software first and connect the cable only when told to, so it came with a router or similar device. Quality is judged from the photo: normal build.",
+   "notes": "Flat gray Ethernet network cable with orange ends and a standard RJ45 plug on each side. The flat shape runs neatly under rugs and along walls. The STOP tag says to install the software first and connect the cable only when told to, which was usual with home routers in the 2000s. The cable itself works on any network port. Color: Gray, orange plugs. A tag says to install the software first and connect the cable only when told to, so it came with a router or similar device. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7895.jpg"
@@ -6323,7 +6325,7 @@
    "input": "100-240V 50-60Hz 0.8A",
    "output": "12V 3A",
    "connector": "Barrel plug, center positive; 2-prong wall cord included",
-   "notes": "Color: Black. Power: 36W (calculated from volts and amps). Efficiency level V. A tag suggests using a surge protector. Seller listings give a 5.5 x 2.1 mm plug and AT&T and Verizon gateways, but that is not confirmed by Pace. Plug size not measured. Quality is judged from the photo: normal build.",
+   "notes": "Genuine Pace power brick, 12V DC at up to 3A, 36W. Sellers list it for AT&T and Verizon internet gateways made by Pace. 12V 3A is a common rating, so it can also run other 12V center-positive equipment that needs 3A or less, such as routers, small monitors and LED strips, if the plug fits. The amps on the device label must not be higher than 3A. Color: Black. Power: 36W (calculated from volts and amps). Efficiency level V. A tag suggests using a surge protector. Seller listings give a 5.5 x 2.1 mm plug and AT&T and Verizon gateways, but that is not confirmed by Pace. Plug size not measured. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7898.jpg"
@@ -6340,7 +6342,7 @@
    "qty": 1,
    "brand": "Apple style",
    "connector": "Thunderbolt 2 (Mini DisplayPort shape) both ends",
-   "notes": "Color: White. The lightning mark on the plug means Thunderbolt 1 or 2, not USB-C. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Thunderbolt cable for older Macs and drives. The plug is the same shape as Mini DisplayPort, but the lightning mark shows it is a Thunderbolt cable. It links 2011 to 2015 Macs to Thunderbolt drives, docks and displays, or two Macs to each other. It does not fit the USB-C style Thunderbolt 3 and 4 ports without an adapter. Apple has discontinued its 2 meter version. Color: White. The lightning mark on the plug means Thunderbolt 1 or 2, not USB-C. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7899.jpg"
@@ -6356,7 +6358,7 @@
    "name": "USB camera cable, black, with noise filter",
    "qty": 1,
    "connector": "USB-A to small camera plug (looks like Mini-USB)",
-   "notes": "Color: Black. Quality is judged from the photo: normal build.",
+   "notes": "USB cable with the round noise filter often supplied with digital cameras. It connects a camera, card reader or small drive to a computer to copy files, and on some devices it also charges. The small end looks like Mini-USB, which is thicker and more square than micro-USB and was common from about 2003 to 2010. Color: Black. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7900.jpg"
@@ -6376,7 +6378,7 @@
    "input": "100-240V 50-60Hz 2.0A",
    "output": "19V 4.74A",
    "connector": "Changeable laptop tips; wall cord included",
-   "notes": "Color: Black. Power: 90W (calculated from volts and amps). Uses changeable tips; the tips are listed next to this entry. The adapter came with 7 tips, and which of the ones here belong to it is not confirmed. Photos 7901, 7902, 7903, 7904, 7905 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Antec slim universal laptop charger, 90W. It gives a steady 19V DC, and a changeable tip on the end fits it to different laptops. Antec gave the working range as 18.4V to 20V. It weighs about 0.4 lb and is about half an inch thick. Use it only with laptops that ask for about 19V to 20V and no more than 4.74A, and check that the tip fits snugly. The model has been discontinued. Color: Black. Power: 90W (calculated from volts and amps). Uses changeable tips; the tips are listed next to this entry. The adapter came with 7 tips, and which of the ones here belong to it is not confirmed. Photos 7901, 7902, 7903, 7904, 7905 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7901.jpg",
@@ -6396,7 +6398,7 @@
    "name": "Laptop charger tips on two holder strips",
    "qty": 11,
    "connector": "2-pin back to round laptop tips, several sizes",
-   "notes": "Color: Black with colored tips. One strip holds 5 tips and the other holds 6. Photos 7901, 7902, 7904 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
+   "notes": "Set of snap-on ends for a universal laptop charger, held on two plastic strips. Each one has the same two-pin back and a different size of round plug on the front. The colored ends mark different sizes. Before using one, check the volts on the laptop label against the charger, because the tip only changes the plug and not the voltage on this type of charger. Color: Black with colored tips. One strip holds 5 tips and the other holds 6. Photos 7901, 7902, 7904 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7901.jpg",
@@ -6414,7 +6416,7 @@
    "qty": 13,
    "brand": "iGo and others",
    "connector": "iGo and 2-pin backs to round and square laptop plugs",
-   "notes": "Color: Black. Several are iGo tips. One reads Dell 702 REV.A. One has the yellow square plug that Lenovo laptops use. One has a purple end and one has a white end with 2 pins. Photos 7901, 7902, 7903, 7904, 7905 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
+   "notes": "Mixed loose ends for universal laptop chargers. The iGo ones have a keyed iGo socket on the back and fit only iGo chargers. Others have two pins and fit two-pin chargers like the Antec. On iGo chargers the tip also sets the voltage, so an iGo tip must match the laptop exactly. The enhanced photos show one long round tip with a purple end and one straight tip with a white end and two bare pins. Color: Black. Several are iGo tips. One reads Dell 702 REV.A. One has the yellow square plug that Lenovo laptops use. One has a purple end and one has a white end with 2 pins. Photos 7901, 7902, 7903, 7904, 7905 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7901.jpg",
@@ -6434,7 +6436,7 @@
    "name": "iGo zip pouch",
    "qty": 1,
    "brand": "iGo",
-   "notes": "Color: Black. Soft case for a charger and tips. Photos 7901, 7905 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Soft black zippered travel case with the iGo name, made to hold a universal charger with its cords and tips. It is a handy place to keep the loose tips in this box together. Color: Black. Soft case for a charger and tips. Photos 7901, 7905 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7901.jpg",
@@ -6451,7 +6453,7 @@
    "input": "100-240V 50/60Hz 0.7A max",
    "output": "19V 1.3A",
    "connector": "Right-angle barrel plug, center positive; 3-prong wall cord included",
-   "notes": "Color: Black. Power: 25W (calculated from volts and amps). Efficiency level VI. The label names Acer. Plug size not measured. Quality is judged from the photo: normal build.",
+   "notes": "Power brick for a small Acer monitor. It gives 19V DC at up to 1.3A, 25W, through a right-angle round plug with the positive side in the center. Acer part listings match this adapter (19025E) to Acer monitors such as the G206HQL, G206HQLC and G196HQ. It is too weak for a laptop, even though the volts look the same as many laptop chargers. Color: Black. Power: 25W (calculated from volts and amps). Efficiency level VI. The label names Acer. Plug size not measured. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7906.jpg"
@@ -6469,7 +6471,7 @@
    "brand": "RadioShack",
    "model": "15-1843",
    "connector": "Bare wire ends",
-   "notes": "Color: Black. Condition: dusty. Ends in bare wires. Quality is judged from the photo: normal build.",
+   "notes": "RadioShack indoor FM antenna, catalog number 15-1843, for a home stereo receiver. The two bare wires fasten under the FM antenna screws or clips on the back of the receiver. Spreading the antenna out and moving it around the wall improves the station. No product page for this exact number was found, so other details are not confirmed. Color: Black. Condition: dusty. Ends in bare wires. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "7907.jpg"
@@ -6484,7 +6486,7 @@
    "name": "Earbuds, white, wired",
    "qty": 1,
    "connector": "3.5 mm plug",
-   "notes": "Color: White. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Simple wired earbuds with a round 3.5 mm headphone plug. They work with computers, older phones, tablets, players and airplane seats. Newer iPhones and many Android phones need an adapter. No maker's name shows. Color: White. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7908.jpg"
@@ -6500,7 +6502,7 @@
    "name": "Phone or data cord, black, one green plug and one clear plug",
    "qty": 1,
    "connector": "Modular plugs, one green and one clear",
-   "notes": "Color: Black. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Black line cord with a small clear plug on each end, one tinted green and one plain. Phone companies often colored one end of the DSL cord green so it matched the green DSL port on the modem. It carries a phone line or DSL signal, not normal computer network traffic, unless the plugs turn out to be the wider network size. Color: Black. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7908.jpg"
@@ -6517,7 +6519,7 @@
    "qty": 1,
    "brand": "Apple",
    "connector": "Lightning",
-   "notes": "Color: White. In the paper holder; looks unused. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Apple EarPods with the Lightning plug, still in the paper holder. This is the type Apple packed with iPhone 7 through iPhone 11. They have a remote with volume and answer buttons and a microphone. They work only with devices that have a Lightning port, not with iPhone 15 or later, and not with a headphone jack. Color: White. In the paper holder; looks unused. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7908.jpg"
@@ -6532,7 +6534,7 @@
    "box": "E9",
    "name": "Packaged item, blue and black card, not identified",
    "qty": 1,
-   "notes": "Color: Blue and black card in clear plastic. Only a corner shows at the edge of the photo. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Something in retail packaging with a blue and black card. Only a corner of it is in the photo, so it cannot be identified yet. A photo of the front of the package would settle it. Color: Blue and black card in clear plastic. Only a corner shows at the edge of the photo. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7908.jpg"
@@ -6544,7 +6546,7 @@
    "name": "Thin clear and copper wire, bare ends",
    "qty": 1,
    "connector": "Bare wire",
-   "notes": "Color: Clear and copper. Likely speaker or antenna wire. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Small coil of clear two-wire cable with copper conductors and bare ends. Wire like this is used for small speakers, or as a simple FM antenna. It is thin, so keep it to short runs and low power. It must never be used for wall power. Color: Clear and copper. Likely speaker or antenna wire. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7909.jpg"
@@ -6560,7 +6562,7 @@
    "name": "FM wire antenna, white",
    "qty": 1,
    "connector": "FM coax push-on plug",
-   "notes": "Color: White. In the same photo as the Sony STR-DN1030 papers, so likely from that receiver. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "White wire FM antenna with a push-on plug. It slips over the FM antenna post on the back of a home receiver, and the wire is then stretched out and pinned up for the best sound. Sony included AM and FM antennas with the STR-DN1030, and this one was photographed with that receiver's papers. It also works on other receivers with the same round FM post. Color: White. In the same photo as the Sony STR-DN1030 papers, so likely from that receiver. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7954.jpg"
@@ -6578,7 +6580,7 @@
    "qty": 1,
    "brand": "Sony",
    "model": "STR-DN1030",
-   "notes": "Color: White paper. GUI Menu List. The quick setup guide, manual and microphone for the same receiver are in box E10. Quality is judged from the photo: normal build.",
+   "notes": "Printed map of the on-screen menus for the Sony STR-DN1030 receiver. It shows where each setting is found. The STR-DN1030 is a 7.2-channel home theater receiver from 2012 with five HDMI inputs, one HDMI output, built-in Wi-Fi, Bluetooth, AirPlay, Ethernet and a USB port. Keep it with the guides in box E10 if the receiver is ever sold or set up again. Color: White paper. GUI Menu List. The quick setup guide, manual and microphone for the same receiver are in box E10. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "7954.jpg"
@@ -6593,7 +6595,7 @@
    "name": "AM loop antenna, black, cleaner one",
    "qty": 1,
    "connector": "White 3-slot plug",
-   "notes": "Color: Black, white twist tie. A different antenna from the one in photo 7956: this one has no screw holes or scratch. Quality is judged from the photo: normal build.",
+   "notes": "Plastic loop antenna for AM radio, wound with fine wire. It plugs into the AM antenna socket on a home stereo receiver, stands on or behind it and is turned until the station is clearest. The white plug is a push-in type used by several receiver brands, so check that the socket matches. This is the cleaner of the two in this box. Color: Black, white twist tie. A different antenna from the one in photo 7956: this one has no screw holes or scratch. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7955.jpg"
@@ -6608,7 +6610,7 @@
    "name": "AM loop antenna, black, dusty, two screw holes",
    "qty": 1,
    "connector": "White 3-slot plug",
-   "notes": "Color: Black. A different antenna from the one in photo 7955. Condition: dusty, with a scratch. Quality is judged from the photo: normal build.",
+   "notes": "Plastic loop antenna for AM radio, wound with fine wire. It plugs into the AM antenna socket on a home stereo receiver, stands on or behind it and is turned until the station is clearest. The white plug is a push-in type used by several receiver brands, so check that the socket matches. This is the dusty one of the two. The screw holes let it be mounted on a wall. Color: Black. A different antenna from the one in photo 7955. Condition: dusty, with a scratch. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7956.jpg"
@@ -6625,7 +6627,7 @@
    "brand": "1byone",
    "input": "USB power, 5V",
    "connector": "Coax to TV; USB-A for the amplifier",
-   "notes": "Color: Black, flat. With the amplifier, a 5 ft USB power cable and the manual. The manual lists an optional 5V 200mA USB adapter, which is not in the photos. Photos 7957, 7958 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Flat indoor TV antenna from 1byone for free over-the-air channels. The thin panel sticks to a wall or window, and a small amplifier in the cable boosts weak signals. The amplifier gets its power by USB, from the TV or from a 5V wall plug. The parts match 1byone's 202NA-0008 manual, which lists the same 5V 200mA option, but the model is not confirmed. Run a channel scan on the TV after connecting it, and try it without the amplifier if you are close to the towers. Color: Black, flat. With the amplifier, a 5 ft USB power cable and the manual. The manual lists an optional 5V 200mA USB adapter, which is not in the photos. Photos 7957, 7958 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "7957.jpg",
@@ -6643,7 +6645,7 @@
    "qty": 1,
    "brand": "JETech",
    "connector": "USB-A to Apple 30-pin",
-   "notes": "Color: White. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "JETech charging and sync cable with Apple's old wide 30-pin plug. That plug was used from 2003 until Lightning replaced it in 2012. It fits the iPhone 3G, 3GS, 4 and 4s, iPad 1 through 3 and most iPod classic, nano and touch models of that time. Useful for getting music or photos off an old Apple device. Color: White. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6662,7 +6664,7 @@
    "qty": 1,
    "brand": "Apple style",
    "connector": "USB-C to magnetic round pad",
-   "notes": "Color: White. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Apple Watch charging cable with a USB-C plug. The round white pad snaps to the back of the watch by magnet and charges it without a plug. It charges every normal Apple Watch model, though fast charging on Series 7 and later needs the newer fast-charge USB-C version. It needs a USB-C wall plug or computer port. Whether this is the fast-charge version could not be seen. Color: White. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6680,7 +6682,7 @@
    "name": "Earbuds, blue, wired, tangled",
    "qty": 1,
    "connector": "3.5 mm plug",
-   "notes": "Color: Blue. Photos 7960, 7961, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Blue wired in-ear earbuds with a round 3.5 mm headphone plug. They work with computers, older phones, tablets and players. No maker's name shows. They need untangling, and they have not been tested. Color: Blue. Photos 7960, 7961, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6698,7 +6700,7 @@
    "name": "3-in-1 charging cable, red braided",
    "qty": 1,
    "connector": "USB-A to Lightning, micro-USB and USB-C",
-   "notes": "Color: Red. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Red braided charging cable with one USB-A plug that splits into three ends: Lightning, micro-USB and USB-C. It charges iPhones, Android phones and most small devices from one wall plug. The braid resists fraying. Cables like this are best for charging, and many do not carry data on every end. Color: Red. Photos 7960, 7961, 7965 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6717,7 +6719,7 @@
    "name": "Lightning cable, white with blue ends, thick",
    "qty": 1,
    "connector": "USB-A to Lightning",
-   "notes": "Color: White with blue ends. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Thick white phone cable with blue ends. Lightning is the small flat plug used on iPhone 5 through iPhone 14, many iPads and AirPods cases. It charges the device and can link it to a computer. No maker's name shows, so it is not known whether Apple certified it. Color: White with blue ends. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6734,7 +6736,7 @@
    "name": "Lightning cable, silver and white braided",
    "qty": 1,
    "connector": "USB-A to Lightning",
-   "notes": "Color: Silver and white. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Silver and white cloth-braided phone cable. Lightning is the small flat plug used on iPhone 5 through iPhone 14, many iPads and AirPods cases. The braid makes it stiffer and tougher than a plain cord. It charges the device and can link it to a computer. Color: Silver and white. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6751,7 +6753,7 @@
    "name": "Lightning cable, white, short, yellowed",
    "qty": 1,
    "connector": "USB-A to Lightning",
-   "notes": "Color: White, yellowed. Condition: cord is yellowed. Photos 7960, 7965, 7966 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Very short white phone cable, good for a battery pack or a car. Lightning is the small flat plug used on iPhone 5 through iPhone 14, many iPads and AirPods cases. The cord has turned yellow with age. Check it for cracks, and replace it if it gets hot or stops charging. Color: White, yellowed. Condition: cord is yellowed. Photos 7960, 7965, 7966 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6769,7 +6771,7 @@
    "name": "Braided USB cable, tan and black, rose-gold ends",
    "qty": 1,
    "connector": "USB-A to a small plug that does not show",
-   "notes": "Color: Tan and black, rose-gold ends. The small plug points away from the camera in every photo. Photos 7960, 7964, 7965, 7966 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Tan and black braided USB cable with rose-gold metal ends. The metal shells and braid suggest one of the tougher aftermarket phone cables. The large end is USB-A. The small end faces away from the camera in all four photos, so it could be Lightning, micro-USB or USB-C. Color: Tan and black, rose-gold ends. The small plug points away from the camera in every photo. Photos 7960, 7964, 7965, 7966 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6785,7 +6787,7 @@
    "name": "Lightning cable, black braided, long",
    "qty": 1,
    "connector": "USB-A to Lightning",
-   "notes": "Color: Black. Photos 7960, 7964 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Long black braided phone cable, long enough to reach a bed or couch from the wall. Lightning is the small flat plug used on iPhone 5 through iPhone 14, many iPads and AirPods cases. The braid resists tangles and fraying. It charges the device and can link it to a computer. Color: Black. Photos 7960, 7964 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6802,7 +6804,7 @@
    "name": "Lightning cable, white, long, damaged",
    "qty": 1,
    "connector": "USB-A to Lightning",
-   "notes": "Color: White. Condition: the cord is torn at the Lightning end and wires show. Do not use it. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Long white phone cable that is torn open at the Lightning end, with bare wires showing. It could short, overheat or damage a phone. It should be thrown away or recycled as electronic waste. Color: White. Condition: the cord is torn at the Lightning end and wires show. Do not use it. Photos 7960, 7963 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7960.jpg",
@@ -6816,7 +6818,7 @@
    "name": "Mouse pad with Mac shortcuts",
    "qty": 1,
    "brand": "EXCOVIP",
-   "notes": "Color: Black. In clear plastic. Quality is judged from the photo: normal build.",
+   "notes": "EXCOVIP mouse pad printed with a list of Mac keyboard shortcuts, still in clear plastic. It works as a normal mouse pad and as a cheat sheet for copying, screenshots, switching apps and similar commands. Shortcuts for basic tasks have stayed the same across Mac versions. Color: Black. In clear plastic. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "7967.jpg"
@@ -6831,7 +6833,7 @@
    "name": "USB cable, black, small plug, with noise filter",
    "qty": 1,
    "connector": "USB-A to small plug (looks like micro-USB)",
-   "notes": "Color: Black. Photos 7967, 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Black USB cable with a round noise filter near one end. The words Space Shuttle on the jacket are the name of the company that made the raw cable, not the product it came with. The small end looks like micro-USB. It connects cameras, players and other small devices to a computer, and may also charge them. Color: Black. Photos 7967, 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7967.jpg",
@@ -6850,7 +6852,7 @@
    "name": "USB 3.0 hard drive cable, white, short",
    "qty": 1,
    "connector": "USB-A 3.0 to micro-B 3.0",
-   "notes": "Color: White. Photos 7967, 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Short white cable for a portable hard drive. The wide, flat, two-part plug is micro-B for USB 3.0, used on most portable hard drives. The other end is a standard USB plug for USB 3.0 speed, and it also works more slowly in older USB ports. It fits WD, Seagate, Toshiba and other pocket drives with that port. Color: White. Photos 7967, 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7967.jpg",
@@ -6869,7 +6871,7 @@
    "name": "USB 3.0 A to B cable, black",
    "qty": 1,
    "connector": "USB-A 3.0 to USB-B 3.0",
-   "notes": "Color: Black. Photos 7967, 7968, 7970, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Black USB 3.0 cable with a standard USB plug on one end and the tall square USB-B 3.0 plug on the other. It is used for desktop hard drives, docks, hubs, scanners and monitors with USB ports. Copartner is the name of the cable maker. The square end has an extra step on top, so it does not fit older square printer ports. Color: Black. Photos 7967, 7968, 7970, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7967.jpg",
@@ -6889,7 +6891,7 @@
    "qty": 1,
    "brand": "Belkin",
    "connector": "USB-C to micro-B 3.0",
-   "notes": "Color: White. Photos 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "White Belkin cable that links a portable hard drive directly to a USB-C computer. The wide, flat, two-part plug is micro-B for USB 3.0, used on most portable hard drives. It saves needing an adapter on newer MacBooks and laptops. Drives take both power and data through it. Color: White. Photos 7968, 7969, 7971 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7968.jpg",
@@ -6908,7 +6910,7 @@
    "name": "DisplayPort cable, black",
    "qty": 1,
    "connector": "DisplayPort to DisplayPort",
-   "notes": "Color: Black. Quality is judged from the photo: normal build.",
+   "notes": "DisplayPort video cable with the full-size plug on both ends. It connects a computer or graphics card to a monitor and carries picture and sound. The plug has one slanted corner and usually a latch, so press the button before pulling it out. Gelinte is the name of the cable maker. The jacket does not show a DisplayPort version, so its top resolution is not known. Color: Black. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7972.jpg"
@@ -6924,7 +6926,7 @@
    "name": "Meter test lead, black",
    "qty": 1,
    "connector": "Right-angle shrouded banana plug to probe tip",
-   "notes": "Color: Black. One lead only; the red one was not seen. Photos 7973, 7974, 7975 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Single black test lead for a multimeter. The shrouded right-angle plug goes into the meter's COM jack and the pointed probe touches the circuit. Meters need a red lead as well, and none was seen in this box. The voltage rating was not readable, so do not use it on house wiring until it is checked. Color: Black. One lead only; the red one was not seen. Photos 7973, 7974, 7975 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7973.jpg",
@@ -6942,7 +6944,7 @@
    "name": "Figure-8 power cord, short, black",
    "qty": 1,
    "connector": "US 2-prong to figure-8 (IEC C7)",
-   "notes": "Color: Black, gray strap. Photos 7973, 7974 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Short two-prong power cord with the small figure-8 plug, also called C7, and a gray strap to keep it tidy. The short length suits travel chargers and equipment close to an outlet. It fits laptop bricks, radios, printers and players with the figure-8 socket. Color: Black, gray strap. Photos 7973, 7974 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7973.jpg",
@@ -6956,17 +6958,20 @@
   },
   {
    "box": "E10",
-   "name": "Cable with half-round black plug and 3.5 mm plug",
+   "name": "Car audio cable (likely), half-round plug to 3.5 mm",
    "qty": 1,
    "connector": "3.5 mm stereo plug to half-round connector",
-   "notes": "Color: Black. The half-round end is a special connector. What it belongs to is not known. Photos 7973, 7976 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Audio cord with a normal round 3.5 mm plug on one end and a wide half-round plug on the other. In the enhanced photo the half-round plug looks like the one Audi and Volkswagen use for their music interface (AMI or MDI), in the glove box or center console. If so, it lets a phone or player play through the car stereo. Sellers say these cords carry sound only and fit only some model years. This match is by shape and is not confirmed. Color: Black. The half-round end is a special connector. Photos 7973, 7976 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7973.jpg",
     "7976.jpg"
    ],
    "category": "Audio cable",
-   "length": "about 3 ft"
+   "length": "about 3 ft",
+   "fits": [
+    "Audi or Volkswagen cars with the AMI or MDI music socket (by shape, not confirmed)"
+   ]
   },
   {
    "box": "E10",
@@ -6974,7 +6979,7 @@
    "qty": 1,
    "brand": "Apple style",
    "connector": "USB-A to magnetic round pad",
-   "notes": "Color: White. Photos 7973, 7976 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Apple Watch charging cable with a standard USB-A plug and a clear outer jacket. The round white pad snaps to the back of the watch by magnet and charges it without a plug. It charges every normal Apple Watch model, though fast charging on Series 7 and later needs the newer fast-charge USB-C version. This USB-A type charges at normal speed. Color: White. Photos 7973, 7976 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7973.jpg",
@@ -6993,7 +6998,7 @@
    "brand": "Turbot",
    "input": "5V 1500mA",
    "connector": "USB socket on the stand, type not shown",
-   "notes": "Color: Black. Needs its own USB cable and wall charger; neither was seen with it. No output rating is printed. Quality is judged from the photo: normal build.",
+   "notes": "Turbot upright wireless phone charging stand. It charges phones with Qi charging, such as iPhone 8 and later and many Samsung Galaxy models, when they lean against it. It takes 5V at 1.5A, so it is a normal-speed charger of about 5W, not a fast one. No maker page was found for it. Color: Black. Needs its own USB cable and wall charger; neither was seen with it. No output rating is printed. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7974.jpg"
@@ -7008,7 +7013,7 @@
    "name": "3-prong to 2-prong plug adapters",
    "qty": 8,
    "connector": "3-prong outlet to 2-prong plug",
-   "notes": "Color: White, gray, tan, orange. Five are stacked together and three are in a second stack. One in the second stack has a green ground wire. Photos 7977, 7978, 7979, 7980 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Eight adapters that let a three-prong plug fit an old two-slot outlet. Each has a metal tab or a green wire that must be fastened under the outlet cover screw. That tab is what provides the ground, and only if the box itself is grounded. Without it, the equipment has no protection from a shock. Use them only for short periods. Color: White, gray, tan, orange. Five are stacked together and three are in a second stack. One in the second stack has a green ground wire. Photos 7977, 7978, 7979, 7980 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7026,7 +7031,7 @@
    "name": "2-prong wall tap, ivory, yellowed",
    "qty": 1,
    "connector": "US 2-prong plug, several outlets",
-   "notes": "Color: Ivory, yellowed. Photos 7977, 7978 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Older plug-in block that turns a two-slot outlet into several two-slot outlets. The ivory plastic has yellowed with age and no rating can be read. It has no ground hole and no surge protection. Use it only for small loads such as lamps or clocks, if at all. Color: Ivory, yellowed. Photos 7977, 7978 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7039,7 +7044,7 @@
    "name": "2-prong wall tap, white",
    "qty": 1,
    "connector": "US 2-prong plug, several outlets",
-   "notes": "Color: White. Photos 7977, 7978 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "White plug-in block that turns a two-slot outlet into several two-slot outlets. The sticker shows it is a UL Listed current tap, meaning a safety lab tested the design. The rating could not be read. It has no ground hole and no surge protection. Keep it to lamps, clocks and chargers. Color: White. Photos 7977, 7978 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7052,7 +7057,7 @@
    "name": "3-outlet swivel wall tap, tan, 2-prong",
    "qty": 1,
    "connector": "Swivel US 2-prong plug, 3 outlets",
-   "notes": "Color: Tan. Photos 7977, 7979, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Tan plug-in tap with three two-slot outlets along its face and a plug that turns, so it can lie flat behind furniture. It has molded print on the back, but the rating is too faint to read even after enhancing. It has no ground hole and no surge protection. Keep it to lamps, clocks and chargers. Color: Tan. Photos 7977, 7979, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7066,7 +7071,7 @@
    "name": "Wireless mouse, white, battery cover off",
    "qty": 1,
    "connector": "Wireless",
-   "notes": "Color: White and silver. Takes 2 batteries, and they are in it. The battery cover is missing. The USB receiver was not seen. Photos 7977, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Slim white wireless mouse, shown from the bottom. The enhanced photo shows Made in China molded near the top, an on and off switch, and two batteries that look like AAA. The battery cover is missing. Mice like this usually need their own small USB receiver, which was not seen, and without it the mouse will not work. Color: White and silver. Takes 2 batteries, and they are in it. The battery cover is missing. The USB receiver was not seen. Photos 7977, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7079,7 +7084,7 @@
    "name": "Klipsch sound bar remote",
    "qty": 1,
    "brand": "Klipsch",
-   "notes": "Color: Black. Has Analog, Digital, TV, HDMI 1, 2 and 3, Sub, Dialog, Sur and Night buttons. Photos 7977, 7979, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Original Klipsch remote for a home theater sound bar. It has buttons for Bluetooth, Analog, Digital, TV, three HDMI inputs, playback, subwoofer level, volume, dialog boost, surround and night mode, plus one for the lights. Klipsch's Reference RSB-11 and RSB-14 sound bars have the same HDMI 1, 2 and 3, TV, Dialog and Night functions, so it most likely belongs to one of those. The model is not confirmed. Color: Black. Has Analog, Digital, TV, HDMI 1, 2 and 3, Sub, Dialog, Sur and Night buttons. Photos 7977, 7979, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7088,7 +7093,7 @@
    ],
    "category": "Remote",
    "fits": [
-    "Klipsch Cinema sound bars (model not confirmed)"
+    "Klipsch RSB-11 or RSB-14 sound bar (likely; model not confirmed)"
    ]
   },
   {
@@ -7096,7 +7101,7 @@
    "name": "Roku remote, blue pad",
    "qty": 1,
    "brand": "Roku",
-   "notes": "Color: Black, blue pad. Netflix, Hulu, Prime Video and Disney+ buttons. Photos 7977, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Roku remote with a blue arrow pad and shortcut buttons for Netflix, Prime Video, Hulu and Disney+. The Disney+ button means it was made after late 2019. It has power at the top and volume keys on the side, so it can control a TV as well as streaming. The moon button is a sleep timer, which is found on Roku TV remotes, so it most likely came with a Roku TV. Color: Black, blue pad. Netflix, Hulu, Prime Video and Disney+ buttons. Photos 7977, 7980 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7977.jpg",
@@ -7104,7 +7109,7 @@
    ],
    "category": "Remote",
    "fits": [
-    "Roku TVs and players (exact model not confirmed)"
+    "Roku TVs (likely); exact model not confirmed"
    ]
   },
   {
@@ -7114,7 +7119,7 @@
    "brand": "Kensington",
    "model": "K33408US",
    "connector": "Car lighter plug, 3.5 mm plug, USB-A port",
-   "notes": "Color: Black. Plays a phone or MP3 player through the car radio. Also has a USB charging port. FCC ID GV333408, date code A0735A. Photos 7981, 7982, 7983, 7984 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Kensington LiquidFM Plus, which plays music from a phone or player through a car's FM radio. It plugs into the lighter socket for power, connects to the player with a headphone plug and sends the sound to an empty FM station. It covers 88.1 to 107.9 MHz, has three station presets and a lit screen, and was introduced in 2007. It also charges the player while it plays. It is useful in a car with no Bluetooth or aux jack. Color: Black. Plays a phone or MP3 player through the car radio. Also has a USB charging port. FCC ID GV333408, date code A0735A. Photos 7981, 7982, 7983, 7984 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "7981.jpg",
@@ -7134,7 +7139,7 @@
    "qty": 1,
    "model": "XN-001A",
    "connector": "3.5 mm plug",
-   "notes": "Color: White. Sends sound from a player to an FM radio. Photos 7981, 7982, 7984 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Small white transmitter that sends music from a phone or player to any nearby FM radio. Plug it into the headphone jack, tune the radio to the same empty station, and the sound plays through the radio. It works at home or in a car, over a short distance. The power source does not show in the photos, and no product page was found for the XN-001A. Color: White. Sends sound from a player to an FM radio. Photos 7981, 7982, 7984 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7981.jpg",
@@ -7152,7 +7157,7 @@
    "qty": 3,
    "brand": "Apple style",
    "connector": "US 2-prong slide-on plugs",
-   "notes": "Color: White. They look like the fold-out wall plugs that slide onto Apple chargers. About 3 show through the bag. Photos 7985, 7988 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
+   "notes": "Bag of about three white wall plug ends of the kind that slide onto Apple power bricks. They fit the square Apple chargers for MacBooks and iPads that have the removable plug corner. They are useful as spares or to replace one with bent prongs. Apple recalled some older two-prong plug ends for other countries in 2016, but the US type was not part of that recall. Color: White. They look like the fold-out wall plugs that slide onto Apple chargers. About 3 show through the bag. Photos 7985, 7988 show the same items; the extra photos are for detail, so they are counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7168,7 +7173,7 @@
    "name": "Earbuds, black and white, wired",
    "qty": 1,
    "connector": "3.5 mm plug",
-   "notes": "Color: Black and white. Photos 7985, 7988, 7989 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Black and white wired earbuds with a round 3.5 mm headphone plug. The plug has extra rings and the cord has a control box, so they probably have a microphone and answer button. They work with older phones, computers and tablets. No maker's name shows. Color: Black and white. Photos 7985, 7988, 7989 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7187,7 +7192,7 @@
    "qty": 1,
    "brand": "Samsung",
    "connector": "3.5 mm plug",
-   "notes": "Color: White. Samsung is printed on the side of the earbud. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Samsung wired in-ear earphones in a zip bag, like those packed with Galaxy phones. They have soft silicone tips, a remote and microphone on the cord, and a round 3.5 mm plug. They work with any headphone jack. The volume keys may work only on Android devices. Color: White. Samsung is printed on the side of the earbud. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7202,9 +7207,9 @@
   },
   {
    "box": "E10",
-   "name": "Sound bar remote, black, BASS and Bluetooth buttons",
+   "name": "Bose sound bar remote (likely), BASS and Bluetooth buttons",
    "qty": 1,
-   "notes": "Color: Black. No brand on the front. Buttons: mute, minus, plus, power, input, BASS, Bluetooth and TV. Photos 7985, 7988 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Slim black remote with eight round buttons: power, volume up and down, mute, TV, Bluetooth, BASS and a speech bubble for dialogue mode. That layout matches the remote for the Bose TV Speaker and the Bose Solo Soundbar Series II, which share one remote. Press BASS and then plus or minus to change the bass. Hold BASS to reset it. The back was not photographed, so the Bose name is not confirmed. Bose sells a new one for about $14. Color: Black. Photos 7985, 7988 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7212,15 +7217,16 @@
    ],
    "category": "Remote",
    "fits": [
-    "A sound bar with those buttons, brand not known"
-   ]
+    "Bose TV Speaker or Bose Solo Soundbar Series II (by button layout, back label not seen)"
+   ],
+   "brand": "Bose (likely)"
   },
   {
    "box": "E10",
    "name": "USB charger cable for RC toy battery",
    "qty": 1,
    "connector": "USB-A to 2-pin white Tamiya-type plug",
-   "notes": "Color: Black, white plug. Volts and amps do not show in the photos. Photos 7985, 7986, 7987, 7988 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "USB charging lead for the battery pack of a radio-controlled toy. The white two-pin plug is the Tamiya style used on many toy cars and boats. The small black box in the cord holds the charging circuit. These leads are made for one battery voltage, often 4.8V, 6V or 7.2V, and this one's voltage does not show. Match it to the battery first, and do not leave it charging unattended. Color: Black, white plug. Volts and amps do not show in the photos. Photos 7985, 7986, 7987, 7988 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7239,7 +7245,7 @@
    "name": "Airplane headphone adapter",
    "qty": 1,
    "connector": "Two airline pins to 3.5 mm jack",
-   "notes": "Color: Black. Photos 7985, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Adapter for listening with your own headphones on an airplane. The two pins go into the double jack in an older armrest and your headphones plug into the other side. Many newer planes have a single normal jack and do not need it. It is a cheap and handy travel item. Color: Black. Photos 7985, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7256,7 +7262,7 @@
    "qty": 1,
    "brand": "Apple style",
    "connector": "Lightning plug to 30-pin socket",
-   "notes": "Color: White. Photos 7985, 7986, 7987 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "White adapter that puts Apple's newer Lightning plug on an older 30-pin accessory. It lets iPhone 5 through iPhone 14 charge and sync from an old cable or dock. Apple's own version also passed sound to docks but not video. Some older speakers do not work with it. Color: White. Photos 7985, 7986, 7987 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7273,7 +7279,7 @@
    "name": "Light socket to outlet adapter",
    "qty": 1,
    "connector": "Screw-in bulb base to 2-prong outlet",
-   "notes": "Color: White. Prints 660, likely 660W; the rest is not readable. Photos 7985, 7986, 7987 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Screw-in socket adapter. It goes into a normal light bulb socket and gives one two-slot outlet on the end. The enhanced photo now shows the molded rating, 660 WATT MAX. The light switch must be on for it to have power. It has no ground, so use it only for small items such as string lights, a clock or a phone charger. Color: White. Photos 7985, 7986, 7987 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7283,7 +7289,8 @@
    "category": "Electrical",
    "fits": [
     "Standard bulb sockets"
-   ]
+   ],
+   "input": "660W max"
   },
   {
    "box": "E10",
@@ -7291,7 +7298,7 @@
    "qty": 1,
    "brand": "Intermatic",
    "connector": "US plug with outlet on the side",
-   "notes": "Color: White. Dial timer with one red and one green pin. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Intermatic mechanical timer that turns a lamp on and off once a day. It plugs into the wall and the lamp plugs into the side. Turn the dial to the right time, then set the green pin for on and the red pin for off. It has a plain two-slot outlet and needs no batteries, but it loses the time in a power cut. Intermatic timers of this kind have different load limits, so read the rating on the back before running an appliance. Color: White. Dial timer with one red and one green pin. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7305,10 +7312,10 @@
   },
   {
    "box": "E10",
-   "name": "Clip charger, black, USB, for a fitness band",
+   "name": "Fitbit clip charger, black, USB",
    "qty": 1,
    "connector": "USB-A to charging clip",
-   "notes": "Color: Black. Squeeze clip that looks like a Fitbit charger; the exact band is not confirmed. Photos 7985, 7986 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Fitbit charging cable with a spring clip that clamps onto the tracker. The enhanced photo shows the Fitbit dot logo on the clip, so the brand is now known. Google says Fitbit clips are not interchangeable, even between close models such as the Charge 3 and Charge 4. The clip style fits a band tracker rather than a round or square watch. The exact model is not confirmed. Color: Black. Photos 7985, 7986 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7317,8 +7324,9 @@
    "category": "Charger",
    "length": "about 1.5 to 2 ft",
    "fits": [
-    "A Fitbit-style fitness band (not confirmed)"
-   ]
+    "A Fitbit band tracker (exact model not confirmed)"
+   ],
+   "brand": "Fitbit"
   },
   {
    "box": "E10",
@@ -7327,7 +7335,7 @@
    "brand": "Intel",
    "model": "Pocket Concert (looks like)",
    "connector": "Headphone jack and USB",
-   "notes": "Color: Black with blue and purple dimples. Early MP3 player that looks like the Intel Pocket Concert from 2001. The 128MB model cost about $300 new. Not tested. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Intel music player from the time before the iPod. It looks like the Intel Pocket Concert, announced in January 2001 at about $300. That model has 128 MB of built-in memory for about four hours of MP3 or WMA music, a stereo FM radio and about 10 hours of play from two AAA batteries. Intel left the consumer electronics business in October 2001, so it was sold for only a short time. Loading music needs old Windows software. The back label would confirm the model. Color: Black with blue and purple dimples. Not tested. Photos 7985, 7989, 7990 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7985.jpg",
@@ -7341,7 +7349,7 @@
    "name": "Tiny USB plug, white grip",
    "qty": 1,
    "connector": "USB-A",
-   "notes": "Color: White grip. Likely a wireless receiver or Bluetooth plug. The use is not known. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Tiny USB plug with a ridged white grip. Its size and shape suggest a wireless receiver for a mouse or keyboard, or a Bluetooth adapter. If it is a receiver, it works only with the mouse or keyboard it came with. The white wireless mouse in this box has no receiver, so this one is worth trying with it, though nothing confirms they belong together. Color: White grip. Likely a wireless receiver or Bluetooth plug. The use is not known. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7991.jpg"
@@ -7354,7 +7362,7 @@
    "qty": 1,
    "brand": "Apple style",
    "connector": "USB-A to magnetic round pad",
-   "notes": "Color: White. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Apple Watch charging cable with a standard USB-A plug, neatly coiled. The round white pad snaps to the back of the watch by magnet and charges it without a plug. It charges every normal Apple Watch model, though fast charging on Series 7 and later needs the newer fast-charge USB-C version. This USB-A type charges at normal speed. Color: White. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7372,7 +7380,7 @@
    "name": "USB cable, black, wide flat plug",
    "qty": 1,
    "connector": "USB-A to wide flat plug",
-   "notes": "Color: Black. The wide plug looks like the one on older Samsung Galaxy tablets; not confirmed. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Black USB cable with a wide flat plug. The enhanced photo shows a broad, thin plug like the 30-pin one on older Samsung tablets, such as the Galaxy Tab 10.1, Tab 2 and Note 10.1 from about 2011 to 2013. It looks like Apple's old 30-pin plug, but the two do not swap. Those tablets charge best from their own 2A wall plug and may not charge from a computer. Color: Black. The wide plug looks like the one on older Samsung Galaxy tablets; not confirmed. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7391,7 +7399,7 @@
    "qty": 1,
    "brand": "GoPro (looks like)",
    "connector": "USB-A to USB-C",
-   "notes": "Color: Black. The logo molded in the plug looks like GoPro. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Short USB-C cable that looks like the one packed with GoPro cameras. It has the wide molded grip with the logo pressed into it that GoPro supplies with its cameras. It charges the camera and copies video to a computer, and works like any other USB-C cable with phones and small devices. Color: Black. The logo molded in the plug looks like GoPro. Photos 7992, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7411,7 +7419,7 @@
    "qty": 1,
    "brand": "GoPro (looks like)",
    "connector": "USB-A to USB-C",
-   "notes": "Color: Black. A second cable with the same molded logo, separate from the short one; both show in photo 7996. Photos 7992, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Longer of two USB-C cables that look like GoPro ones. It has the wide molded grip with the logo pressed into it that GoPro supplies with its cameras. It charges the camera and copies video to a computer, and works like any other USB-C cable with phones and small devices. Color: Black. A second cable with the same molded logo, separate from the short one; both show in photo 7996. Photos 7992, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7429,7 +7437,7 @@
    "name": "USB-C cable, white with orange inside the plugs",
    "qty": 1,
    "connector": "USB-A to USB-C",
-   "notes": "Color: White, orange inside the plugs. Orange inside the plugs often marks a fast-charge cable. Photos 7992, 7994, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "White USB-C phone cable, still in its small bundle. The orange inside the plugs is a color several Chinese phone brands, such as Xiaomi and Huawei, use to mark their high-power cables. It charges any USB-C device, but the fastest speed comes only with the matching brand of phone and wall plug. Color: White, orange inside the plugs. Orange inside the plugs often marks a fast-charge cable. Photos 7992, 7994, 7995, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7449,7 +7457,7 @@
    "qty": 1,
    "model": "PN 60423048 R2",
    "connector": "USB-A 3.0 to USB-C",
-   "notes": "Color: Black, white tag. Photos 7992, 7994 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "USB-C cable with a blue USB 3 plug, made for fast data as well as charging. The part number tag shows it came with a piece of equipment, such as an external drive, dock or video device. No match was found online for that number. It is a good choice for connecting USB-C drives to a computer. Color: Black, white tag. Photos 7992, 7994 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7467,7 +7475,7 @@
    "name": "Braided USB cable, black, blue and gold ends, long",
    "qty": 1,
    "connector": "USB-A to small gold plug (looks like USB-C)",
-   "notes": "Color: Black, blue and gold ends. With a hook-and-loop strap. Photos 7992, 7993, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Long black braided cable with gold-colored plugs and blue inserts, tidied with a hook-and-loop strap. The enhanced photo shows a round blue logo and part of a name ending in tz, not enough to name the brand. The length suits a couch, bed or game controller. The small end looks like USB-C. Long cables charge a little more slowly than short ones. Color: Black, blue and gold ends. With a hook-and-loop strap. Photos 7992, 7993, 7996 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7485,7 +7493,7 @@
    "name": "USB-C cable, black, thin",
    "qty": 1,
    "connector": "USB-A to USB-C",
-   "notes": "Color: Black. Tangled with the next cable. Photos 7992, 7993 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Plain thin black USB-C cable with a USB-A plug on the other end. It charges USB-C phones, headphones and controllers and carries data at basic USB speed. Thin cables like this usually handle up to about 3A at most. No maker's name shows. Color: Black. Tangled with the next cable. Photos 7992, 7993 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7502,7 +7510,7 @@
    "name": "USB cable, black, blue inside the USB plug",
    "qty": 1,
    "connector": "USB-A 3.0 to a small plug that does not show",
-   "notes": "Color: Black. Tangled with the thin USB-C cable. The small plug is hidden. Photos 7992, 7993 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Black USB cable with a blue insert in the large plug, which usually marks USB 3.0. The small end is hidden under the other cable in both photos. It could be USB-C or another small plug, so check the end before choosing it for a device. Color: Black. Tangled with the thin USB-C cable. The small plug is hidden. Photos 7992, 7993 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7516,7 +7524,7 @@
    "name": "Braided USB cable, black, red USB plug",
    "qty": 1,
    "connector": "USB-A to small plug (looks like USB-C)",
-   "notes": "Color: Black, red plug. Photos 7992, 7993, 7994 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Black braided cable with a red shell on the USB plug and a slim black small end. The enhanced photo shows the small end clearly enough to say it looks like USB-C. The marks on the red shell are worn and could not be read. The braid resists tangles and wear. It charges and links USB-C devices. Color: Black, red plug. Photos 7992, 7993, 7994 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "7992.jpg",
@@ -7534,7 +7542,7 @@
    "name": "Micro-USB cable, white, short",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: White. Photos 7999, 8001, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Very short white charging cable, good with a battery pack. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: White. Photos 7999, 8001, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7999.jpg",
@@ -7552,7 +7560,7 @@
    "name": "Micro-USB cable, black, long, thick",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: Black. Photos 7999, 8001, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Long, thick black cable. The thicker cord usually loses less power over its length, so it suits tablets and streaming sticks. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: Black. Photos 7999, 8001, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7999.jpg",
@@ -7571,7 +7579,7 @@
    "name": "Micro-USB cable, white with silver metal ends",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: White, silver ends. Photos 8002, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "White cable with silver metal ends, a sturdier build than most in this group. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: White, silver ends. Photos 8002, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8002.jpg",
@@ -7589,7 +7597,7 @@
    "name": "Micro-USB cable, white, bundled, purple inside the USB plug",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: White. Photos 8002, 8003, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "White cable in a tidy bundle. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Purple inside the USB plug is often used by Huawei and a few other brands to mark fast charging, but no brand shows on this one. Color: White. Photos 8002, 8003, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8002.jpg",
@@ -7608,7 +7616,7 @@
    "qty": 1,
    "model": "310-50001-02",
    "connector": "USB-A to micro-USB",
-   "notes": "Color: White. The sticker reads 310-50001-02. Photos 7999, 8001, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Short flat white cable with a barcode sticker. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. The sticker number looks like a factory part number, so it was probably packed with a device. That device is not known. Color: White. The sticker reads 310-50001-02. Photos 7999, 8001, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7999.jpg",
@@ -7626,7 +7634,7 @@
    "name": "Micro-USB cable, black, medium, thin",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: Black. Photos 7999, 8002, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Plain thin black cable of medium length, probably one packed with a small device. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: Black. Photos 7999, 8002, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7999.jpg",
@@ -7645,7 +7653,7 @@
    "name": "Micro-USB cable, black, USB logo on the plug",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: Black. Photos 8003, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Plain black cable with the USB symbol molded on the plug. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: Black. Photos 8003, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "8003.jpg",
@@ -7663,7 +7671,7 @@
    "name": "Micro-USB cable, orange",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: Orange. Photos 7999, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Short orange cable that is easy to spot in the box. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: Orange. Photos 7999, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7999.jpg",
@@ -7680,7 +7688,7 @@
    "name": "Micro-USB cable, black, thick, wide plug",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: Black. Photos 8003, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Thick black cable with a wide plug. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. The wide grip may not fit devices or cases with a deep, narrow opening. Color: Black. Photos 8003, 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8003.jpg",
@@ -7698,7 +7706,7 @@
    "name": "Micro-USB cable, white, flat, no sticker",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: White. Photos 7999, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Short flat white cable, like the one with the barcode sticker but without a sticker. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Color: White. Photos 7999, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "7999.jpg",
@@ -7715,7 +7723,7 @@
    "name": "Micro-USB cable, off-white, short, dirty",
    "qty": 1,
    "connector": "USB-A to micro-USB",
-   "notes": "Color: Off-white. Condition: dirty marks on the cord. Photos 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Short off-white cable with dirty marks. Micro-USB is the small plug with two slanted corners that most phones and gadgets used before USB-C. It only goes in one way up. It charges the device, and most such cables also carry data to a computer. Wipe it clean and check the plug for bent metal before use. Color: Off-white. Condition: dirty marks on the cord. Photos 8004, 8005 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "8004.jpg",
@@ -7736,7 +7744,7 @@
    "input": "110-125V 50/60Hz",
    "output": "10A max",
    "connector": "US 3-prong plug and outlet",
-   "notes": "Color: White. FCC ID S7JSH330. All three show in the photo. Quality is judged from the photo: normal build.",
+   "notes": "Three EFUN Wi-Fi smart plugs. Each plugs into the wall and lets you turn a lamp or fan on and off from a phone, on a schedule or by voice. The maker's manual pairs them through the Smart Life app, and that app links them to Alexa, Google Assistant and IFTTT. Plugs of this type need 2.4 GHz Wi-Fi. Keep the total load under 10A, and do not use them with space heaters. If they were set up before, reset them first. Color: White. FCC ID S7JSH330. All three show in the photo. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "8006.jpg"
@@ -7748,13 +7756,13 @@
   },
   {
    "box": "E10",
-   "name": "Wi-Fi Socket USA smart plug",
+   "name": "Orvibo WiWo Wi-Fi smart plug",
    "qty": 1,
    "model": "WiWo-S20-U3",
    "input": "100-240V",
    "output": "10A max",
    "connector": "US 3-prong plug and outlet",
-   "notes": "Color: White. Wide oval shape. Quality is judged from the photo: normal build.",
+   "notes": "Early Wi-Fi smart plug sold by Orvibo as the WiWo S20, in the US version. It came out around 2014 and was run from the WiWo phone app, with timers and scenes. The app is old, so it may no longer be possible to set it up. In 2016 the European version was the subject of a safety notice. That notice was about the European plug, not this US one, but this plug's age is still a reason to use it only for small loads. Color: White. Wide oval shape. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "8006.jpg"
@@ -7762,7 +7770,8 @@
    "category": "Smart home",
    "fits": [
     "Lamps and small appliances up to 10A"
-   ]
+   ],
+   "brand": "Orvibo"
   },
   {
    "box": "E10",
@@ -7773,7 +7782,7 @@
    "input": "120V 60Hz",
    "output": "15A resistive",
    "connector": "US 3-prong plug and outlet",
-   "notes": "Color: White. Works with Alexa. Indoor use only. FCC ID 2ALBG-2017. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Amazon Smart Plug, for turning a lamp, fan or coffee maker on and off by voice with Alexa, or on a schedule. It is set up in the Alexa app over home Wi-Fi and needs no separate hub. The label rates it for 15A with plain heating or lighting loads, indoors only. It works only with Alexa, not directly with Google or Apple. If it is still tied to an account, remove it there before giving it away. Color: White. Works with Alexa. Indoor use only. FCC ID 2ALBG-2017. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "printed",
    "photos": [
     "8006.jpg"
@@ -7789,7 +7798,7 @@
    "qty": 2,
    "brand": "Sony",
    "model": "STR-DN1030",
-   "notes": "Color: White paper. Quick Setup Guide and Operating Instructions. The menu sheet for the same receiver is in box E9. Quality is judged from the photo: normal build.",
+   "notes": "Quick Setup Guide and Operating Instructions for the Sony STR-DN1030. The STR-DN1030 is a 7.2-channel home theater receiver from 2012 with five HDMI inputs, one HDMI output, built-in Wi-Fi, Bluetooth, AirPlay, Ethernet and a USB port. The guides cover connecting speakers and TVs, Wi-Fi setup, sound calibration and the remote. Sony also has them online. Color: White paper. Quick Setup Guide and Operating Instructions. The menu sheet for the same receiver is in box E9. Quality is judged from the photo: normal build.",
    "fitsBasis": "printed",
    "photos": [
     "8007.jpg"
@@ -7805,7 +7814,7 @@
    "qty": 1,
    "brand": "Sony (likely)",
    "connector": "3.5 mm plug",
-   "notes": "Color: Black. In the photo with the STR-DN1030 guides, so likely from that receiver. Quality is judged from the photo: normal build.",
+   "notes": "Small microphone used once, to set up a home theater. It plugs into the front of the Sony receiver and sits where you listen while the receiver plays test tones. The receiver then sets the distance and loudness of each speaker by itself. It is not made for recording voices. Keep it with the receiver, because calibration needs it. Color: Black. In the photo with the STR-DN1030 guides, so likely from that receiver. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8007.jpg"
@@ -7821,7 +7830,7 @@
    "name": "Speaker wire, clear copper, red and black pin plugs",
    "qty": 1,
    "connector": "Pin plugs, red and black",
-   "notes": "Color: Clear and copper. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. This piece is finished with red and black pin plugs, which push neatly into spring clips and binding posts. Match red to red and black to black at both ends. The clear jacket shows the copper inside. Color: Clear and copper. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8008.jpg"
@@ -7838,7 +7847,7 @@
    "qty": 1,
    "brand": "Monster Cable (likely)",
    "connector": "Bare wire",
-   "notes": "Color: Cream. The print mentions Magnetic Flux Tube, which is Monster Cable wording. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. Magnetic Flux Tube is Monster Cable's name for winding the wire around a center core, which it says gives clearer sound. This cream piece blends in along a white wall or baseboard. Strip the ends before connecting it. Color: Cream. The print mentions Magnetic Flux Tube, which is Monster Cable wording. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8008.jpg"
@@ -7854,7 +7863,7 @@
    "name": "Cable, gray, bundled with red tie",
    "qty": 1,
    "connector": "Cut ends",
-   "notes": "Color: Gray. Looks like speaker or phone wire. The ends are cut. Quality is judged from the photo: generic, no brand seen.",
+   "notes": "Long gray cable with cut ends, in a bundle. It has no plugs, so it is raw wire for a project. It could be speaker wire, phone wire or alarm wire. Count the wires inside at a cut end to find out. Do not use it for wall power. Color: Gray. Looks like speaker or phone wire. The ends are cut. Quality is judged from the photo: generic, no brand seen.",
    "fitsBasis": "inferred",
    "photos": [
     "8008.jpg"
@@ -7867,7 +7876,7 @@
    "name": "Speaker wire, cream, small bundle, red tie",
    "qty": 1,
    "connector": "Bare wire",
-   "notes": "Color: Cream. A separate piece from the larger cream bundle in the same photo. Quality is judged from the photo: normal build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. This is a short cream offcut, long enough for a speaker near the receiver. Color: Cream. A separate piece from the larger cream bundle in the same photo. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8008.jpg"
@@ -7883,7 +7892,7 @@
    "name": "RCA stereo cable, black, thick, gold plugs, long",
    "qty": 1,
    "connector": "2 RCA to 2 RCA",
-   "notes": "Color: Black, gold plugs. Two RCA plugs on each end. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Heavy black stereo cable with two gold RCA plugs on each end, red for right and white for left. It connects a CD player, turntable preamp, TV or tape deck to a receiver. The thick jacket helps keep out hum, which matters at this length. One of the two sides can also feed a powered subwoofer. Color: Black, gold plugs. Two RCA plugs on each end. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8009.jpg",
@@ -7900,7 +7909,7 @@
    "name": "Speaker wire, cream, small coil",
    "qty": 1,
    "connector": "Bare wire",
-   "notes": "Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. This is a very short cream piece, useful for joining or patching a run. Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8009.jpg",
@@ -7917,7 +7926,7 @@
    "name": "Speaker wire, cream, yellow tie",
    "qty": 1,
    "connector": "Bare wire",
-   "notes": "Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. This is a medium-length cream piece held with a yellow tie. Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8009.jpg",
@@ -7936,7 +7945,7 @@
    "brand": "Monster Cable",
    "model": "XP NW",
    "connector": "Bare wire",
-   "notes": "Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. This is the largest cream bundle, printed Monster XP NW Compact. NW stands for Navajo White, the paintable color Monster sold for running along walls. Stores usually list XP cable as 16 gauge, though Monster does not state it. That is fine for normal home speakers at this length. Color: Cream. Photos 8009, 8010 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8009.jpg",
@@ -7954,7 +7963,7 @@
    "qty": 1,
    "brand": "Monster Cable (likely)",
    "connector": "Bare wire",
-   "notes": "Color: Tan. The print reads High Resolution Speaker Cable with Magnetic Flux Tube, like the Monster XP wire in this box, but it is a separate piece. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Speaker wire carries sound from a receiver or amplifier to a speaker that has no plug of its own. Magnetic Flux Tube is Monster Cable's name for winding the wire around a center core, which it says gives clearer sound. It is tan with a clear tie and is probably also Monster XP wire. The ends are bare and ready to connect. Color: Tan. The print reads High Resolution Speaker Cable with Magnetic Flux Tube, like the Monster XP wire in this box, but it is a separate piece. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8009.jpg"
@@ -7970,7 +7979,7 @@
    "name": "RCA stereo cable, gray, red and white plugs",
    "qty": 1,
    "connector": "2 RCA to 2 RCA",
-   "notes": "Color: Gray. Quality is judged from the photo: normal build.",
+   "notes": "Gray stereo cable with red and white RCA plugs on each end. It connects a CD player, DVD player, TV or tape deck to a receiver or powered speakers. Red is the right side and white is the left. It carries sound only, not video. Color: Gray. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8012.jpg"
@@ -7988,7 +7997,7 @@
    "brand": "Samsung",
    "model": "BN39-02189A",
    "connector": "3.5 mm 4-part plug to 3 RCA sockets",
-   "notes": "Color: Black with red, white and yellow ends. Lets older players with red, white and yellow plugs connect to a Samsung TV that has the small AV jack. Photos 8012, 8013 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
+   "notes": "Original Samsung adapter that adds the old red, white and yellow jacks to a slim Samsung TV. The small plug goes into the TV's AV input, and a VCR, camcorder, Wii or DVD player plugs into the three sockets. Yellow is video, and red and white are sound. Sellers list it for many Samsung sets from the mid-2010s on, but no official list was found, so check that the TV has the small AV jack. Color: Black with red, white and yellow ends. Lets older players with red, white and yellow plugs connect to a Samsung TV that has the small AV jack. Photos 8012, 8013 show the same item; the extra photos are for detail, so it is counted once. Quality is judged from the photo: heavy, shielded, braided or name-brand build.",
    "fitsBasis": "inferred",
    "photos": [
     "8012.jpg",
@@ -8005,7 +8014,7 @@
    "name": "Laptop screen cable",
    "qty": 1,
    "connector": "Laptop screen connectors (LVDS type)",
-   "notes": "Color: Tan cloth and black. Flat display cable from a laptop lid. It may go with one of the two laptop webcams in this box; which laptop is not confirmed. Quality is judged from the photo: normal build.",
+   "notes": "Flat ribbon cable that carried the picture from a laptop's main board up to its screen. These cables are made for one laptop model and one screen connector, so it is useful only as a repair part or for a screen reuse project with a matching controller board. No part number could be read. Color: Tan cloth and black. Flat display cable from a laptop lid. It may go with one of the two laptop webcams in this box; which laptop is not confirmed. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "8015.jpg"
@@ -8022,7 +8031,7 @@
    "qty": 1,
    "brand": "Nokia",
    "model": "8210 or 8290 (looks like)",
-   "notes": "Color: Yellow, black and silver face. Looks like an 8210 or its US version, the 8290. The label is under the battery and does not show. Not tested. Quality is judged from the photo: normal build.",
+   "notes": "Small Nokia cell phone with a yellow cover. It looks like the 8210, which Nokia launched in Paris in October 1999, or the 8290, the version made for US GSM networks. Both weigh about 79 grams and were among the smallest phones of their time. They have an inside antenna, an infrared link and covers that snap off and swap. The US 2G networks they used are mostly shut down, so it is a keepsake or collector item and should not be expected to make calls. The label under the battery would settle which model it is. Color: Yellow, black and silver face. Looks like an 8210 or its US version, the 8290. The label is under the battery and does not show. Not tested. Quality is judged from the photo: normal build.",
    "fitsBasis": "inferred",
    "photos": [
     "7959.jpg"
@@ -8034,7 +8043,7 @@
    "name": "Webcam from Dell Studio 1735 laptop",
    "qty": 1,
    "brand": "Dell",
-   "notes": "Pulled from the laptop lid 12/30/2026 for the screen project. Long strip board with a blue tab and a long red and black ribbon cable. The wires were pulled loose at the laptop end, so it needs a plug added. Photos 8014 and 8015 show this same webcam again for detail, so it is counted once.",
+   "notes": "Webcam board taken from the lid of a Dell Studio 1735, a 17-inch laptop from 2008. Laptop webcams of this kind are usually USB cameras inside, so with the right four wires joined to a USB plug they can work as a small computer camera. Many run on 3.3V instead of 5V, so check before connecting power. A seller lists the Dell part as 0TX613 for the 1735 and 1737, but another lists that number for a different Dell, so it is not confirmed. Pulled from the laptop lid 12/30/2026 for the screen project. Long strip board with a blue tab and a long red and black ribbon cable. The wires were pulled loose at the laptop end, so it needs a plug added. Photos 8014 and 8015 show this same webcam again for detail, so it is counted once.",
    "photos": [
     "8014.jpg",
     "8015.jpg"
@@ -8047,7 +8056,7 @@
    "qty": 1,
    "brand": "HP",
    "model": "PK400002Y00",
-   "notes": "Pulled from the laptop lid 12/30/2026 for the screen project. Black strip board with a white plug at one end. Its cable is separate. Photos 8014 and 8015 show this same webcam again for detail, so it is counted once.",
+   "notes": "Webcam board taken from the lid of an HP Pavilion dv7, a 17-inch laptop. The date code points to March 2009. Laptop webcams of this kind are usually USB cameras inside, so with the right four wires joined to a USB plug they can work as a small computer camera. HP used several different wire colors and layouts on the dv7, so test the wires with a meter before connecting power, and check whether it needs 3.3V or 5V. Pulled from the laptop lid 12/30/2026 for the screen project. Black strip board with a white plug at one end. Its cable is separate. Photos 8014 and 8015 show this same webcam again for detail, so it is counted once.",
    "photos": [
     "8014.jpg",
     "8015.jpg"
